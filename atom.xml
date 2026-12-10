@@ -1,5 +1,91 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ko"><title>Second Branch</title><subtitle>1인 개발자가 직접 만든 앱과 웹 도구, 그리고 막혔던 지점까지 남긴 개발 기록.</subtitle><id>tag:blogger.com,1999:blog-3975351869409912032</id><link rel="alternate" type="text/html" href="https://blog.secondbranch.kr/" /><link rel="self" type="application/atom+xml" href="https://blog.secondbranch.kr/feed.xml" /><updated>2026-11-25T19:57:12+09:00</updated><author><name>Second Branch</name></author><entry><id>https://blog.secondbranch.kr/2026/11/solo-biz-8.html</id><title>2027 부가세 신고기간 총정리 — 1월 25일, 7월은 26일? 내 유형별 기한 (1인 사업자 실무 번외 3)</title><link rel="alternate" type="text/html" href="https://blog.secondbranch.kr/2026/11/solo-biz-8.html" /><published>2026-11-11T22:06:37+09:00</published><updated>2026-11-14T17:00:46+09:00</updated><category term="부가세신고기간" /><category term="2027부가세" /><category term="부가세신고" /><category term="개인사업자" /><category term="간이과세자" /><category term="세금신고일정" /><category term="1인사업자" /><summary>결론부터: 개인 일반과세자의 2027년 부가세 확정신고 기한은 1월 25일(월)과 7월 26일(월)입니다. 7월은 25일이 일요일이라 하루 밀립니다. 간이과세자는 1월 25일 한 번이 기본이고, 면세사업자는 부가세 신고 대신 2월 10일 사업장현황신고입니다. 4월·1…</summary><content type="html">&lt;p&gt;&lt;strong&gt;결론부터&lt;/strong&gt;: 개인 일반과세자의 2027년 부가세 확정신고 기한은 &lt;strong&gt;1월 25일(월)&lt;/strong&gt;과 &lt;strong&gt;7월 26일(월)&lt;/strong&gt;입니다. 7월은 25일이 일요일이라 하루 밀립니다. 간이과세자는 &lt;strong&gt;1월 25일 한 번&lt;/strong&gt;이 기본이고, 면세사업자는 부가세 신고 대신 &lt;strong&gt;2월 10일 사업장현황신고&lt;/strong&gt;입니다. 4월·10월은 신고가 아니라 &lt;strong&gt;고지서가 온 경우에만 내는 날&lt;/strong&gt;이고요. 아래에 유형별로 정리하고, 마지막에 내 유형만 골라 캘린더에 넣어 주는 도구를 붙였습니다.&lt;/p&gt;
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ko"><title>Second Branch</title><subtitle>1인 개발자가 직접 만든 앱과 웹 도구, 그리고 막혔던 지점까지 남긴 개발 기록.</subtitle><id>tag:blogger.com,1999:blog-3975351869409912032</id><link rel="alternate" type="text/html" href="https://blog.secondbranch.kr/" /><link rel="self" type="application/atom+xml" href="https://blog.secondbranch.kr/feed.xml" /><updated>2026-12-10T19:22:20+09:00</updated><author><name>Second Branch</name></author><entry><id>https://blog.secondbranch.kr/2026/12/message-birthday.html</id><title>생일 축하 메시지, 함께한 일 하나만 넣으면 달라집니다 — 친구, 동료, 윗사람 예시</title><link rel="alternate" type="text/html" href="https://blog.secondbranch.kr/2026/12/message-birthday.html" /><published>2026-12-10T19:22:20+09:00</published><updated>2026-12-10T19:22:20+09:00</updated><category term="생일축하메시지" /><category term="생일축하문구" /><category term="친구생일축하메시지" /><category term="생일편지" /><category term="마음전하기" /><summary>결론부터: 생일 축하 메시지는 세 문장이면 충분합니다. 이름을 부르며 축하하고, 그 사람과 함께한 일을 하나 떠올리고, 바라는 말로 맺으면 됩니다. 함께한 일이 빠지면 누구에게 보내도 되는 문장이 되고, 들어가면 그 사람에게만 보낼 수 있는 문장이 됩니다.</summary><content type="html">&lt;p&gt;&lt;strong&gt;결론부터&lt;/strong&gt;: 생일 축하 메시지는 &lt;strong&gt;세 문장&lt;/strong&gt;이면 충분합니다. 이름을 부르며 축하하고, 그 사람과 &lt;strong&gt;함께한 일을 하나&lt;/strong&gt; 떠올리고, 바라는 말로 맺으면 됩니다. 함께한 일이 빠지면 누구에게 보내도 되는 문장이 되고, 들어가면 그 사람에게만 보낼 수 있는 문장이 됩니다.&lt;/p&gt;
+
+&lt;h2&gt;무엇이 달라지나 — 같은 친구에게 두 문장&lt;/h2&gt;
+
+&lt;ul&gt;
+&lt;li&gt;흔한 문장: "생일 축하해! 오늘 하루 행복하게 보내."&lt;/li&gt;
+&lt;li&gt;함께한 일을 넣은 문장: "민수, 생일 축하해. 비 오는 날 우산 하나로 같이 걸어온 거 기억나네."&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;첫 문장은 이름만 바꾸면 누구에게나 보낼 수 있습니다. 두 번째 문장은 그 비 오는 날을 같이 걸은 민수에게만 보낼 수 있습니다. 축하하는 마음은 같아도, 받는 사람에게 "나를 떠올리며 썼구나"가 보이는 곳은 이 한 줄입니다. (두 번째 문장은 아래 도구에 실제로 넣어 나온 초안입니다.)&lt;/p&gt;
+
+&lt;h2&gt;이렇게 세 문장만 쓰면 됩니다&lt;/h2&gt;
+
+&lt;p&gt;예를 들어 친구 지수에게 보낸다면 이렇게 씁니다.&lt;/p&gt;
+
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;지수야, 생일 축하해.&lt;/strong&gt; ← 첫 문장: 평소 부르는 이름으로 부르며 축하&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;작년 생일에 케이크 사 들고 야식 먹던 거 생각난다.&lt;/strong&gt; ← 둘째 문장: 함께한 일 하나&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;올해도 맛있는 거 같이 먹자.&lt;/strong&gt; ← 셋째 문장: 바라는 말&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;p&gt;둘째 문장이 가장 중요합니다. 같이 먹은 것, 같이 걸은 길, 도움받은 일처럼 작고 구체적인 장면 하나면 됩니다.&lt;/p&gt;
+
+&lt;h2&gt;받는 사람별 말투와 예시&lt;/h2&gt;
+
+&lt;p&gt;받는 사람이 누구냐에 따라 문장 끝이 달라집니다. 아래 예시는 쓰는 법을 보여 드리려고 만든 문장입니다.&lt;/p&gt;
+
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;&lt;th&gt;받는 사람&lt;/th&gt;&lt;th&gt;말투&lt;/th&gt;&lt;th&gt;예시&lt;/th&gt;&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;&lt;td&gt;친구&lt;/td&gt;&lt;td&gt;반말&lt;/td&gt;&lt;td&gt;지수야, 생일 축하해. 작년 생일에 케이크 사 들고 야식 먹던 거 생각난다. 올해도 맛있는 거 같이 먹자.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;연인이나 배우자&lt;/td&gt;&lt;td&gt;반말&lt;/td&gt;&lt;td&gt;생일 축하해. 처음 같이 본 영화 끝나고 한참 걸었던 길 아직 기억나. 오늘 저녁은 내가 살게.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;직장 동료나 후배&lt;/td&gt;&lt;td&gt;부드러운 존댓말(축하해요)&lt;/td&gt;&lt;td&gt;민수 씨, 생일 축하해요. 힘들 때 말없이 커피 사 들고 와 줬던 거 고마웠어요. 오늘은 일찍 들어가요.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;윗사람(상사, 선배, 선생님)&lt;/td&gt;&lt;td&gt;격식 있는 존댓말(축하드립니다)&lt;/td&gt;&lt;td&gt;김 부장님, 생일 축하드립니다. 처음 입사했을 때 모르는 것을 하나하나 알려 주셔서 감사했습니다. 늘 건강하시길 바랍니다.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;부모님이나 집안 어른&lt;/td&gt;&lt;td&gt;공손한 존댓말(생신 축하드려요)&lt;/td&gt;&lt;td&gt;어머니, 생신 축하드려요. 어릴 때 비 오는 날마다 우산 들고 데리러 와 주셨던 거 아직 기억해요. 오래 건강하세요.&lt;/td&gt;&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+
+&lt;h2&gt;함께한 일 고르는 요령&lt;/h2&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;큰 사건보다 작은 장면&lt;/strong&gt;: "늘 고마웠어"보다 "그날 커피 사 들고 와 줬던 일"이 더 또렷합니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;하나만&lt;/strong&gt;: 여러 개를 넣으면 길어지고 어느 것도 기억에 남지 않습니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;있었던 일만&lt;/strong&gt;: 상대가 기억하지 못하는 일을 만들어 넣으면 어색해집니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;어디에 보내는지 보기&lt;/strong&gt;: 단체 대화방이나 롤링페이퍼처럼 여럿이 보는 곳이면, 누가 봐도 괜찮은 일로 고릅니다.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;함께한 일만 적으면 초안을 만들어 주는 도구&lt;/h2&gt;
+
+&lt;p&gt;「마음 전하기 문구 도우미」는 세 가지만 묻습니다.&lt;/p&gt;
+
+&lt;ol&gt;
+&lt;li&gt;어떤 마음을 전할지: 생일, 결혼, 롤링페이퍼(퇴사나 송별) 중 하나&lt;/li&gt;
+&lt;li&gt;누구에게 보내는지: 친구, 연인이나 배우자, 직장 동료나 후배, 윗사람, 부모님이나 집안 어른, 또는 직접 입력. 고르면 말투가 정해집니다.&lt;/li&gt;
+&lt;li&gt;함께한 일 하나(5자에서 200자)와, 원하면 부르는 이름&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;p&gt;그러면 &lt;strong&gt;담백한 초안&lt;/strong&gt;과 &lt;strong&gt;따뜻한 초안&lt;/strong&gt; 두 가지가 나옵니다. 위 민수 예를 실제로 넣어 본 결과는 이랬습니다.&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;넣은 것: 생일, 친구, 함께한 일 "비 오는 날 우산 하나로 같이 걸어온 일", 부르는 이름 "민수"&lt;/li&gt;
+&lt;li&gt;담백: "민수, 생일 축하해. 비 오는 날 우산 하나로 같이 걸어온 거 기억나네."&lt;/li&gt;
+&lt;li&gt;따뜻: "민수야, 생일 축하해. 비 오는 날 우산 하나로 같이 걸었던 시간이 참 소중했어."&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;두 초안 모두 적은 장면을 그대로 살렸고, 친구에게 맞게 반말로 나왔습니다. 여기에 내 말 한 줄(예: "올해도 같이 걷자")을 더하면 내 메시지가 됩니다.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;알아 둘 점&lt;/strong&gt;&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;AI가 만든 초안입니다. 그대로 보내기보다 내 말로 다듬어 보내는 용도입니다.&lt;/li&gt;
+&lt;li&gt;적은 내용은 문구를 만들 때만 Google AI로 보내집니다. 전화번호나 주소 같은 개인정보는 적지 마세요.&lt;/li&gt;
+&lt;li&gt;만 18세 이상 이용할 수 있고, 시험 운영 중인 도구입니다.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;→ &lt;a href="https://secondbranch.kr/heart-note/?utm_source=blog&amp;amp;utm_medium=blog&amp;amp;utm_campaign=message-birthday"&gt;마음 전하기 문구 도우미&lt;/a&gt;&lt;/p&gt;
+
+&lt;h2&gt;정리&lt;/h2&gt;
+
+&lt;ul&gt;
+&lt;li&gt;생일 메시지는 세 문장: 이름 부르며 축하, 함께한 일 하나, 바라는 말&lt;/li&gt;
+&lt;li&gt;함께한 일은 작은 장면 하나, 실제로 있었던 일만&lt;/li&gt;
+&lt;li&gt;말투는 받는 사람에 맞게: 친구와 연인에게는 반말, 동료에게는 부드러운 존댓말, 윗사람에게는 격식 있는 존댓말, 부모님께는 공손한 존댓말&lt;/li&gt;
+&lt;li&gt;막히면 함께한 일만 적고 초안을 받아 내 말로 다듬기&lt;/li&gt;
+&lt;/ul&gt;</content></entry><entry><id>https://blog.secondbranch.kr/2026/11/solo-biz-8.html</id><title>2027 부가세 신고기간 총정리 — 1월 25일, 7월은 26일? 내 유형별 기한 (1인 사업자 실무 번외 3)</title><link rel="alternate" type="text/html" href="https://blog.secondbranch.kr/2026/11/solo-biz-8.html" /><published>2026-11-11T22:06:37+09:00</published><updated>2026-11-14T17:00:46+09:00</updated><category term="부가세신고기간" /><category term="2027부가세" /><category term="부가세신고" /><category term="개인사업자" /><category term="간이과세자" /><category term="세금신고일정" /><category term="1인사업자" /><summary>결론부터: 개인 일반과세자의 2027년 부가세 확정신고 기한은 1월 25일(월)과 7월 26일(월)입니다. 7월은 25일이 일요일이라 하루 밀립니다. 간이과세자는 1월 25일 한 번이 기본이고, 면세사업자는 부가세 신고 대신 2월 10일 사업장현황신고입니다. 4월·1…</summary><content type="html">&lt;p&gt;&lt;strong&gt;결론부터&lt;/strong&gt;: 개인 일반과세자의 2027년 부가세 확정신고 기한은 &lt;strong&gt;1월 25일(월)&lt;/strong&gt;과 &lt;strong&gt;7월 26일(월)&lt;/strong&gt;입니다. 7월은 25일이 일요일이라 하루 밀립니다. 간이과세자는 &lt;strong&gt;1월 25일 한 번&lt;/strong&gt;이 기본이고, 면세사업자는 부가세 신고 대신 &lt;strong&gt;2월 10일 사업장현황신고&lt;/strong&gt;입니다. 4월·10월은 신고가 아니라 &lt;strong&gt;고지서가 온 경우에만 내는 날&lt;/strong&gt;이고요. 아래에 유형별로 정리하고, 마지막에 내 유형만 골라 캘린더에 넣어 주는 도구를 붙였습니다.&lt;/p&gt;
 
 &lt;blockquote&gt;지난 편 → &lt;a href="https://blog.secondbranch.kr/2026/08/solo-biz-6.html"&gt;번외 2 — 1인 개발자의 사업 경비, 뭐가 되고 뭐가 안 되나&lt;/a&gt;&lt;/blockquote&gt;
 
