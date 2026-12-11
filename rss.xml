@@ -1,5 +1,62 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Second Branch</title><link>https://blog.secondbranch.kr/</link><description>1인 개발자가 직접 만든 앱과 웹 도구, 그리고 막혔던 지점까지 남긴 개발 기록.</description><language>ko</language><lastBuildDate>Thu, 10 Dec 2026 19:22:20 +0900</lastBuildDate><atom:link href="https://blog.secondbranch.kr/rss.xml" rel="self" type="application/rss+xml" /><item><title>생일 축하 메시지, 함께한 일 하나만 넣으면 달라집니다 — 친구, 동료, 윗사람 예시</title><link>https://blog.secondbranch.kr/2026/12/message-birthday.html</link><guid isPermaLink="true">https://blog.secondbranch.kr/2026/12/message-birthday.html</guid><pubDate>Thu, 10 Dec 2026 19:22:20 +0900</pubDate><category>생일축하메시지</category><category>생일축하문구</category><category>친구생일축하메시지</category><category>생일편지</category><category>마음전하기</category><description>&lt;p&gt;&lt;strong&gt;결론부터&lt;/strong&gt;: 생일 축하 메시지는 &lt;strong&gt;세 문장&lt;/strong&gt;이면 충분합니다. 이름을 부르며 축하하고, 그 사람과 &lt;strong&gt;함께한 일을 하나&lt;/strong&gt; 떠올리고, 바라는 말로 맺으면 됩니다. 함께한 일이 빠지면 누구에게 보내도 되는 문장이 되고, 들어가면 그 사람에게만 보낼 수 있는 문장이 됩니다.&lt;/p&gt;
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Second Branch</title><link>https://blog.secondbranch.kr/</link><description>1인 개발자가 직접 만든 앱과 웹 도구, 그리고 막혔던 지점까지 남긴 개발 기록.</description><language>ko</language><lastBuildDate>Fri, 11 Dec 2026 19:12:50 +0900</lastBuildDate><atom:link href="https://blog.secondbranch.kr/rss.xml" rel="self" type="application/rss+xml" /><item><title>스티로폼 버리는 법 총정리 — 분리수거 되는 것, 종량제 봉투로 가는 것 (물건별 분리배출 1)</title><link>https://blog.secondbranch.kr/2026/12/recycle-styrofoam.html</link><guid isPermaLink="true">https://blog.secondbranch.kr/2026/12/recycle-styrofoam.html</guid><pubDate>Fri, 11 Dec 2026 19:12:50 +0900</pubDate><category>스티로폼분리수거</category><category>스티로폼버리는법</category><category>분리수거</category><category>분리배출</category><category>재활용</category><description>&lt;p&gt;&lt;strong&gt;결론부터&lt;/strong&gt;: 하얀 스티로폼은 &lt;strong&gt;내용물을 비우고 헹군 뒤, 테이프, 택배 운송장, 스티커를 떼고&lt;/strong&gt; 스티로폼(발포합성수지)으로 분리배출합니다. 반대로 &lt;strong&gt;음식물 같은 이물질을 떼기 어려운 것, 다른 재질과 코팅되거나 붙어 있는 것, 건축용 단열재 스티로폼&lt;/strong&gt;은 분리배출 대상이 아닙니다. 아래는 환경부의 재활용품 분리배출 가이드라인을 기준으로 정리한 내용입니다.&lt;/p&gt;
+
+&lt;h2&gt;분리배출하는 법 — 세 가지만 지키면 됩니다&lt;/h2&gt;
+
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;비우고 헹구기&lt;/strong&gt;: 내용물을 비우고 물로 헹구는 등 이물질을 없앤 뒤 내놓습니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;다른 재질 떼기&lt;/strong&gt;: 테이프, 택배 운송장, 상표 스티커처럼 스티로폼이 아닌 것은 떼어 냅니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;가전제품 완충재는 반납 먼저&lt;/strong&gt;: TV 같은 전자제품을 살 때 딸려 온 스티로폼 완충재는 가급적 구입처로 반납하라는 것이 가이드라인의 권고입니다.&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;h2&gt;분리배출 대상인 스티로폼&lt;/h2&gt;
+
+&lt;ul&gt;
+&lt;li&gt;과일, 채소, 수산물, 고기를 담아 온 &lt;strong&gt;스티로폼 상자&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;전자제품 상자 안의 &lt;strong&gt;스티로폼 완충재&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;컵라면 용기&lt;/strong&gt;: 안에 남은 국물과 찌꺼기를 물에 한 번 헹군 뒤 내놓습니다.&lt;/li&gt;
+&lt;li&gt;반찬 가게의 &lt;strong&gt;일회용 스티로폼 접시&lt;/strong&gt;: 겉의 투명 랩을 벗기고, 안을 한 번 헹군 뒤 랩과 접시를 따로 내놓습니다.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;분리배출이 안 되는 스티로폼&lt;/h2&gt;
+
+&lt;ul&gt;
+&lt;li&gt;다른 재질과 &lt;strong&gt;코팅되거나 붙어 있는&lt;/strong&gt; 스티로폼&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;건축용 내장재나 외장재&lt;/strong&gt;(단열재 등) 스티로폼&lt;/li&gt;
+&lt;li&gt;음식물이나 기름 같은 &lt;strong&gt;이물질을 제거하기 어려운&lt;/strong&gt; 스티로폼&lt;/li&gt;
+&lt;li&gt;과일을 감싼 &lt;strong&gt;스티로폼 망&lt;/strong&gt;(서울시 기준 — 종량제 봉투)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;이런 것은 지자체 조례에 따라 종량제 봉투, 특수규격마대, 대형폐기물 중 하나로 처리합니다. 서울시 표준 기준은 음식물이 묻은 것, 과일 망, 코팅되거나 붙은 것은 &lt;strong&gt;종량제 봉투&lt;/strong&gt;, 건축용 내장재나 외장재 스티로폼은 &lt;strong&gt;대형폐기물&lt;/strong&gt;로 정리해 두었습니다. 양이 많거나 크면 사는 곳 구청 안내를 먼저 확인하세요.&lt;/p&gt;
+
+&lt;h2&gt;헷갈리는 경우&lt;/h2&gt;
+
+&lt;p&gt;&lt;strong&gt;음식물이 묻은 스티로폼&lt;/strong&gt;&lt;br&gt;
+가이드라인의 답은 "내용물은 비우고 가급적 깨끗이 씻어서, 테이프 등은 떼어서 배출"입니다. 씻어도 얼룩이나 기름이 빠지지 않으면 위에서 말한 이물질을 떼기 어려운 경우라서 분리배출 대상이 아닙니다.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;색깔 있는 스티로폼&lt;/strong&gt;&lt;br&gt;
+환경부 가이드라인에는 색깔 스티로폼을 따로 적어 두지 않았습니다. 다만 지자체에 따라 기준을 정해 둔 곳이 있습니다. 예를 들어 군산시 안내문은 하얀(무색) 스티로폼만 분리배출하고, &lt;strong&gt;유색 스티로폼은 일반쓰레기로 종량제 봉투&lt;/strong&gt;에 담으라고 안내합니다. 사는 곳 기준을 확인하세요.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;뽁뽁이(에어캡)&lt;/strong&gt;&lt;br&gt;
+스티로폼과 같이 상자에 들어 있지만 재질이 다릅니다. 가이드라인은 뽁뽁이를 &lt;strong&gt;비닐류&lt;/strong&gt;로 내놓으라고 안내합니다.&lt;/p&gt;
+
+&lt;h2&gt;사는 곳 기준도 꼭 확인하세요&lt;/h2&gt;
+
+&lt;p&gt;환경부 가이드라인에도 "품목별 분리배출 방법은 지자체별 여건에 따라 일부 달라질 수 있음"이라고 적혀 있습니다. 서울시는 자치구마다 달랐던 기준을 60여 개 품목의 표준 배출 기준으로 정리해 안내하고 있고, 군산시는 2024년 9월 23일부터 분리배출 기준을 지키지 않은 스티로폼과 비닐은 수거하지 않는다고 안내했습니다. 사는 곳 구청이나 주민센터 누리집이나 안내문에서 한 번 확인해 두면 편합니다.&lt;/p&gt;
+
+&lt;h2&gt;출처&lt;/h2&gt;
+
+&lt;ul&gt;
+&lt;li&gt;환경부, 재활용품 분리배출 가이드라인 — 발포합성수지(스티로폼) 배출 요령, 해당 품목과 비해당 품목, 자주 묻는 질문&lt;/li&gt;
+&lt;li&gt;서울시 환경 누리집, "헷갈리는 분리배출 기준, 서울시가 알려드립니다!"&lt;/li&gt;
+&lt;li&gt;군산시, 재활용품 분리배출 안내문(스티로폼, 비닐류)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;hr&gt;
+
+&lt;p&gt;저도 종량제 봉투 앞에서 "이건 어디에 버리지?" 하고 멈칫할 때가 많아서, 사진을 찍으면 버리는 법을 알려 주는 찰칵분리수거 앱을 만들었습니다. 지역마다 기준이 다른 물건은 사는 곳 안내를 꼭 함께 확인해 주세요.&lt;/p&gt;
+
+&lt;p&gt;→ &lt;a href="https://play.google.com/store/apps/details?id=com.recycleapp.recycle_app&amp;amp;referrer=utm_source%3Dblog%26utm_medium%3Dblog%26utm_campaign%3Drecycle-styrofoam"&gt;찰칵분리수거 (Google Play)&lt;/a&gt;&lt;/p&gt;</description></item><item><title>생일 축하 메시지, 함께한 일 하나만 넣으면 달라집니다 — 친구, 동료, 윗사람 예시</title><link>https://blog.secondbranch.kr/2026/12/message-birthday.html</link><guid isPermaLink="true">https://blog.secondbranch.kr/2026/12/message-birthday.html</guid><pubDate>Thu, 10 Dec 2026 19:22:20 +0900</pubDate><category>생일축하메시지</category><category>생일축하문구</category><category>친구생일축하메시지</category><category>생일편지</category><category>마음전하기</category><description>&lt;p&gt;&lt;strong&gt;결론부터&lt;/strong&gt;: 생일 축하 메시지는 &lt;strong&gt;세 문장&lt;/strong&gt;이면 충분합니다. 이름을 부르며 축하하고, 그 사람과 &lt;strong&gt;함께한 일을 하나&lt;/strong&gt; 떠올리고, 바라는 말로 맺으면 됩니다. 함께한 일이 빠지면 누구에게 보내도 되는 문장이 되고, 들어가면 그 사람에게만 보낼 수 있는 문장이 됩니다.&lt;/p&gt;
 
 &lt;h2&gt;무엇이 달라지나 — 같은 친구에게 두 문장&lt;/h2&gt;
 
@@ -1307,139 +1364,4 @@
 
 &lt;h2&gt;다음 편&lt;/h2&gt;
 
-&lt;p&gt;이번엔 콘텐츠였지만, 다음은 코드입니다. 수만 줄짜리 레거시 코드베이스를 &lt;strong&gt;Gemini와 Claude에게 역할을 나눠&lt;/strong&gt; 지도로 만든 이야기를 해보겠습니다. → &lt;a href="https://blog.secondbranch.kr/2026/08/ai-build-2.html"&gt;2편 — Gemini와 Claude로 레거시 코드베이스 지도 만들기&lt;/a&gt;&lt;/p&gt;</description></item><item><title>공고 알림봇 만들기 (11편·완결) — 봇이 알려준 공고로 이사를 검토했습니다</title><link>https://blog.secondbranch.kr/2026/08/notice-bot-11.html</link><guid isPermaLink="false">tag:blogger.com,1999:blog-3975351869409912032.post-1156251675731487291</guid><pubDate>Tue, 04 Aug 2026 20:30:13 +0900</pubDate><category>1인개발</category><category>개발 회고</category><category>공고 알림봇</category><category>자동화</category><description>&lt;p&gt;&lt;strong&gt;결론부터&lt;/strong&gt;: 45일 동안 공고 &lt;strong&gt;2,756건&lt;/strong&gt;을 수집해 필요한 것만 알림으로 받았습니다. 그중 한 건이 제 주거 계획을 실제로 검토하게 만들었고, &lt;strong&gt;저는 그 공고에 신청하지 않기로 했습니다.&lt;/strong&gt; 그런데도 이 봇은 제 값을 했습니다.&lt;/p&gt;
-
-&lt;blockquote&gt;지난 편 → &lt;a href="https://blog.secondbranch.kr/2026/08/notice-bot-10.html"&gt;10편 — Reddit이 API를 막아서 RSS로 우회했습니다&lt;/a&gt;&lt;/blockquote&gt;
-
-&lt;h2&gt;그날 폰이 울렸습니다&lt;/h2&gt;
-
-&lt;p&gt;7월 29일 저녁 여섯 시 십팔 분. 봇이 LH 공고 목록을 가져와 신규 열 건을 알렸습니다. 그중 하나가 이거였어요.&lt;/p&gt;
-
-&lt;pre&gt;[lh] 의정부지역 10년 공공임대주택 예비입주자모집 공고(무순위)&lt;/pre&gt;
-
-&lt;p&gt;버튼을 눌러 공고 페이지로 들어갔고, 공고문 PDF 네 개를 받았습니다. 그리고 그걸 놓고 &lt;strong&gt;공공임대가 뭔지부터&lt;/strong&gt; 따져봤어요. 저는 그때 10년 공공임대와 국민임대의 차이도 몰랐습니다.&lt;/p&gt;
-
-&lt;p&gt;알림에서 분석 착수까지 &lt;strong&gt;36분&lt;/strong&gt;이 걸렸습니다.&lt;/p&gt;
-
-&lt;h2&gt;접수 13일 전이었습니다&lt;/h2&gt;
-
-&lt;p&gt;여기가 중요합니다. 그 공고의 접수기간은 &lt;strong&gt;8월 11일부터 12일까지&lt;/strong&gt;, 이틀뿐이었어요.&lt;/p&gt;
-
-&lt;p&gt;제가 손으로 찾고 있었다면 어땠을까요. 1편에서 말한 대로 저는 사이트를 매주 순회했습니다. 잘해야 주 1회고, 바쁘면 건너뛰었어요. &lt;strong&gt;이틀짜리 접수 창을 놓칠 확률이 꽤 높았습니다.&lt;/strong&gt;&lt;/p&gt;
-
-&lt;p&gt;봇은 그걸 접수 13일 전에 가져왔습니다. &lt;strong&gt;급하게 결정하지 않을 시간&lt;/strong&gt;을 확보한 거죠.&lt;/p&gt;
-
-&lt;h2&gt;그리고 신청하지 않기로 했습니다&lt;/h2&gt;
-
-&lt;p&gt;며칠 더 들여다보고 나서, 저는 &lt;strong&gt;접수하지 않기로 결정했습니다.&lt;/strong&gt;&lt;/p&gt;
-
-&lt;p&gt;이 글을 "봇 덕분에 집을 구했습니다"로 끝내면 좋았겠지만 사실이 아닙니다. 봇은 제게 집을 주지 않았어요.&lt;/p&gt;
-
-&lt;p&gt;대신 이걸 줬습니다.&lt;/p&gt;
-
-&lt;table border="1" cellpadding="8" cellspacing="0"&gt;
-&lt;thead&gt;
-&lt;tr&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;봇이 없었다면&lt;/th&gt;&lt;th&gt;봇이 있었더니&lt;/th&gt;&lt;/tr&gt;
-&lt;/thead&gt;
-&lt;tbody&gt;
-&lt;tr&gt;&lt;td&gt;그 공고를&lt;/td&gt;&lt;td&gt;몰랐을 수 있음&lt;/td&gt;&lt;td&gt;&lt;strong&gt;접수 13일 전에 알았음&lt;/strong&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;판단 시간&lt;/td&gt;&lt;td&gt;없거나 촉박&lt;/td&gt;&lt;td&gt;열흘 넘게&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;결정&lt;/td&gt;&lt;td&gt;못 함&lt;/td&gt;&lt;td&gt;&lt;strong&gt;안 하기로 결정&lt;/strong&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;/tbody&gt;
-&lt;/table&gt;
-
-&lt;p&gt;&lt;strong&gt;"모르고 지나간 것"과 "알고 안 한 것"은 다릅니다.&lt;/strong&gt; 결과는 똑같이 "그 집에 안 살게 됐다"인데, 전자는 선택이 아니고 후자는 선택이에요.&lt;/p&gt;
-
-&lt;p&gt;알림봇의 값어치가 여기 있었습니다. &lt;strong&gt;결정을 대신해주는 게 아니라, 결정할 재료를 제때 손에 쥐게 해주는 것.&lt;/strong&gt;&lt;/p&gt;
-
-&lt;h2&gt;45일 동안 이만큼 돌았습니다&lt;/h2&gt;
-
-&lt;p&gt;숫자로 정리하면 이렇습니다.&lt;/p&gt;
-
-&lt;table border="1" cellpadding="8" cellspacing="0"&gt;
-&lt;thead&gt;
-&lt;tr&gt;&lt;th&gt;항목&lt;/th&gt;&lt;th&gt;값&lt;/th&gt;&lt;/tr&gt;
-&lt;/thead&gt;
-&lt;tbody&gt;
-&lt;tr&gt;&lt;td&gt;가동 기간&lt;/td&gt;&lt;td&gt;&lt;strong&gt;45일&lt;/strong&gt; (6/20~8/4)&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;수집 소스&lt;/td&gt;&lt;td&gt;&lt;strong&gt;7종&lt;/strong&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;누적 수집&lt;/td&gt;&lt;td&gt;&lt;strong&gt;2,756건&lt;/strong&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;중복 판별 키&lt;/td&gt;&lt;td&gt;2,757개 / 504KB&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;로그&lt;/td&gt;&lt;td&gt;31만 줄&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;재시작&lt;/td&gt;&lt;td&gt;48회 (PC 켤 때마다)&lt;/td&gt;&lt;/tr&gt;
-&lt;/tbody&gt;
-&lt;/table&gt;
-
-&lt;p&gt;소스별로는 기업마당이 1,746건으로 압도적이고, LH·든든전세가 각 300건 안팎입니다.&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;지역 필터를 붙인 뒤&lt;/strong&gt;로는 알림이 이렇게 줄었어요.&lt;/p&gt;
-
-&lt;pre&gt;신규 139건 → 알림 57건 / 차단 82건&lt;/pre&gt;
-
-&lt;p&gt;수집은 다 하고 &lt;strong&gt;알림만 거르는 구조&lt;/strong&gt;입니다. 차단된 82건도 파일에 남아 있어서, 나중에 다른 지역을 찾고 싶으면 꺼내볼 수 있어요.&lt;/p&gt;
-
-&lt;h2&gt;시리즈를 쓰면서 알게 된 것&lt;/h2&gt;
-
-&lt;p&gt;열한 편을 쓰는 동안 예상 못 한 게 있었습니다. &lt;strong&gt;같은 종류의 고장이 세 번 나왔어요.&lt;/strong&gt;&lt;/p&gt;
-
-&lt;table border="1" cellpadding="8" cellspacing="0"&gt;
-&lt;thead&gt;
-&lt;tr&gt;&lt;th&gt;편&lt;/th&gt;&lt;th&gt;무엇이&lt;/th&gt;&lt;th&gt;어떻게&lt;/th&gt;&lt;/tr&gt;
-&lt;/thead&gt;
-&lt;tbody&gt;
-&lt;tr&gt;&lt;td&gt;6편&lt;/td&gt;&lt;td&gt;든든전세 10건&lt;/td&gt;&lt;td&gt;제목이 겹쳐 조용히 사라짐&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;9편&lt;/td&gt;&lt;td&gt;아이디어 76건&lt;/td&gt;&lt;td&gt;로컬 모델이 꺼져 있어 조용히 탈락&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;10편&lt;/td&gt;&lt;td&gt;서브레딧 4개&lt;/td&gt;&lt;td&gt;호출 제한에 걸려 조용히 유실&lt;/td&gt;&lt;/tr&gt;
-&lt;/tbody&gt;
-&lt;/table&gt;
-
-&lt;p&gt;셋 다 &lt;strong&gt;봇이 죽지 않았습니다.&lt;/strong&gt; 계속 돌고, 알림은 오고, 로그엔 경고만 찍혔어요. 그래서 몰랐습니다.&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;고장은 시끄럽게 나야 고쳐집니다.&lt;/strong&gt; 조용히 절반만 죽는 상태가 가장 위험했어요. 10편의 서브레딧 문제는 &lt;strong&gt;블로그를 쓰려고 로그를 세다가&lt;/strong&gt; 처음 발견했습니다. 두 달 넘게 모르고 있었던 거죠.&lt;/p&gt;
-
-&lt;p&gt;이게 이 시리즈를 쓴 부수 효과였습니다. &lt;strong&gt;글로 정리하려면 숫자를 세야 하고, 세면 실태가 드러납니다.&lt;/strong&gt;&lt;/p&gt;
-
-&lt;h2&gt;아직 안 고친 것들&lt;/h2&gt;
-
-&lt;p&gt;완성됐다고 쓰고 싶지만 그것도 사실이 아닙니다. 지금 알고도 안 고친 게 이만큼 남아 있어요.&lt;/p&gt;
-
-&lt;ul&gt;
-&lt;li&gt;든든전세 필드명 오타 하나 때문에 &lt;strong&gt;10건이 계속 유실&lt;/strong&gt; 중&lt;/li&gt;
-&lt;li&gt;Reddit 서브레딧 &lt;strong&gt;4개가 여전히 막혀&lt;/strong&gt; 있음&lt;/li&gt;
-&lt;li&gt;LH API가 요즘 &lt;strong&gt;타임아웃을 자주&lt;/strong&gt; 냅니다. 재시도 로직이 없어요&lt;/li&gt;
-&lt;li&gt;클라우드에 안 올려서 &lt;strong&gt;PC를 끄면 멈춥니다&lt;/strong&gt;&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;p&gt;급한 것부터 하다 보니 밀렸습니다. 그런데 이게 나쁘지만은 않다고 생각해요. &lt;strong&gt;본업이 도는 동안 곁가지를 미루는 것&lt;/strong&gt;은 1인 개발에서 어쩔 수 없는 선택이고, 적어놨으니 잊지는 않습니다.&lt;/p&gt;
-
-&lt;h2&gt;정리 — 만들 만했나&lt;/h2&gt;
-
-&lt;p&gt;돌아보면 이 봇은 &lt;strong&gt;작은 도구&lt;/strong&gt;입니다. 새로운 기술은 하나도 없어요. API를 부르고, 본 것을 기억하고, 새 것만 알리는 게 전부입니다.&lt;/p&gt;
-
-&lt;p&gt;그런데 45일 동안 하루도 안 빠지고 돌았고, 제가 몰랐을 선택지를 하나 손에 쥐게 해줬습니다. 그거면 충분히 남는 장사였어요.&lt;/p&gt;
-
-&lt;p&gt;시작이 이랬습니다 — &lt;strong&gt;"공고를 손으로 찾다 지쳤다."&lt;/strong&gt; 그 불편 하나가 열한 편짜리 삽질이 됐고, 지금은 폰이 알려줍니다.&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;내가 불편한 것을 내가 고친다.&lt;/strong&gt; 이 시리즈가 결국 하고 싶었던 말은 그것뿐입니다. 읽어주셔서 고맙습니다.&lt;/p&gt;
-
-&lt;hr&gt;
-
-&lt;h2&gt;이 시리즈 전체&lt;/h2&gt;
-
-&lt;ol&gt;
-&lt;li&gt;&lt;a href="https://blog.secondbranch.kr/2026/07/notice-bot-1.html"&gt;손으로 찾다 지쳤습니다&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://blog.secondbranch.kr/2026/07/notice-bot-2.html"&gt;인증키가 필요 없는 공공 API도 있습니다&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://blog.secondbranch.kr/2026/07/notice-bot-3.html"&gt;목록에 없는 API를 직접 찾아냈습니다&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://blog.secondbranch.kr/2026/07/notice-bot-4.html"&gt;API마다 응답 구조가 달랐습니다&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://blog.secondbranch.kr/2026/08/notice-bot-5.html"&gt;같은 공고가 계속 왔습니다&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://blog.secondbranch.kr/2026/08/notice-bot-6.html"&gt;한 공고가 일곱 번 올 뻔했습니다&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://blog.secondbranch.kr/2026/08/notice-bot-7.html"&gt;텔레그램 봇 인라인 키보드로 버튼을 달았습니다&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://blog.secondbranch.kr/2026/08/notice-bot-8.html"&gt;윈도우 작업 스케줄러로 파이썬 봇을 자동 실행했습니다&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://blog.secondbranch.kr/2026/08/notice-bot-9.html"&gt;LM Studio 로컬 LLM으로 수집 결과를 걸렀습니다&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://blog.secondbranch.kr/2026/08/notice-bot-10.html"&gt;Reddit이 API를 막아서 RSS로 우회했습니다&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;봇이 알려준 공고로 이사를 검토했습니다&lt;/strong&gt; (이 글)&lt;/li&gt;
-&lt;/ol&gt;
-
-&lt;hr&gt;
-
-&lt;p&gt;(이전 편: &lt;a href="https://blog.secondbranch.kr/2026/08/notice-bot-10.html"&gt;10편 — Reddit이 API를 막아서 RSS로 우회했습니다&lt;/a&gt;)&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;이번엔 콘텐츠였지만, 다음은 코드입니다. 수만 줄짜리 레거시 코드베이스를 &lt;strong&gt;Gemini와 Claude에게 역할을 나눠&lt;/strong&gt; 지도로 만든 이야기를 해보겠습니다. → &lt;a href="https://blog.secondbranch.kr/2026/08/ai-build-2.html"&gt;2편 — Gemini와 Claude로 레거시 코드베이스 지도 만들기&lt;/a&gt;&lt;/p&gt;</description></item></channel></rss>
