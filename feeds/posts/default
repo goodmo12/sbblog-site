@@ -1,5 +1,49 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ko"><title>Second Branch</title><subtitle>1인 개발자가 직접 만든 앱과 웹 도구, 그리고 막혔던 지점까지 남긴 개발 기록.</subtitle><id>tag:blogger.com,1999:blog-3975351869409912032</id><link rel="alternate" type="text/html" href="https://blog.secondbranch.kr/" /><link rel="self" type="application/atom+xml" href="https://blog.secondbranch.kr/feed.xml" /><updated>2026-12-11T19:12:50+09:00</updated><author><name>Second Branch</name></author><entry><id>https://blog.secondbranch.kr/2026/12/recycle-styrofoam.html</id><title>스티로폼 버리는 법 총정리 — 분리수거 되는 것, 종량제 봉투로 가는 것 (물건별 분리배출 1)</title><link rel="alternate" type="text/html" href="https://blog.secondbranch.kr/2026/12/recycle-styrofoam.html" /><published>2026-12-11T19:12:50+09:00</published><updated>2026-12-11T19:12:50+09:00</updated><category term="스티로폼분리수거" /><category term="스티로폼버리는법" /><category term="분리수거" /><category term="분리배출" /><category term="재활용" /><summary>결론부터: 하얀 스티로폼은 내용물을 비우고 헹군 뒤, 테이프, 택배 운송장, 스티커를 떼고 스티로폼(발포합성수지)으로 분리배출합니다. 반대로 음식물 같은 이물질을 떼기 어려운 것, 다른 재질과 코팅되거나 붙어 있는 것, 건축용 단열재 스티로폼은 분리배출 대상이 아닙니…</summary><content type="html">&lt;p&gt;&lt;strong&gt;결론부터&lt;/strong&gt;: 하얀 스티로폼은 &lt;strong&gt;내용물을 비우고 헹군 뒤, 테이프, 택배 운송장, 스티커를 떼고&lt;/strong&gt; 스티로폼(발포합성수지)으로 분리배출합니다. 반대로 &lt;strong&gt;음식물 같은 이물질을 떼기 어려운 것, 다른 재질과 코팅되거나 붙어 있는 것, 건축용 단열재 스티로폼&lt;/strong&gt;은 분리배출 대상이 아닙니다. 아래는 환경부의 재활용품 분리배출 가이드라인을 기준으로 정리한 내용입니다.&lt;/p&gt;
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ko"><title>Second Branch</title><subtitle>1인 개발자가 직접 만든 앱과 웹 도구, 그리고 막혔던 지점까지 남긴 개발 기록.</subtitle><id>tag:blogger.com,1999:blog-3975351869409912032</id><link rel="alternate" type="text/html" href="https://blog.secondbranch.kr/" /><link rel="self" type="application/atom+xml" href="https://blog.secondbranch.kr/feed.xml" /><updated>2026-12-12T10:32:05+09:00</updated><author><name>Second Branch</name></author><entry><id>https://blog.secondbranch.kr/2026/12/ddalkkak-curse.html</id><title>딸깍의 저주, 화면은 멀쩡한데 로그인이 안 됩니다</title><link rel="alternate" type="text/html" href="https://blog.secondbranch.kr/2026/12/ddalkkak-curse.html" /><published>2026-12-12T10:32:05+09:00</published><updated>2026-12-12T10:32:05+09:00</updated><category term="바이브코딩" /><category term="딸깍" /><category term="AI코딩" /><category term="LLM" /><category term="1인개발" /><summary>서비스를 여는 날을 떠올려 보십시오. 서버도 빌렸고 광고도 맡겼고, 여기저기 계약서에 이름을 적었습니다. 화면은 AI가 만들어 줬고, 눌러 볼 때마다 잘 넘어갔습니다. 문을 열고 얼마 지나지 않아 로그인이 안 된다는 전화가 옵니다. 어디가 잘못됐는지 모르니, 할 수…</summary><content type="html">&lt;p&gt;서비스를 여는 날을 떠올려 보십시오. 서버도 빌렸고 광고도 맡겼고, 여기저기 계약서에 이름을 적었습니다. 화면은 AI가 만들어 줬고, 눌러 볼 때마다 잘 넘어갔습니다. 문을 열고 얼마 지나지 않아 로그인이 안 된다는 전화가 옵니다. 어디가 잘못됐는지 모르니, 할 수 있는 일은 AI에게 고쳐 달라고 다시 말하는 것뿐입니다.&lt;/p&gt;
+
+&lt;h2&gt;고쳤더니 이번에는 다른 곳이 안 됩니다&lt;/h2&gt;
+
+&lt;p&gt;다시 말하면 AI는 금방 고쳐 줍니다. 로그인이 됩니다. 그런데 이번에는 조금 전까지 잘 열리던 화면이 안 열립니다. 그것도 고쳐 달라고 하면 또 금방 고쳐 주고, 얼마 있다가 또 전화가 옵니다.&lt;/p&gt;
+
+&lt;p&gt;로그인이 왜 안 됐는지 모르는 채로 고쳤으니, 고치면서 무엇을 건드렸는지도 모릅니다. 만들 때 아낀 시간이 이렇게 도로 나갑니다. 그동안에도 계약은 살아 있고, 돈은 제날짜에 빠져나갑니다.&lt;/p&gt;
+
+&lt;p&gt;어느 한 사람의 이야기를 옮긴 것은 아닙니다. 딸깍만 믿고 문을 열면 일이 이런 순서로 꼬일 수 있다는 그림입니다. 몇 마디 말하고 버튼 한 번 누르면 결과물이 나오는 것, 요즘은 그걸 딸깍이라고 부릅니다.&lt;/p&gt;
+
+&lt;h2&gt;눌러 봤을 때는 다 됐습니다&lt;/h2&gt;
+
+&lt;p&gt;억울할 만합니다. 분명히 눌러 봤고, 그때는 다 됐으니까요.&lt;/p&gt;
+
+&lt;p&gt;그런데 만든 사람은 될 만한 길로 누릅니다. 이메일을 제대로 적고, 비밀번호를 맞게 넣습니다. 문을 열면 비밀번호를 세 번 틀린 사람이 들어오고, 가입하다 말고 한참 뒤에 돌아온 사람이 들어옵니다. 그 길은 아직 아무도 눌러 보지 않았습니다.&lt;/p&gt;
+
+&lt;p&gt;만드는 값은 많이 내려갔습니다. 확인하는 값은 별로 내려가지 않았습니다. 이렇게도 눌러 보고 저렇게도 눌러 보는 일은 여전히 누군가의 시간을 씁니다. 게다가 화면이 먼저 그럴듯하게 나오니, 그 시간을 써야 한다는 것조차 잊기 쉽습니다.&lt;/p&gt;
+
+&lt;p&gt;저도 얼마 전에 AI를 시켜 글자 칸 하나에 제목을 넣는 기능을 만들었습니다. 100줄이면 될 줄 알았는데 300줄쯤 됐습니다. 그러고도 고칠 때마다 그동안 쌓아 둔 자동 시험 1,500여 개를 다시 돌립니다. 시험이 다 통과해도 마지막에는 화면을 눈으로 봅니다.&lt;/p&gt;
+
+&lt;h2&gt;제 현황판도 멀쩡해 보였습니다&lt;/h2&gt;
+
+&lt;p&gt;AI에게 맡긴 일이 지금 돌고 있는지 한눈에 보려고, 현황판도 AI에게 만들어 달라고 했습니다. 그런데 첫 판은 일이 한창 돌고 있는데도 없음이라고 보여 줬습니다. 아직 끝나지 않은 일을 끝난 것으로 세고 있었습니다.&lt;/p&gt;
+
+&lt;p&gt;고친 곳은 딱 한 줄이었습니다. 이런 잘못은 화면이 너무 멀쩡해서 알아채기가 어렵습니다. 빨간 오류라도 떴으면 바로 이상하다고 했을 텐데, 없음이라는 두 글자는 아무 일도 없는 얼굴을 하고 있습니다. 돌고 있는 일이 있다는 걸 모르고 봤다면 없나 보다 하고 지나갔을 화면입니다.&lt;/p&gt;
+
+&lt;h2&gt;혼자 쓸 거라면 딸깍으로 충분합니다&lt;/h2&gt;
+
+&lt;p&gt;그렇다고 딸깍을 하지 말자는 이야기는 아닙니다. 제 현황판은 틀려도 저만 잠깐 헷갈리고, 고치면 그만입니다. 혼자 쓰는 도구, 이런 걸 만들고 싶다고 보여 줄 시안, 한 번 쓰고 버릴 것은 딸깍으로 충분합니다. 그런 것까지 일일이 시험하고 있으면 그 시간이 더 아깝습니다.&lt;/p&gt;
+
+&lt;p&gt;문을 열었다가 첫머리처럼 되는 사람이 얼마나 많은지는 저도 모릅니다. 잘된 사람은 조용하고, 안된 이야기만 멀리 퍼지는 것일 수도 있습니다.&lt;/p&gt;
+
+&lt;h2&gt;딸깍의 저주&lt;/h2&gt;
+
+&lt;p&gt;제 현황판도 틀렸고, 첫머리의 그 서비스도 틀렸습니다. 저는 한 줄 고치고 끝났는데 그 사람은 전화기를 붙들고 있습니다. 거기에는 남의 돈과 시간이 걸려 있기 때문입니다.&lt;/p&gt;
+
+&lt;p&gt;딸깍으로 되는 것은 보여 주는 데까지입니다. 그런데 보여 준 화면이 하도 그럴듯해서, 확인을 건너뛴 채 계약서에 이름을 적는 순간이 있습니다. 저는 그때 걸리는 것을 딸깍의 저주라고 부릅니다. AI가 거는 저주는 아닙니다. 건너뛴 사람이 자기에게 겁니다.&lt;/p&gt;
+
+&lt;h2&gt;그 전화를 누가 받나요&lt;/h2&gt;
+
+&lt;p&gt;이 글은 2026년 12월에 썼습니다. 모델은 계속 좋아질 테고, 로그인쯤은 한 번에 제대로 만들어 주는 날이 올 수도 있습니다. 확인하는 일도 많이 거들어 줄 것입니다.&lt;/p&gt;
+
+&lt;p&gt;그래도 돈을 낸 손님은 모델에게 전화하지 않습니다. 문을 연 사람에게 전화합니다.&lt;/p&gt;
+
+&lt;p&gt;그러니 계약서에 이름을 적기 전에 그날을 한 번만 떠올려 봤으면 합니다. 문을 열었고, 전화가 울리고, 로그인이 안 된다고 합니다. 그 전화를 누가 받나요. 받은 사람은 어디부터 봐야 하는지 알고 있나요.&lt;/p&gt;</content></entry><entry><id>https://blog.secondbranch.kr/2026/12/recycle-styrofoam.html</id><title>스티로폼 버리는 법 총정리 — 분리수거 되는 것, 종량제 봉투로 가는 것 (물건별 분리배출 1)</title><link rel="alternate" type="text/html" href="https://blog.secondbranch.kr/2026/12/recycle-styrofoam.html" /><published>2026-12-11T19:12:50+09:00</published><updated>2026-12-11T19:12:50+09:00</updated><category term="스티로폼분리수거" /><category term="스티로폼버리는법" /><category term="분리수거" /><category term="분리배출" /><category term="재활용" /><summary>결론부터: 하얀 스티로폼은 내용물을 비우고 헹군 뒤, 테이프, 택배 운송장, 스티커를 떼고 스티로폼(발포합성수지)으로 분리배출합니다. 반대로 음식물 같은 이물질을 떼기 어려운 것, 다른 재질과 코팅되거나 붙어 있는 것, 건축용 단열재 스티로폼은 분리배출 대상이 아닙니…</summary><content type="html">&lt;p&gt;&lt;strong&gt;결론부터&lt;/strong&gt;: 하얀 스티로폼은 &lt;strong&gt;내용물을 비우고 헹군 뒤, 테이프, 택배 운송장, 스티커를 떼고&lt;/strong&gt; 스티로폼(발포합성수지)으로 분리배출합니다. 반대로 &lt;strong&gt;음식물 같은 이물질을 떼기 어려운 것, 다른 재질과 코팅되거나 붙어 있는 것, 건축용 단열재 스티로폼&lt;/strong&gt;은 분리배출 대상이 아닙니다. 아래는 환경부의 재활용품 분리배출 가이드라인을 기준으로 정리한 내용입니다.&lt;/p&gt;
 
 &lt;h2&gt;분리배출하는 법 — 세 가지만 지키면 됩니다&lt;/h2&gt;
 
