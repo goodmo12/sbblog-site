@@ -1,5 +1,68 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Second Branch</title><link>https://blog.secondbranch.kr/</link><description>1인 개발자가 직접 만든 앱과 웹 도구, 그리고 막혔던 지점까지 남긴 개발 기록.</description><language>ko</language><lastBuildDate>Mon, 14 Dec 2026 20:21:43 +0900</lastBuildDate><atom:link href="https://blog.secondbranch.kr/rss.xml" rel="self" type="application/rss+xml" /><item><title>우산 버리는 법 총정리 — 분리해서 낼 때, 종량제 봉투에 넣을 때 (물건별 분리배출 2)</title><link>https://blog.secondbranch.kr/2026/12/recycle-umbrella.html</link><guid isPermaLink="true">https://blog.secondbranch.kr/2026/12/recycle-umbrella.html</guid><pubDate>Mon, 14 Dec 2026 20:21:43 +0900</pubDate><category>우산버리는법</category><category>우산분리수거</category><category>분리수거</category><category>분리배출</category><category>재활용</category><description>&lt;p&gt;&lt;strong&gt;결론부터&lt;/strong&gt;: 환경부 가이드라인 기준으로 우산은 &lt;strong&gt;뼈대와 비닐을 분리할 수 있으면 각각 분리수거함으로, 분리가 어려우면 종량제 봉투로&lt;/strong&gt; 버립니다. 다만 서울시 표준 기준은 우산을 &lt;strong&gt;대형폐기물&lt;/strong&gt;로 처리하도록 안내합니다. 사는 곳에 따라 답이 다른 물건이라, 내놓기 전에 구청 기준을 한 번 확인하는 것이 좋습니다.&lt;/p&gt;
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Second Branch</title><link>https://blog.secondbranch.kr/</link><description>1인 개발자가 직접 만든 앱과 웹 도구, 그리고 막혔던 지점까지 남긴 개발 기록.</description><language>ko</language><lastBuildDate>Tue, 15 Dec 2026 19:58:34 +0900</lastBuildDate><atom:link href="https://blog.secondbranch.kr/rss.xml" rel="self" type="application/rss+xml" /><item><title>결혼 축하 메시지, 추억 하나와 두 사람에게 바라는 말이면 됩니다 — 친구, 동료, 윗사람 예시</title><link>https://blog.secondbranch.kr/2026/12/message-wedding.html</link><guid isPermaLink="true">https://blog.secondbranch.kr/2026/12/message-wedding.html</guid><pubDate>Tue, 15 Dec 2026 19:58:34 +0900</pubDate><category>결혼축하메세지</category><category>결혼축하메시지</category><category>결혼축하문구</category><category>친구결혼축하메세지</category><category>마음전하기</category><description>&lt;p&gt;결혼 축하 메시지는 &lt;strong&gt;세 문장&lt;/strong&gt;이면 충분합니다. 축하한다고 말하고, 그 사람과 &lt;strong&gt;함께한 일을 하나&lt;/strong&gt; 떠올리고, &lt;strong&gt;두 사람에게&lt;/strong&gt; 바라는 말로 맺습니다. 추억은 한 사람과 나눈 것이어도, 마지막 문장은 두 사람에게 건네는 것이 생일 축하와 다른 점입니다.&lt;/p&gt;
+
+&lt;h2&gt;받는 사람별 예시&lt;/h2&gt;
+
+&lt;p&gt;쓰는 법을 보여 드리려고 만든 문장입니다. 가운데 문장을 내 추억으로 바꿔 쓰세요.&lt;/p&gt;
+
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;&lt;th&gt;받는 사람&lt;/th&gt;&lt;th&gt;예시&lt;/th&gt;&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;&lt;td&gt;친구&lt;/td&gt;&lt;td&gt;지훈아, 결혼 축하해. 대학 때 밤새 과제하다 같이 라면 끓여 먹던 거 생각난다. 둘이 오래오래 재미있게 살아.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;직장 동료나 후배&lt;/td&gt;&lt;td&gt;민수 씨, 결혼 축하해요. 야근할 때 커피 챙겨 줬던 거 아직도 고마워요. 두 분 늘 행복하세요.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;윗사람(상사, 선배, 선생님)&lt;/td&gt;&lt;td&gt;김 선배님, 결혼을 축하드립니다. 처음 입사했을 때 모르는 것을 하나하나 알려 주셔서 감사했습니다. 두 분이 늘 건강하고 행복하시길 바랍니다.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;이모, 삼촌 같은 친척 어른&lt;/td&gt;&lt;td&gt;이모, 결혼 축하드려요. 어릴 때 방학마다 같이 놀아 주셨던 거 아직 기억해요. 두 분 행복하게 지내세요.&lt;/td&gt;&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+
+&lt;h2&gt;짧게 쓸 때&lt;/h2&gt;
+
+&lt;p&gt;봉투나 카드처럼 자리가 좁거나 떠오르는 추억이 없으면, 가운데 문장을 빼고 두 문장만 씁니다.&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;친구: "결혼 축하해. 둘이 오래오래 재미있게 살아."&lt;/li&gt;
+&lt;li&gt;직장 동료: "결혼 축하해요. 두 분 늘 행복하세요."&lt;/li&gt;
+&lt;li&gt;윗사람: "결혼을 축하드립니다. 두 분의 앞날에 좋은 일이 가득하시길 바랍니다."&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;결혼식에 못 갈 때&lt;/h2&gt;
+
+&lt;p&gt;축하를 먼저 하고, 못 가서 미안하다는 말은 한 번만 짧게 합니다.&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;친구: "결혼 축하해. 식에 못 가서 미안해. 다음에 셋이 같이 밥 먹자."&lt;/li&gt;
+&lt;li&gt;직장 동료: "결혼 축하해요. 식에 못 가서 미안해요. 두 분 행복하세요."&lt;/li&gt;
+&lt;li&gt;윗사람: "결혼을 축하드립니다. 직접 찾아뵙지 못해 죄송합니다. 두 분이 늘 행복하시길 바랍니다."&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;어떤 추억을 넣을까&lt;/h2&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;배우자가 함께 읽어도 괜찮은 일&lt;/strong&gt;로 고릅니다. 지난 연애 이야기나 당사자가 숨기고 싶을 실수담은 뺍니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;작은 장면 하나&lt;/strong&gt;면 됩니다. "늘 고마웠어"보다 "야근할 때 커피 챙겨 줬던 일"이 또렷합니다.&lt;/li&gt;
+&lt;li&gt;배우자를 잘 모르면 아는 척하지 말고 "두 분 행복하세요"로 충분합니다.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;문장이 안 나올 때 쓰는 도구&lt;/h2&gt;
+
+&lt;p&gt;마음 전하기 문구 도우미는 함께한 일 하나를 적으면 초안을 두 가지로 써 주는 웹 도구입니다. 결혼을 고르고 친구, 직장 동료나 후배, 윗사람 중에서 고르면 말투가 정해집니다. 이모나 처남처럼 목록에 없는 사이는 직접 적고 말투를 고르면 됩니다.&lt;/p&gt;
+
+&lt;p&gt;12월 15일에 친구, "대학 때 같이 밤새 과제하던 일", 부르는 말 "지훈"을 넣어 나온 초안입니다.&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;담백하게: "지훈아, 결혼 축하해. 대학 때 우리 밤새 같이 과제하던 기억이 나네."&lt;/li&gt;
+&lt;li&gt;따뜻하게: "지훈아, 결혼 정말 축하해. 대학 때 너랑 밤새 과제하던 시간이 아직도 생생한데 벌써 결혼을 하다니 정말 기뻐."&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;추억은 들어갔지만 두 사람에게 바라는 말은 없습니다. 이럴 때 "둘이 오래오래 재미있게 살아" 같은 마지막 문장을 직접 붙이면 됩니다.&lt;/p&gt;
+
+&lt;p&gt;AI가 만든 초안이니 내 말로 다듬어 보내세요. 적은 내용은 문구를 만들 때만 Google AI로 보내지며, 전화번호나 주소는 적지 마세요. 만 18세 이상 이용할 수 있고 시험 운영 중입니다.&lt;/p&gt;
+
+&lt;p&gt;→ &lt;a href="https://secondbranch.kr/heart-note/?utm_source=blog&amp;amp;utm_medium=blog&amp;amp;utm_campaign=message-wedding"&gt;마음 전하기 문구 도우미&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;생일 메시지는 &lt;a href="https://blog.secondbranch.kr/2026/12/message-birthday.html"&gt;생일 축하 메시지, 함께한 일 하나만 넣으면 달라집니다&lt;/a&gt;에 따로 적었습니다.&lt;/p&gt;</description></item><item><title>우산 버리는 법 총정리 — 분리해서 낼 때, 종량제 봉투에 넣을 때 (물건별 분리배출 2)</title><link>https://blog.secondbranch.kr/2026/12/recycle-umbrella.html</link><guid isPermaLink="true">https://blog.secondbranch.kr/2026/12/recycle-umbrella.html</guid><pubDate>Mon, 14 Dec 2026 20:21:43 +0900</pubDate><category>우산버리는법</category><category>우산분리수거</category><category>분리수거</category><category>분리배출</category><category>재활용</category><description>&lt;p&gt;&lt;strong&gt;결론부터&lt;/strong&gt;: 환경부 가이드라인 기준으로 우산은 &lt;strong&gt;뼈대와 비닐을 분리할 수 있으면 각각 분리수거함으로, 분리가 어려우면 종량제 봉투로&lt;/strong&gt; 버립니다. 다만 서울시 표준 기준은 우산을 &lt;strong&gt;대형폐기물&lt;/strong&gt;로 처리하도록 안내합니다. 사는 곳에 따라 답이 다른 물건이라, 내놓기 전에 구청 기준을 한 번 확인하는 것이 좋습니다.&lt;/p&gt;
 
 &lt;h2&gt;환경부 가이드라인 — 분리할 수 있으면 나눠서&lt;/h2&gt;
 
@@ -1252,50 +1315,4 @@
 
 &lt;h2&gt;다음 편&lt;/h2&gt;
 
-&lt;p&gt;구조 이야기는 여기까지입니다. 다음 편에서는 &lt;strong&gt;이 검증이 실제로 무엇을 잡아냈는지&lt;/strong&gt; — 조용히 자물쇠를 바꿔치기하던 코드, 철거 중인 방에 들어간 청소부 같은 버그 — 실제 사례를 비유로 풀어 보겠습니다. → &lt;a href="https://blog.secondbranch.kr/2026/08/ai-trust-2.html"&gt;2편 — 검증이 실제로 잡아낸 것들&lt;/a&gt;&lt;/p&gt;</description></item><item><title>AI로 만들어본 것들 (3편) — 문서 민감정보 자동 마스킹 도구 만들기</title><link>https://blog.secondbranch.kr/2026/08/ai-build-3.html</link><guid isPermaLink="false">tag:blogger.com,1999:blog-3975351869409912032.post-4121448729540854296</guid><pubDate>Wed, 05 Aug 2026 20:25:11 +0900</pubDate><category>1인개발</category><category>AI 활용</category><category>PyMuPDF</category><category>개인정보 마스킹</category><category>문서 처리</category><category>파이썬</category><description>&lt;p&gt;&lt;strong&gt;결론부터&lt;/strong&gt;: 문서에서 민감정보를 가리는 일을 매번 손으로 하면 번거롭습니다. 파이썬(PyMuPDF)으로 &lt;strong&gt;자동 마스킹 도구&lt;/strong&gt;를 AI에게 짜달라고 해서 만들었어요. 다만 &lt;strong&gt;"무엇을 가릴지"는 사람이 판단&lt;/strong&gt;해야 합니다 — 너무 많이 가리면 그 서류가 쓸모없어지거든요. (제가 그랬습니다.)&lt;/p&gt;
-
-&lt;blockquote&gt;지난 편 → &lt;a href="https://blog.secondbranch.kr/2026/08/ai-build-2.html"&gt;2편 — Gemini와 Claude로 레거시 코드베이스 지도 만들기&lt;/a&gt;&lt;/blockquote&gt;
-
-&lt;h2&gt;매번 손으로 가리는 게 귀찮았습니다&lt;/h2&gt;
-
-&lt;p&gt;어떤 문서를 제출할 일이 생기면, 그 안의 민감정보(주소 일부, 번호 등)를 가려야 할 때가 있습니다. 캡처 떠서 그림판으로 검은 칠을 하거나, PDF 편집기를 여는 식이죠.&lt;/p&gt;
-
-&lt;p&gt;한두 번이면 괜찮은데, 여러 장이거나 반복되면 일입니다. 위치도 매번 조금씩 어긋나고요. &lt;strong&gt;"이거 자동화하면 되잖아"&lt;/strong&gt; 싶었습니다.&lt;/p&gt;
-
-&lt;h2&gt;AI에게 마스킹 스크립트를 시켰습니다&lt;/h2&gt;
-
-&lt;p&gt;직접 라이브러리를 찾아 헤매는 대신, AI(Claude Code)에게 요구사항을 줬습니다. "PDF를 이미지로 렌더링하고, 지정한 영역에 검은 사각형을 덮어씌우는 파이썬 스크립트를 만들어줘." 라이브러리는 &lt;strong&gt;PyMuPDF&lt;/strong&gt;를 골라줬어요.&lt;/p&gt;
-
-&lt;p&gt;핵심 흐름은 단순했습니다.&lt;/p&gt;
-
-&lt;ul&gt;
-&lt;li&gt;PDF 페이지를 &lt;strong&gt;이미지로 렌더링&lt;/strong&gt; (원본 PDF 텍스트를 남기지 않으려고 — 이미지로 만들면 검은 칠 밑의 글자가 복사되지 않습니다)&lt;/li&gt;
-&lt;li&gt;가릴 &lt;strong&gt;영역을 좌표로 지정&lt;/strong&gt;해서 검은 사각형을 덮음&lt;/li&gt;
-&lt;li&gt;결과를 이미지 파일로 저장&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;p&gt;여기서 하나 배웠어요. &lt;strong&gt;PDF 위에 그냥 검은 박스를 얹으면 위험합니다.&lt;/strong&gt; 박스 밑의 텍스트가 그대로 남아 있어서, 복사하거나 도구로 열면 가린 내용이 튀어나옵니다. 그래서 &lt;strong&gt;이미지로 굽는(rasterize)&lt;/strong&gt; 게 확실합니다. 이건 AI가 알려준 게 아니라, "이렇게 하면 밑의 글자가 남지 않냐"고 되물으며 확인한 부분이었어요.&lt;/p&gt;
-
-&lt;h2&gt;진짜 함정 — 너무 많이 가리면 서류가 무효가 됩니다&lt;/h2&gt;
-
-&lt;p&gt;여기가 이 편에서 제일 솔직해야 할 부분입니다. 도구는 잘 만들었는데, &lt;strong&gt;제가 판단을 틀렸습니다.&lt;/strong&gt;&lt;/p&gt;
-
-&lt;p&gt;"민감하니까 최대한 가리자"는 생각으로 넉넉하게 마스킹했어요. 그런데 그 문서를 받는 쪽에서 &lt;strong&gt;"가려진 부분이 우리가 꼭 확인해야 하는 항목"&lt;/strong&gt;이라며 반려했습니다. 안전하게 가린다고 가린 게, 정작 그 서류의 존재 이유(확인)를 막아버린 거죠. 결국 &lt;strong&gt;덜 가린 버전으로 다시 만들어&lt;/strong&gt; 냈습니다.&lt;/p&gt;
-
-&lt;p&gt;교훈이 명확했어요. &lt;strong&gt;자동화 도구는 "어떻게 가릴지"를 해결하지, "무엇을 가릴지"는 해결하지 못합니다.&lt;/strong&gt; 무엇을 가리고 무엇을 남길지는 그 서류의 목적을 아는 사람이 판단해야 합니다. 도구는 시키는 대로 정확히 가릴 뿐이고요.&lt;/p&gt;
-
-&lt;h2&gt;정리 — 자동화는 도구, 판단은 사람&lt;/h2&gt;
-
-&lt;p&gt;이 편의 교훈은 이렇습니다.&lt;/p&gt;
-
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;반복되는 편집은 자동화할 값이 있다.&lt;/strong&gt; AI에게 요구사항만 주면 스크립트는 금방 나옵니다&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;가린 것이 진짜 가려졌는지 확인하라.&lt;/strong&gt; 이미지로 굽지 않으면 밑의 글자가 남습니다 (AI 답을 그대로 믿지 말고 되물어 검증)&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;무엇을 가릴지는 도구가 아니라 사람의 판단이다.&lt;/strong&gt; 너무 가리면 서류가 무효가 됩니다&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;p&gt;AI는 마스킹 도구를 몇 분 만에 만들어줬습니다. 그런데 그 도구를 &lt;strong&gt;어디에, 얼마나&lt;/strong&gt; 쓸지를 잘못 판단한 건 저였어요. 1편·2편과 같은 결론에 또 닿습니다 — &lt;strong&gt;AI는 도구를 만들고, 판단은 사람이 한다.&lt;/strong&gt;&lt;/p&gt;
-
-&lt;h2&gt;다음 편&lt;/h2&gt;
-
-&lt;p&gt;AI를 도구로 엮어 만든 이야기를 세 편에 걸쳐 풀었습니다. 그리고 그 "이어서 기록하겠다"의 다음 편이 나왔습니다 → &lt;a href="https://blog.secondbranch.kr/2026/08/ai-build-4.html"&gt;4편 — 간이과세 확인 도구, 판정의 69%를 포기했습니다&lt;/a&gt;&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;구조 이야기는 여기까지입니다. 다음 편에서는 &lt;strong&gt;이 검증이 실제로 무엇을 잡아냈는지&lt;/strong&gt; — 조용히 자물쇠를 바꿔치기하던 코드, 철거 중인 방에 들어간 청소부 같은 버그 — 실제 사례를 비유로 풀어 보겠습니다. → &lt;a href="https://blog.secondbranch.kr/2026/08/ai-trust-2.html"&gt;2편 — 검증이 실제로 잡아낸 것들&lt;/a&gt;&lt;/p&gt;</description></item></channel></rss>
