@@ -1,5 +1,51 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Second Branch</title><link>https://blog.secondbranch.kr/</link><description>1인 개발자가 직접 만든 앱과 웹 도구, 그리고 막혔던 지점까지 남긴 개발 기록.</description><language>ko</language><lastBuildDate>Mon, 21 Dec 2026 18:57:08 +0900</lastBuildDate><atom:link href="https://blog.secondbranch.kr/rss.xml" rel="self" type="application/rss+xml" /><item><title>칼 버리는 법, 신문지로 감싸 종량제 봉투로 (물건별 분리배출 4)</title><link>https://blog.secondbranch.kr/2026/12/recycle-knife.html</link><guid isPermaLink="true">https://blog.secondbranch.kr/2026/12/recycle-knife.html</guid><pubDate>Mon, 21 Dec 2026 18:57:08 +0900</pubDate><category>칼버리는법</category><category>식칼버리는법</category><category>가위버리는법</category><category>분리배출</category><category>재활용</category><description>&lt;p&gt;못 쓰게 된 칼은 &lt;strong&gt;고철 수거함이 아니라 종량제 봉투&lt;/strong&gt;에 넣습니다. 그냥 넣으면 안 되고, &lt;strong&gt;날을 신문지나 두꺼운 종이로 감싸 테이프로 고정한 뒤 봉투 겉에 칼이 들었다고 적어야&lt;/strong&gt; 합니다. 봉투를 드는 분이 다치지 않게 하기 위해서입니다.&lt;/p&gt;
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Second Branch</title><link>https://blog.secondbranch.kr/</link><description>1인 개발자가 직접 만든 앱과 웹 도구, 그리고 막혔던 지점까지 남긴 개발 기록.</description><language>ko</language><lastBuildDate>Wed, 23 Dec 2026 20:05:24 +0900</lastBuildDate><atom:link href="https://blog.secondbranch.kr/rss.xml" rel="self" type="application/rss+xml" /><item><title>신발 버리는 법, 신을 수 있으면 의류수거함으로 (물건별 분리배출 5)</title><link>https://blog.secondbranch.kr/2026/12/recycle-shoes.html</link><guid isPermaLink="true">https://blog.secondbranch.kr/2026/12/recycle-shoes.html</guid><pubDate>Wed, 23 Dec 2026 20:05:24 +0900</pubDate><category>신발버리는법</category><category>운동화버리는법</category><category>신발분리수거</category><category>분리배출</category><category>재활용</category><description>&lt;p&gt;아직 신을 수 있는 신발은 &lt;strong&gt;짝을 맞춰 의류수거함&lt;/strong&gt;에 넣습니다. 해지거나 오염돼 다시 신기 어려운 신발은 &lt;strong&gt;종량제 봉투&lt;/strong&gt;로 갑니다. 다만 &lt;strong&gt;슬리퍼와 실내화는 의류수거함에 받지 않는 동네&lt;/strong&gt;가 있어 한 번 확인이 필요합니다.&lt;/p&gt;
+
+&lt;h2&gt;의류수거함에 넣는 신발&lt;/h2&gt;
+
+&lt;p&gt;서울시는 짝이 맞고 상태가 좋은 운동화, 구두 같은 신발을 의류수거함에 넣을 수 있다고 안내합니다. 강동구도 신발은 다시 쓸 수 있어야 하고, 특히 짝이 맞아야 한다고 적어 두었습니다.&lt;/p&gt;
+
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;두 짝이 다 있는지&lt;/strong&gt; 봅니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;마른 상태로&lt;/strong&gt; 내놓습니다. 서울시는 젖거나 이물질이 묻은 물건은 의류수거함에 넣지 말라고 합니다.&lt;/li&gt;
+&lt;li&gt;수거함에 붙은 안내문에서 &lt;strong&gt;신발을 받는지&lt;/strong&gt; 확인합니다.&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;h2&gt;종량제 봉투로 가는 신발&lt;/h2&gt;
+
+&lt;p&gt;한 짝만 남았거나, 밑창이 떨어지고 크게 해졌거나, 곰팡이나 기름이 밴 신발은 의류수거함에 넣지 않습니다. 서울시는 오염돼 다시 쓰기 어려운 의류를 종량제 봉투로 내라고 안내합니다. 강동구처럼 다시 쓸 수 없는 신발과 의류를 특수규격 마대에 담으라고 적은 곳도 있으니, 사는 곳 구청 안내를 함께 보세요.&lt;/p&gt;
+
+&lt;h2&gt;슬리퍼와 실내화는 동네마다 다릅니다&lt;/h2&gt;
+
+&lt;ul&gt;
+&lt;li&gt;서울 용산구는 의류수거함 배출 불가 품목에 &lt;strong&gt;슬리퍼&lt;/strong&gt;를 넣어 두었습니다. 신발은 배출 가능 품목입니다.&lt;/li&gt;
+&lt;li&gt;서울 강동구 성내2동 소식은 &lt;strong&gt;실내화, 슬리퍼, 인라인 스케이트&lt;/strong&gt;를 의류수거함에 넣을 수 없다고 하고, 일반용 종량제 봉투나 대형폐기물 신고로 내라고 안내합니다.&lt;/li&gt;
+&lt;li&gt;서울시도 수거하는 품목은 의류수거함을 운영하는 곳과 지역에 따라 다를 수 있으니, 수거함에 붙은 안내문을 확인하라고 합니다.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;같은 신발이라도 슬리퍼와 실내화는 동네에 따라 답이 갈립니다. 수거함 안내문이나 구청 누리집에서 먼저 확인하세요.&lt;/p&gt;
+
+&lt;h2&gt;헷갈리는 경우&lt;/h2&gt;
+
+&lt;p&gt;&lt;strong&gt;한 짝만 남은 신발은요?&lt;/strong&gt;&lt;br&gt;
+서울시와 강동구 모두 짝이 맞는 신발을 의류수거함 대상으로 적고 있습니다. 한 짝만 남았다면 의류수거함이 아니라 사는 곳 기준에 따라 종량제 봉투 쪽으로 내놓습니다.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;비에 젖은 운동화는요?&lt;/strong&gt;&lt;br&gt;
+말린 뒤에 내놓습니다. 젖은 채로 넣으면 다른 옷까지 상할 수 있어서, 서울시는 깨끗하고 마른 상태로 내 달라고 합니다.&lt;/p&gt;
+
+&lt;h2&gt;출처&lt;/h2&gt;
+
+&lt;ul&gt;
+&lt;li&gt;서울시 환경 누리집, "겨울옷 정리하다가 나온 헌옷, 그냥 버려도 될까요?" (기후환경정책과, 2026년 11월 24일 수정)&lt;/li&gt;
+&lt;li&gt;서울시 환경 누리집, "장마철, 꼭 알아야 할 올바른 분리배출 방법!" (자원순환과, 2026년 12월 11일 수정)&lt;/li&gt;
+&lt;li&gt;공공데이터포털, 서울특별시 용산구 재활용 의류수거함 현황 (2026년 9월 21일 등록)&lt;/li&gt;
+&lt;li&gt;강동구청, 재활용품 품목별 배출안내 (청소행정과, 2024년 12월 11일 수정)&lt;/li&gt;
+&lt;li&gt;강동구 성내2동, "의류수거함에 넣을 수 없는 것들" (2023년 4월 5일)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;저도 종량제 봉투 앞에서 "이건 어디에 버리지?" 하고 멈칫할 때가 많아서, 사진을 찍으면 버리는 법을 알려 주는 찰칵분리수거 앱을 만들었습니다. 운동화를 찍어 보면 의류로 보고, 상태가 좋으면 의류수거함, 오염되거나 낡은 신발은 종량제 봉투로 안내합니다. 슬리퍼와 실내화는 사는 곳 구청 안내를 함께 확인해 주세요.&lt;/p&gt;
+
+&lt;p&gt;→ &lt;a href="https://play.google.com/store/apps/details?id=com.recycleapp.recycle_app&amp;amp;referrer=utm_source%3Dblog%26utm_medium%3Dblog%26utm_campaign%3Drecycle-shoes"&gt;찰칵분리수거 (Google Play)&lt;/a&gt;&lt;/p&gt;</description></item><item><title>칼 버리는 법, 신문지로 감싸 종량제 봉투로 (물건별 분리배출 4)</title><link>https://blog.secondbranch.kr/2026/12/recycle-knife.html</link><guid isPermaLink="true">https://blog.secondbranch.kr/2026/12/recycle-knife.html</guid><pubDate>Mon, 21 Dec 2026 18:57:08 +0900</pubDate><category>칼버리는법</category><category>식칼버리는법</category><category>가위버리는법</category><category>분리배출</category><category>재활용</category><description>&lt;p&gt;못 쓰게 된 칼은 &lt;strong&gt;고철 수거함이 아니라 종량제 봉투&lt;/strong&gt;에 넣습니다. 그냥 넣으면 안 되고, &lt;strong&gt;날을 신문지나 두꺼운 종이로 감싸 테이프로 고정한 뒤 봉투 겉에 칼이 들었다고 적어야&lt;/strong&gt; 합니다. 봉투를 드는 분이 다치지 않게 하기 위해서입니다.&lt;/p&gt;
 
 &lt;h2&gt;칼 싸는 순서&lt;/h2&gt;
 
@@ -1251,60 +1297,4 @@
 
 &lt;h2&gt;다음 편&lt;/h2&gt;
 
-&lt;p&gt;→ &lt;a href="https://blog.secondbranch.kr/2026/08/solo-biz-3.html"&gt;3편 — 사업용 신용카드 홈택스 등록하기&lt;/a&gt;&lt;/p&gt;</description></item><item><title>1인 사업자 실무 (1편) — 개인사업자 등록, 앱 개발자가 겪은 것들</title><link>https://blog.secondbranch.kr/2026/08/solo-biz-1.html</link><guid isPermaLink="false">tag:blogger.com,1999:blog-3975351869409912032.post-8561513194865234718</guid><pubDate>Sun, 09 Aug 2026 12:52:07 +0900</pubDate><category>1인개발</category><category>1인사업자</category><category>간이과세</category><category>개인사업자 등록</category><category>앱 개발</category><category>일반과세</category><category>홈택스</category><description>&lt;p&gt;&lt;strong&gt;결론부터&lt;/strong&gt;: 앱 하나 배포하려다 개인사업자까지 냈습니다. 홈택스로 온라인 등록했는데, &lt;strong&gt;업종 코드에서 한 번, 과세 유형에서 또 한 번&lt;/strong&gt; 막혔어요. 특히 &lt;strong&gt;소프트웨어 개발업은 간이과세가 안 됩니다&lt;/strong&gt; — 저는 그걸 등록하다가 알았습니다. 처음 사업자 내는 1인 개발자가 똑같이 헤맬 지점들을 정리합니다.&lt;/p&gt;
-
-&lt;h2&gt;앱 하나 내려다 사업자를 냈습니다&lt;/h2&gt;
-
-&lt;p&gt;분리수거 앱을 만들어 구글 플레이에 올리려는데, &lt;strong&gt;개인 계정으로는 제약이 많았습니다.&lt;/strong&gt; (계정 관련 자세한 얘기는 분리수거 앱 개발기에서 다뤘으니 여기선 넘어갑니다.) 결국 "사업자를 내자"는 결론에 도달했어요. 앱 하나 만들었을 뿐인데 사업자 등록까지 오게 된 거죠. 1인 개발자로 뭔가를 세상에 내놓으면, 생각보다 빨리 이 단계를 마주합니다.&lt;/p&gt;
-
-&lt;h2&gt;홈택스로 온라인 등록&lt;/h2&gt;
-
-&lt;p&gt;세무서에 갈 필요 없이 &lt;strong&gt;홈택스에서 온라인으로&lt;/strong&gt; 다 됩니다. 공동인증서로 로그인하고, 사업자등록 신청 메뉴를 따라가면 됩니다. 절차 자체는 생각보다 간단했어요. 문제는 절차가 아니라 &lt;strong&gt;중간중간 골라야 하는 것들&lt;/strong&gt;이었습니다.&lt;/p&gt;
-
-&lt;h2&gt;첫 번째 삽질 — 업종 코드&lt;/h2&gt;
-
-&lt;p&gt;사업자등록에는 &lt;strong&gt;업종·업태&lt;/strong&gt;를 골라야 합니다. 저는 이렇게 잡았어요:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;정보통신업 — 응용소프트웨어 개발 및 공급업&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;광고 대행업&lt;/strong&gt; (앱 광고 수익을 고려)&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;p&gt;그런데 여기서 막혔습니다. &lt;strong&gt;LLM에게 물어서 안내받은 업종 코드가, 실제 홈택스의 코드와 달랐던&lt;/strong&gt; 겁니다. AI가 알려준 코드를 그대로 넣으려다 안 맞아서, 결국 직접 찾아봤어요. 이건 AI를 탓할 게 아니라 — &lt;strong&gt;업종 코드는 개정되거나 세분화되기 때문에&lt;/strong&gt;, AI가 학습한 시점과 현재가 다를 수 있습니다. 그래서 &lt;strong&gt;최종 코드는 홈택스에서 직접 확인&lt;/strong&gt;하는 게 맞습니다. AI로 방향을 잡되, 확정은 공식 사이트에서. 이건 세금 정보 전반에 적용되는 원칙이에요.&lt;/p&gt;
-
-&lt;h2&gt;두 번째 삽질 — 간이과세로 하려다 막혔습니다&lt;/h2&gt;
-
-&lt;p&gt;여기가 이 편에서 제일 중요한 부분입니다. 저는 처음에 &lt;strong&gt;간이과세&lt;/strong&gt;로 하려 했어요. 매출이 적을 땐 간이가 세부담이 적다고 들었거든요. 그런데 &lt;strong&gt;안 되더군요.&lt;/strong&gt;&lt;/p&gt;
-
-&lt;p&gt;이유를 찾아보니 명확했습니다 — &lt;strong&gt;소프트웨어 개발업(응용소프트웨어 개발 및 공급업)은 국세청이 정한 "간이과세 배제 업종"&lt;/strong&gt;입니다. 여기에 사업장이 수도권·대도시 같은 지역요건까지 겹치면, &lt;strong&gt;매출이 아무리 적어도 간이과세를 못 하고 일반과세자가 됩니다.&lt;/strong&gt; 저는 이 두 조건에 다 걸려서, 선택의 여지 없이 일반과세로 등록됐어요.&lt;/p&gt;
-
-&lt;p&gt;즉 &lt;strong&gt;"매출 없으니 간이로 시작해야지"가 소프트웨어 개발자에겐 안 통합니다.&lt;/strong&gt; 이걸 모르고 간이로 신청하려다 막히는 사람이 저 말고도 많을 거예요.&lt;/p&gt;
-
-&lt;h2&gt;그래서 — 일반과세 vs 간이과세, 뭐가 다른가&lt;/h2&gt;
-
-&lt;p&gt;간이가 안 된다는 걸 알고 나서, 둘의 차이를 제대로 조사했습니다(이것도 LLM에게 정리시킨 뒤 확인했어요). 핵심만 추리면:&lt;/p&gt;
-
-&lt;table&gt;
-&lt;tr&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;간이과세&lt;/th&gt;&lt;th&gt;일반과세&lt;/th&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;대상&lt;/td&gt;&lt;td&gt;소규모(연 매출 기준 이하) + 배제업종·지역 아닐 것&lt;/td&gt;&lt;td&gt;그 외 전부&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;매입세액&lt;/td&gt;&lt;td&gt;&lt;strong&gt;환급 안 됨&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;&lt;strong&gt;환급 가능&lt;/strong&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;세금계산서&lt;/td&gt;&lt;td&gt;발급 제한적&lt;/td&gt;&lt;td&gt;정상 발급&lt;/td&gt;&lt;/tr&gt;
-&lt;/table&gt;
-
-&lt;p&gt;여기서 소프트웨어 개발자에게 중요한 게 하나 있어요 — &lt;strong&gt;일반과세는 매입세액을 환급받을 수 있습니다.&lt;/strong&gt; 간이과세였다면 못 받았을 거예요. 사업 초기에 매출은 없어도 장비·소프트웨어·수수료로 나가는 매입은 있는데, 일반과세라야 그걸 돌려받습니다. &lt;strong&gt;"간이가 안 돼서 아쉽다"가 아니라, 오히려 초기엔 일반과세가 득이 될 수 있다&lt;/strong&gt;는 거죠. (이 이야기는 이 시리즈 4편, 실제로 환급받은 부가세 신고 편에서 자세히 다룹니다.)&lt;/p&gt;
-
-&lt;h2&gt;정리&lt;/h2&gt;
-
-&lt;p&gt;첫 사업자 등록에서 1인 개발자가 걸리는 지점은 이렇습니다:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;업종 코드는 AI로 방향만 잡고, 최종은 홈택스에서 확인&lt;/strong&gt; (코드는 바뀐다)&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;소프트웨어 개발업은 간이과세 배제 업종&lt;/strong&gt; — 매출 적어도 일반과세일 수 있다&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;일반과세는 매입세액 환급 가능&lt;/strong&gt; — 초기엔 오히려 유리할 수 있다&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;p&gt;앱 하나 내려다 사업자까지 왔지만, 이 과정을 한 번 겪고 나니 "사업자"라는 게 그렇게 멀고 어려운 게 아니었어요. 다음 편에서는 &lt;strong&gt;사업장 주소를 어떻게 확보했는지&lt;/strong&gt;(자택 대신 공유오피스를 쓴 이야기)를 풀어보겠습니다.&lt;/p&gt;
-
-&lt;blockquote&gt;&lt;p&gt;※ &lt;strong&gt;사업자를 냈다면 첫 신고 기한부터&lt;/strong&gt; — 2027년 내 유형에 해당하는 신고 기한만 골라 캘린더에 넣어 주는 도구를 만들었습니다 → &lt;a href="https://secondbranch.kr/tax-calendar/?utm_source=blog&amp;amp;utm_medium=blog&amp;amp;utm_campaign=solo-biz-1"&gt;세무 신고 달력&lt;/a&gt;&lt;/p&gt;&lt;/blockquote&gt;
-
-&lt;h2&gt;다음 편&lt;/h2&gt;
-
-&lt;p&gt;→ &lt;a href="https://blog.secondbranch.kr/2026/08/solo-biz-2.html"&gt;2편 — 공유오피스로 사업장 주소 확보하기&lt;/a&gt;&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;→ &lt;a href="https://blog.secondbranch.kr/2026/08/solo-biz-3.html"&gt;3편 — 사업용 신용카드 홈택스 등록하기&lt;/a&gt;&lt;/p&gt;</description></item></channel></rss>
