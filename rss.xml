@@ -1,5 +1,59 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Second Branch</title><link>https://blog.secondbranch.kr/</link><description>1인 개발자가 직접 만든 앱과 웹 도구, 그리고 막혔던 지점까지 남긴 개발 기록.</description><language>ko</language><lastBuildDate>Wed, 30 Dec 2026 19:04:08 +0900</lastBuildDate><atom:link href="https://blog.secondbranch.kr/rss.xml" rel="self" type="application/rss+xml" /><item><title>새해 인사말, 짧은 문구에 올해 함께한 일 하나만 더하세요 (받는 사람별 예시)</title><link>https://blog.secondbranch.kr/2026/12/message-newyear.html</link><guid isPermaLink="true">https://blog.secondbranch.kr/2026/12/message-newyear.html</guid><pubDate>Wed, 30 Dec 2026 19:04:08 +0900</pubDate><category>새해인사말</category><category>연말인사말</category><category>새해인사</category><category>신년인사말</category><category>새해인사문구</category><description>&lt;p&gt;새해 인사말은 길 필요가 없습니다. 아래에서 &lt;strong&gt;받는 사람에 맞는 짧은 문구를 고르고&lt;/strong&gt;, 가까운 분께는 &lt;strong&gt;올해 함께한 일 하나&lt;/strong&gt;를 앞에 붙이세요. 그것만으로 단체 문자와 달라집니다.&lt;/p&gt;
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Second Branch</title><link>https://blog.secondbranch.kr/</link><description>1인 개발자가 직접 만든 앱과 웹 도구, 그리고 막혔던 지점까지 남긴 개발 기록.</description><language>ko</language><lastBuildDate>Thu, 31 Dec 2026 16:06:51 +0900</lastBuildDate><atom:link href="https://blog.secondbranch.kr/rss.xml" rel="self" type="application/rss+xml" /><item><title>깨진 유리와 그릇, 거울 버리는 법, 유리병 수거함에는 넣지 않습니다 (물건별 분리배출 8)</title><link>https://blog.secondbranch.kr/2026/12/recycle-glass.html</link><guid isPermaLink="true">https://blog.secondbranch.kr/2026/12/recycle-glass.html</guid><pubDate>Thu, 31 Dec 2026 16:06:51 +0900</pubDate><category>유리버리는법</category><category>그릇버리는법</category><category>거울버리는법</category><category>분리배출</category><category>재활용</category><description>&lt;p&gt;깨진 유리와 그릇, 거울은 &lt;strong&gt;유리병 수거함에 넣지 않습니다.&lt;/strong&gt; 깨진 유리가 조금이면 &lt;strong&gt;신문지에 싸서 종량제 봉투&lt;/strong&gt;에, 많으면 &lt;strong&gt;불에 타지 않는 쓰레기를 담는 전용 마대&lt;/strong&gt;에 넣습니다. 사기그릇과 유리컵, 거울은 &lt;strong&gt;깨지지 않았어도 전용 마대&lt;/strong&gt;에 담고, 큰 거울이나 유리판은 대형폐기물로 냅니다.&lt;/p&gt;
+
+&lt;h2&gt;물건별로 내놓는 곳&lt;/h2&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;깨진 유리 조금&lt;/strong&gt;: 신문지나 두꺼운 상자로 싸서 종량제 봉투&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;깨진 유리 많이&lt;/strong&gt;: 전용 마대&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;사기그릇, 도자기, 머그컵&lt;/strong&gt;: 전용 마대&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;유리그릇, 유리컵, 내열 유리&lt;/strong&gt;: 전용 마대&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;거울&lt;/strong&gt;: 작으면 전용 마대, 크면 대형폐기물&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;창문 유리 같은 유리판&lt;/strong&gt;: 전용 마대나 대형폐기물&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;환경부의 재활용품 분리배출 가이드라인과 서울시 안내를 바탕으로 정리했습니다. 불에 타지 않는 쓰레기는 동네마다 처리 방법이 조금씩 다르니, 구청이나 시청 안내가 다르면 그쪽을 따르세요.&lt;/p&gt;
+
+&lt;h2&gt;깨진 유리를 다치지 않게 싸는 법&lt;/h2&gt;
+
+&lt;ol&gt;
+&lt;li&gt;조각을 모읍니다. 맨손보다 &lt;strong&gt;두꺼운 장갑&lt;/strong&gt;을 끼는 편이 안전합니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;신문지나 두꺼운 상자로 감싸고&lt;/strong&gt; 테이프로 고정합니다.&lt;/li&gt;
+&lt;li&gt;종량제 봉투에 넣고, 겉면에 &lt;strong&gt;"날카로운 물건이 있으니 조심해 주세요"&lt;/strong&gt;라고 적습니다. 서울시가 환경공무관이 다치지 않도록 권하는 방법입니다.&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;p&gt;신문지로 쌀 수 있는 양을 넘으면 종량제 봉투 대신 전용 마대에 담습니다.&lt;/p&gt;
+
+&lt;h2&gt;전용 마대는 어디서 사나&lt;/h2&gt;
+
+&lt;p&gt;특수규격 마대, 불연성 쓰레기봉투처럼 이름은 여러 가지지만 불에 타지 않는 쓰레기를 담는 봉투입니다. 서울시는 &lt;strong&gt;주민센터에서 사거나 구청 청소행정과에 가까운 판매처를 물어보라&lt;/strong&gt;고 안내합니다. 환경부 가이드라인은 주민센터와 편의점 같은 지정 판매처를 적어 두었습니다. 파는 곳과 값은 동네마다 다릅니다.&lt;/p&gt;
+
+&lt;h2&gt;헷갈리는 경우&lt;/h2&gt;
+
+&lt;p&gt;&lt;strong&gt;깨지지 않은 유리컵은 유리병과 함께 내도 되나요?&lt;/strong&gt;&lt;br&gt;
+안내가 엇갈립니다. 환경부 가이드라인의 질문과 답은 일반 유리잔을 유리병으로 내라고 하는데, 같은 문서의 품목 사전은 유리컵을 불에 타지 않는 쓰레기로 적었습니다. 더 최근인 정부 분리배출 앱의 2026년 질문과 답은 유리 제품은 유리병과 달리 재활용이 되지 않으니 전용 마대에 담으라고 합니다. 그래서 이 글은 전용 마대로 정리했습니다.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;금속 테두리가 붙은 유리 소품은요?&lt;/strong&gt;&lt;br&gt;
+같은 앱의 답은 떼어지지 않는 금속 장식이 있는 유리 보석함을 그대로 전용 마대에 담으라고 합니다.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;깨진 사기그릇 조각이 몇 개뿐이면요?&lt;/strong&gt;&lt;br&gt;
+조금이면 종량제 봉투에 넣으라는 문장은 깨진 유리에만 적혀 있습니다. 사기그릇은 구청 안내를 먼저 확인하세요.&lt;/p&gt;
+
+&lt;h2&gt;출처&lt;/h2&gt;
+
+&lt;ul&gt;
+&lt;li&gt;환경부, 재활용품 분리배출 가이드라인(유리병, 불연성폐기물, 질문과 답, 분리배출 품목 사전)&lt;/li&gt;
+&lt;li&gt;2026년도 내 손안의 분리배출 앱 질문과 답 사례(파주시 누리집), 유리 조명등, 유리빨대, 유리 보석함&lt;/li&gt;
+&lt;li&gt;서울시 환경 누리집, "헷갈리는 분리배출 기준, 서울시가 알려드립니다!" (자원순환과, 2025년 8월 6일 수정)&lt;/li&gt;
+&lt;li&gt;서울시 환경 누리집, "날카로운 물건 버리는 방법" (생활환경과, 2023년 10월 31일 수정)&lt;/li&gt;
+&lt;li&gt;서울시 환경 누리집, "알쏭달쏭 헷갈리는 분리수거 방법" (기후환경정책과, 2024년 7월 4일 수정)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;저도 종량제 봉투 앞에서 "이건 어디에 버리지?" 하고 멈칫할 때가 많아서, 사진을 찍으면 버리는 법을 알려 주는 찰칵분리수거 앱을 만들었습니다. 탁상 거울을 찍어 보면 재활용이 되지 않는 불연성 쓰레기로 보고, 깨지지 않게 불연성 마대에 담아 내라고 안내합니다. 위 공식 안내와 같은 답입니다.&lt;/p&gt;
+
+&lt;p&gt;→ &lt;a href="https://play.google.com/store/apps/details?id=com.recycleapp.recycle_app&amp;amp;referrer=utm_source%3Dblog%26utm_medium%3Dblog%26utm_campaign%3Drecycle-glass"&gt;찰칵분리수거 (Google Play)&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;칼과 가위를 싸서 버리는 법은 &lt;a href="https://blog.secondbranch.kr/2026/12/recycle-knife.html"&gt;칼 버리는 법 편&lt;/a&gt;에 따로 적었습니다.&lt;/p&gt;</description></item><item><title>새해 인사말, 짧은 문구에 올해 함께한 일 하나만 더하세요 (받는 사람별 예시)</title><link>https://blog.secondbranch.kr/2026/12/message-newyear.html</link><guid isPermaLink="true">https://blog.secondbranch.kr/2026/12/message-newyear.html</guid><pubDate>Wed, 30 Dec 2026 19:04:08 +0900</pubDate><category>새해인사말</category><category>연말인사말</category><category>새해인사</category><category>신년인사말</category><category>새해인사문구</category><description>&lt;p&gt;새해 인사말은 길 필요가 없습니다. 아래에서 &lt;strong&gt;받는 사람에 맞는 짧은 문구를 고르고&lt;/strong&gt;, 가까운 분께는 &lt;strong&gt;올해 함께한 일 하나&lt;/strong&gt;를 앞에 붙이세요. 그것만으로 단체 문자와 달라집니다.&lt;/p&gt;
 
 &lt;h2&gt;받는 사람별 짧은 문구&lt;/h2&gt;
 
@@ -1216,94 +1270,4 @@
 &lt;p&gt;3편에서 "무엇을 가릴지는 사람이 판단한다"고 썼는데, 이번엔 그 짝이 되는 교훈을 얻었습니다. &lt;strong&gt;무엇을 판정하지 않을지도 사람이 정해야 합니다.&lt;/strong&gt;&lt;/p&gt;
 
 &lt;blockquote&gt;&lt;p&gt;다음 편 → &lt;a href="https://blog.secondbranch.kr/2026/08/ai-build-5.html"&gt;5편 — 이틀 만에 만들었는데, 방문자가 0이었습니다&lt;/a&gt;&lt;/p&gt;&lt;/blockquote&gt;
-&lt;p&gt;만든 도구는 여기 있습니다 → &lt;strong&gt;&lt;a href="https://secondbranch.kr/simple-vat-check/?utm_source=blog&amp;amp;utm_medium=blog&amp;amp;utm_campaign=ai-build-4"&gt;간이과세 될까?&lt;/a&gt;&lt;/strong&gt; (무료, 로그인 없음)&lt;/p&gt;</description></item><item><title>1인 사업자 실무 (번외) — 간이과세가 안 됐는데, 오히려 이득이었습니다</title><link>https://blog.secondbranch.kr/2026/08/solo-biz-5.html</link><guid isPermaLink="false">tag:blogger.com,1999:blog-3975351869409912032.post-4874679146050818793</guid><pubDate>Wed, 12 Aug 2026 21:32:40 +0900</pubDate><category>1인사업자</category><category>간이과세</category><category>간이과세배제</category><category>배제지역</category><category>부가세</category><category>앱 개발</category><category>홈택스</category><description>&lt;p&gt;&lt;strong&gt;결론부터&lt;/strong&gt;: 사업자등록을 하면서 &lt;strong&gt;간이과세가 안 된다&lt;/strong&gt;는 걸 알았습니다. 처음엔 손해라고 생각했어요. 그런데 4편에서 말씀드린 &lt;strong&gt;부가세 환급 87,308원&lt;/strong&gt;이 바로 그 덕분이었습니다. 간이과세자였다면 그 돈을 못 돌려받았거든요. 이 편은 &lt;strong&gt;왜 간이과세가 안 됐는지&lt;/strong&gt;, 그리고 &lt;strong&gt;대부분이 모르는 세 번째 이유(사업장 주소)&lt;/strong&gt;에 대한 이야기입니다. 마지막에 제가 직접 만든 확인 도구도 공개합니다.&lt;/p&gt;
-
-&lt;blockquote&gt;지난 편 → &lt;a href="https://blog.secondbranch.kr/2026/08/solo-biz-4.html"&gt;4편 — 매출 0인데 부가세를 환급받았습니다&lt;/a&gt;&lt;/blockquote&gt;
-
-&lt;h2&gt;4편의 환급, 사실은 일반과세자여서 가능했습니다&lt;/h2&gt;
-
-&lt;p&gt;지난 편에서 매출 0원인데 부가세를 환급받은 이야기를 했습니다. 매입세액을 돌려받는 구조였죠. GPU 849,000원에 붙은 부가세 약 77,182원이 그 대부분이었고요.&lt;/p&gt;
-
-&lt;p&gt;그런데 여기엔 전제가 하나 있습니다. &lt;strong&gt;이 환급은 일반과세자만 받을 수 있습니다.&lt;/strong&gt; 간이과세자는 매입세액 공제 방식이 달라서 이런 환급이 나오지 않아요.&lt;/p&gt;
-
-&lt;p&gt;즉 제가 환급을 받은 건 &lt;strong&gt;간이과세가 안 되는 사업자였기 때문&lt;/strong&gt;입니다. 등록할 때는 "간이과세가 안 되네, 세금 더 내겠구나" 하고 아쉬워했는데, 첫 신고에서 정반대 결과를 봤습니다.&lt;/p&gt;
-
-&lt;h2&gt;간이과세가 안 되는 경우는 크게 셋입니다&lt;/h2&gt;
-
-&lt;p&gt;제가 알아보면서 정리한 건 이렇습니다.&lt;/p&gt;
-
-&lt;ol&gt;
-&lt;li&gt;&lt;strong&gt;매출 기준&lt;/strong&gt; — 직전연도 매출(공급대가)이 기준액 이상이면 간이과세가 안 됩니다. 신규 사업자는 해당 없고요.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;업종 기준&lt;/strong&gt; — 국세청이 고시로 정한 &lt;strong&gt;배제업종&lt;/strong&gt;에 해당하면 안 됩니다.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;지역 기준&lt;/strong&gt; — &lt;strong&gt;사업장 주소가 배제지역에 있으면&lt;/strong&gt; 매출이나 업종과 무관하게 안 됩니다. ← 이게 대부분 모르는 부분입니다.&lt;/li&gt;
-&lt;/ol&gt;
-
-&lt;p&gt;저는 &lt;strong&gt;2번&lt;/strong&gt;에 걸렸습니다.&lt;/p&gt;
-
-&lt;h2&gt;제 경우 — 소프트웨어 개발업&lt;/h2&gt;
-
-&lt;p&gt;제 업종은 &lt;strong&gt;응용소프트웨어 개발 및 공급업&lt;/strong&gt;입니다(2편에서 공유오피스 계약할 때 언급했던 그 업종이에요).&lt;/p&gt;
-
-&lt;p&gt;이 업종이 국세청 고시의 &lt;strong&gt;배제업종 목록에 들어 있습니다.&lt;/strong&gt; 다만 여기엔 단서가 붙어요 — 배제업종이라고 전국 어디서나 적용되는 게 아니라, &lt;strong&gt;서울특별시와 광역시, 그리고 수도권 17개 시&lt;/strong&gt;(수원·성남·의정부·안양·부천·광명·안산·시흥·고양·과천·군포·의왕·하남·구리·남양주·용인·평택)에서 영위할 때만 적용됩니다.&lt;/p&gt;
-
-&lt;p&gt;저는 수도권이라 해당됐습니다. &lt;strong&gt;업종도 걸리고 지역 조건도 걸린 셈&lt;/strong&gt;이죠.&lt;/p&gt;
-
-&lt;blockquote&gt;※ 업종코드는 개정되면서 번호가 바뀌기도 합니다. 제 사업자등록증의 번호와 현행 고시의 번호가 다를 수 있어서, 번호보다는 &lt;strong&gt;업종명으로 확인&lt;/strong&gt;하시는 걸 권합니다.&lt;/blockquote&gt;
-
-&lt;h2&gt;대부분 모르는 세 번째 이유 — 사업장 주소&lt;/h2&gt;
-
-&lt;p&gt;여기가 이 글에서 제일 알려드리고 싶은 부분입니다.&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;매출이 적어도, 업종이 배제업종이 아니어도, 사업장 주소만으로 간이과세가 날아갈 수 있습니다.&lt;/strong&gt; 국세청이 매년 고시로 특정 건물과 구역을 지정해 두거든요.&lt;/p&gt;
-
-&lt;p&gt;백화점, 대형 할인점, 집단상가, 호텔, 전통시장… 이런 곳에 입점하면 그 자체로 배제 대상이 됩니다. 매출 규모와 상관없이요.&lt;/p&gt;
-
-&lt;p&gt;문제는 &lt;strong&gt;이걸 확인하기가 정말 번거롭다&lt;/strong&gt;는 겁니다. 저도 등록할 때 헷갈려서 한참 헤맸어요.&lt;/p&gt;
-
-&lt;h2&gt;확인이 왜 어려운가&lt;/h2&gt;
-
-&lt;p&gt;국세청이 고시를 공개하긴 합니다. 그런데 &lt;strong&gt;한글(HWPX) 문서&lt;/strong&gt;예요.&lt;/p&gt;
-
-&lt;p&gt;제가 실제로 열어서 세어 봤더니 &lt;strong&gt;지역기준만 647행&lt;/strong&gt;이었습니다. 게다가 "적용범위" 칸이 자유 서술이라, 이런 식으로 적혀 있습니다.&lt;/p&gt;
-
-&lt;blockquote&gt;◦ 전사업자(다만, 다음 사업자는 제외) - 노점 및 유사 이동 소매업(525911) … - 사업장면적 23㎡ 이하 사업자 중 · 의류·신발 등 수선업자 … - 그 외 사업장면적 23㎡ 이하로 월세 50만원 미만 사업자&lt;/blockquote&gt;
-
-&lt;p&gt;같은 건물이라도 &lt;strong&gt;업종에 따라, 면적에 따라, 월세에 따라&lt;/strong&gt; 결과가 갈립니다. 이걸 사람이 수십 페이지에서 눈으로 찾아야 해요.&lt;/p&gt;
-
-&lt;h2&gt;그래서 확인 도구를 만들었습니다&lt;/h2&gt;
-
-&lt;p&gt;제가 겪은 불편이라 직접 만들었습니다.&lt;/p&gt;
-
-&lt;p&gt;👉 &lt;strong&gt;&lt;a href="https://secondbranch.kr/simple-vat-check/?utm_source=blog&amp;amp;utm_medium=blog&amp;amp;utm_campaign=solo-biz-5"&gt;간이과세 될까? — 배제기준 확인 도구&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
-
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;내 업종으로 확인&lt;/strong&gt; — 업종 이름이나 코드를 넣으면 배제업종 목록과 대조하고, 지역 조건까지 함께 봅니다&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;내 사업장 위치로 확인&lt;/strong&gt; — 건물명이나 동 이름으로 검색하거나, 지방국세청 → 세무서로 좁혀 들어갑니다&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;p&gt;만들면서 원칙을 하나 세웠습니다. &lt;strong&gt;판정 결과에 항상 고시 원문을 같이 보여주는 것&lt;/strong&gt;이요. 위에서 보신 것처럼 적용범위 문구가 복잡해서, 요약만 보여주면 오히려 잘못 판단하게 되거든요. 그래서 자동으로 판별하기 애매한 경우엔 &lt;strong&gt;판정을 하지 않고 원문만 보여줍니다.&lt;/strong&gt; 실제로 지역기준 647행 중 448행(69%)이 그렇게 처리됩니다.&lt;/p&gt;
-
-&lt;p&gt;무료고, 로그인도 없고, 입력한 값이 어디로도 전송되지 않습니다(브라우저 안에서만 동작합니다).&lt;/p&gt;
-
-&lt;h2&gt;다만 이것만은 꼭&lt;/h2&gt;
-
-&lt;p&gt;&lt;strong&gt;이 도구로 확정되지 않습니다.&lt;/strong&gt; 두 가지 이유가 있어요.&lt;/p&gt;
-
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;매출 기준은 확인해 드리지 않습니다.&lt;/strong&gt; 고시의 배제기준만 봅니다. 매출이 기준액을 넘으면 배제기준과 무관하게 일반과세입니다.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;고시에 예외 조항이 있습니다.&lt;/strong&gt; 관할 세무서장의 확인을 거쳐 간이과세가 적용될 수 있어서, 문서만으로는 어떤 도구도 100% 확정할 수 없습니다.&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;p&gt;그래서 &lt;strong&gt;최종 판단은 관할 세무서나 세무대리인 확인&lt;/strong&gt;을 받으세요. 이 도구는 "고시 원문을 대신 뒤져 주는" 용도입니다.&lt;/p&gt;
-
-&lt;h2&gt;정리&lt;/h2&gt;
-
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;부가세 환급(4편)은 일반과세자라서 가능했습니다.&lt;/strong&gt; 간이과세자는 이런 환급이 안 나옵니다&lt;/li&gt;
-&lt;li&gt;간이과세가 안 되는 이유는 &lt;strong&gt;매출·업종·지역&lt;/strong&gt; 셋. 저는 &lt;strong&gt;업종&lt;/strong&gt;(응용소프트웨어 개발 및 공급업 + 수도권)에 걸렸습니다&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;사업장 주소만으로도 간이과세가 날아갈 수 있습니다.&lt;/strong&gt; 백화점·집단상가·전통시장 등이 지정돼 있어요&lt;/li&gt;
-&lt;li&gt;초기 장비 투자가 큰 1인 개발자라면, &lt;strong&gt;간이과세가 안 되는 게 오히려 나을 수도&lt;/strong&gt; 있습니다&lt;/li&gt;
-&lt;li&gt;확인은 &lt;a href="https://secondbranch.kr/simple-vat-check/?utm_source=blog&amp;amp;utm_medium=blog&amp;amp;utm_campaign=solo-biz-5"&gt;만든 도구&lt;/a&gt;로 하시되, &lt;strong&gt;최종 확인은 세무서에서&lt;/strong&gt;&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;p&gt;간이과세는 "무조건 유리한 것"으로 알려져 있는데, 저처럼 초기에 장비를 사는 경우엔 계산이 달라집니다. 등록 전에 &lt;strong&gt;내가 간이과세 대상인지&lt;/strong&gt;부터 확인해 보시고, 선택할 수 있는 상황이라면 &lt;strong&gt;어느 쪽이 유리한지도&lt;/strong&gt; 따져 보시길 권합니다.&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;만든 도구는 여기 있습니다 → &lt;strong&gt;&lt;a href="https://secondbranch.kr/simple-vat-check/?utm_source=blog&amp;amp;utm_medium=blog&amp;amp;utm_campaign=ai-build-4"&gt;간이과세 될까?&lt;/a&gt;&lt;/strong&gt; (무료, 로그인 없음)&lt;/p&gt;</description></item></channel></rss>
