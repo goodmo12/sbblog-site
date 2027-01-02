@@ -66,6 +66,8 @@ main { padding-top: 48px; }
 .post-body h2 { margin: 2.2em 0 .7em; font-size: 1.4rem; line-height: 1.45; font-weight: 700; letter-spacing: -.01em; }
 .post-body h3 { margin: 1.8em 0 .6em; font-size: 1.15rem; line-height: 1.5; font-weight: 700; }
 .post-body p { margin: 0 0 1.25em; }
+.post-body figure { margin: 0 0 1.6em; }
+.post-body figure img { display: block; width: 100%; height: auto; border-radius: 14px; }
 .post-body ul, .post-body ol { margin: 0 0 1.25em; padding-left: 1.4em; }
 .post-body li { margin: .3em 0; }
 .post-body strong { font-weight: 700; }

@@ -1,5 +1,75 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ko"><title>Second Branch</title><subtitle>1인 개발자가 직접 만든 앱과 웹 도구, 그리고 막혔던 지점까지 남긴 개발 기록.</subtitle><id>tag:blogger.com,1999:blog-3975351869409912032</id><link rel="alternate" type="text/html" href="https://blog.secondbranch.kr/" /><link rel="self" type="application/atom+xml" href="https://blog.secondbranch.kr/feed.xml" /><updated>2027-01-01T17:06:34+09:00</updated><author><name>Second Branch</name></author><entry><id>https://blog.secondbranch.kr/2027/01/recycle-milkcarton.html</id><title>우유팩 버리는 법, 헹군 뒤 말리지 않아도 됩니다 (물건별 분리배출 9)</title><link rel="alternate" type="text/html" href="https://blog.secondbranch.kr/2027/01/recycle-milkcarton.html" /><published>2027-01-01T17:06:34+09:00</published><updated>2027-01-01T17:06:34+09:00</updated><category term="우유팩버리는법" /><category term="종이팩분리배출" /><category term="멸균팩" /><category term="분리배출" /><category term="재활용" /><summary>우유팩은 비우고, 물로 헹구고, 펼치거나 납작하게 눌러서 종이팩 수거함에 넣습니다. 따로 말리지 않아도 됩니다. 2027년 1월 1일부터 큰 아파트에서는 우유팩을 신문이나 상자와 섞지 않고 따로 내야 합니다. 30만 원은 한 번 잘못 버렸다고 바로 나오는 금액이 아닙…</summary><content type="html">&lt;p&gt;우유팩은 &lt;strong&gt;비우고, 물로 헹구고, 펼치거나 납작하게 눌러서&lt;/strong&gt; 종이팩 수거함에 넣습니다. &lt;strong&gt;따로 말리지 않아도 됩니다.&lt;/strong&gt; 2027년 1월 1일부터 큰 아파트에서는 우유팩을 신문이나 상자와 섞지 않고 따로 내야 합니다. 30만 원은 한 번 잘못 버렸다고 바로 나오는 금액이 아닙니다.&lt;/p&gt;
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ko"><title>Second Branch</title><subtitle>1인 개발자가 직접 만든 앱과 웹 도구, 그리고 막혔던 지점까지 남긴 개발 기록.</subtitle><id>tag:blogger.com,1999:blog-3975351869409912032</id><link rel="alternate" type="text/html" href="https://blog.secondbranch.kr/" /><link rel="self" type="application/atom+xml" href="https://blog.secondbranch.kr/feed.xml" /><updated>2027-01-02T12:26:25+09:00</updated><author><name>Second Branch</name></author><entry><id>https://blog.secondbranch.kr/2027/01/recycle-blanket.html</id><title>이불 버리는 방법, 종량제 봉투일까 대형폐기물일까? (물건별 분리배출 10)</title><link rel="alternate" type="text/html" href="https://blog.secondbranch.kr/2027/01/recycle-blanket.html" /><published>2027-01-02T12:26:23+09:00</published><updated>2027-01-02T12:26:23+09:00</updated><category term="이불버리는방법" /><category term="이불버리는법" /><category term="대형폐기물" /><category term="분리배출" /><category term="재활용" /><summary>헌 이불은 종량제 봉투에 넣고, 커서 넣기 어려우면 대형폐기물로 신고해서 버립니다. 정부 분리배출 누리집에 적힌 방법입니다. 다만 크기와 상관없이 대형폐기물로 내야 하는 동네도 있으니 우리 구청이나 시청 안내를 먼저 보세요. 솜이불은 의류 수거함에 넣지 않습니다.</summary><content type="html">&lt;figure&gt;&lt;img src="https://blog.secondbranch.kr/images/recycle-blanket/1.png" width="1200" height="1390" alt="베개를 얹은 이불이 난처해하는 그림. 이불, 어디에? 우리 동네 안내를 먼저 보세요. 봉투에 들어가면 종량제 봉투, 커서 안 들어가면 대형폐기물. 크기와 상관없이 대형폐기물인 동네도 있어요."&gt;&lt;/figure&gt;&lt;p&gt;헌 이불은 &lt;strong&gt;종량제 봉투에 넣고, 커서 넣기 어려우면 대형폐기물로 신고해서&lt;/strong&gt; 버립니다. 정부 분리배출 누리집에 적힌 방법입니다. 다만 &lt;strong&gt;크기와 상관없이 대형폐기물로 내야 하는 동네&lt;/strong&gt;도 있으니 우리 구청이나 시청 안내를 먼저 보세요. &lt;strong&gt;솜이불은 의류 수거함에 넣지 않습니다.&lt;/strong&gt;&lt;/p&gt;
+
+&lt;h2&gt;이불 버리는 순서&lt;/h2&gt;
+
+&lt;figure&gt;&lt;img src="https://blog.secondbranch.kr/images/recycle-blanket/2.png" width="1200" height="1190" alt="우리 동네는 봉투에 넣어도 되나요? 아니요, 대형폐기물 신고. 네, 그러면 이불이 봉투에 들어가나요? 네, 종량제 봉투. 아니요, 대형폐기물 신고." loading="lazy"&gt;&lt;/figure&gt;&lt;ol&gt;
+&lt;li&gt;우리 동네 방법을 먼저 봅니다. 구청이나 시청 누리집에서 대형폐기물 안내를 찾거나 전화로 물어봅니다.&lt;/li&gt;
+&lt;li&gt;봉투에 넣어도 되는 동네이고 이불이 봉투에 들어가면, 종량제 봉투에 넣어 버립니다.&lt;/li&gt;
+&lt;li&gt;커서 들어가지 않거나 대형폐기물로 내라는 동네라면, 대형폐기물로 신고하고 수수료를 낸 뒤 내놓습니다.&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;p&gt;우리 동네 방법은 정부 누리집 &lt;a href="https://xn--oy2b29bd3a601b.kr/front/region/neighborhood.do"&gt;우리동네 배출방법&lt;/a&gt;에서 시도와 시군구를 고르면 구청이나 시청 안내로 이어집니다. 서울은 02-120에 전화해도 됩니다.&lt;/p&gt;
+
+&lt;h2&gt;동네마다 답이 다릅니다&lt;/h2&gt;
+
+&lt;p&gt;같은 이불이라도 사는 곳에 따라 답이 갈립니다. 2027년 1월 1일에 확인한 안내입니다.&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;서울 강남구&lt;/strong&gt;: 이불은 크기와 관계없이 종량제 봉투에 담을 수 없는 물건이고, 수수료는 크기 구분 없이 2,000원입니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;서울 광진구&lt;/strong&gt;: 이불과 베개는 대형폐기물로 신청해서 내놓으라고 합니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;경기 파주시&lt;/strong&gt;: 대형폐기물 수수료가 홑이불 1,000원, 차렵이불과 솜이불 2,000원입니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;경기 용인시&lt;/strong&gt;: 대형폐기물 수수료가 여름 이불 2,000원, 겨울 이불 3,000원입니다.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;파주시와 용인시의 수수료표에는 작은 이불을 봉투에 넣어도 되는지까지는 적혀 있지 않습니다. 수수료는 바뀔 수 있으니 신고할 때 다시 확인하세요.&lt;/p&gt;
+
+&lt;h2&gt;의류 수거함에 넣어도 되나요&lt;/h2&gt;
+
+&lt;figure&gt;&lt;img src="https://blog.secondbranch.kr/images/recycle-blanket/3.png" width="1200" height="2030" alt="남자: 솜이불, 의류 수거함에 넣을까요? 솜이불: 안 돼요! 솜이 들면 재활용이 어려워요. 안심한 남자: 휴, 우리 동네 방법대로 버릴게요." loading="lazy"&gt;&lt;/figure&gt;&lt;p&gt;&lt;strong&gt;솜이불과 베개, 방석은 넣지 않습니다.&lt;/strong&gt; 정부 누리집은 솜이 들어간 이불은 재활용이 어렵다고 설명합니다.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;얇은 이불은 안내마다 조금 다릅니다.&lt;/strong&gt; 서울 관악구와 서초구는 담요와 누비이불을 의류 수거함이 받는 물건으로 적어 두었습니다. 서초구는 작은 담요와 얇은 누비이불이라고 더 좁혀 적었습니다. 서울시가 2026년 12월 24일에 낸 안내는 이불, 베개, 방석처럼 &lt;strong&gt;부피가 크거나 충전재가 들어 있는 침구류&lt;/strong&gt;를 넣지 말라고 합니다. 얇은 누비이불에도 솜이 조금 들어 있을 수 있어서, 이 안내만으로는 넣어도 되는지 애매합니다. 서울시는 받는 물건이 지역과 운영하는 곳에 따라 다르니 수거함에 붙은 안내문을 보라고도 했습니다.&lt;/p&gt;
+
+&lt;p&gt;그러니 얇은 이불은 &lt;strong&gt;수거함에 붙은 안내문을 먼저 보고&lt;/strong&gt;, 받는 물건에 없으면 넣지 않는 것이 안전합니다.&lt;/p&gt;
+
+&lt;h2&gt;전기요와 전기장판은 다르게 버립니다&lt;/h2&gt;
+
+&lt;p&gt;전기가 들어가는 것은 이불이 아니라 전자제품으로 냅니다. 정부 누리집은 전기장판을 &lt;strong&gt;폐가전 무상방문수거&lt;/strong&gt;(1599-0903)로 내고, 이용하기 어려우면 대형폐기물로 내라고 안내합니다. 전기요는 소형가전 수거함이 있으면 거기에 넣고, 커서 들어가지 않으면 대형폐기물로 내라고 답했습니다. 옥장판은 무상방문수거가 가져가지 않습니다.&lt;/p&gt;
+
+&lt;p&gt;한 개만 있어도 가져가는지는 안내가 엇갈립니다. 같은 누리집의 전기장판 설명에는 한 개부터 된다고 적혀 있고, 2025년 답변에는 소형 전자제품 다섯 개를 모아야 한다고 적혀 있습니다. &lt;strong&gt;접수할 때 한 개도 가져가는지 물어보세요.&lt;/strong&gt;&lt;/p&gt;
+
+&lt;h2&gt;아직 쓸 만한 이불이라면&lt;/h2&gt;
+
+&lt;ul&gt;
+&lt;li&gt;아름다운가게는 &lt;strong&gt;쓰지 않은 새 이불&lt;/strong&gt;만 기증 물품으로 받습니다.&lt;/li&gt;
+&lt;li&gt;정부는 2019년 안내에서 쓰지 않는 이불을 유기견 보호센터에 기부하는 방법을 소개했습니다. 오래된 안내이고 받는 물건도 곳마다 다를 수 있으니, 보내기 전에 전화로 확인하세요.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;헷갈리는 경우&lt;/h2&gt;
+
+&lt;p&gt;&lt;strong&gt;봉투에 넣을 수 있는 크기가 정해져 있나요? 잘라서 넣어도 되나요?&lt;/strong&gt;&lt;br&gt;
+이번에 찾아본 정부와 구청, 시청 안내에는 크기를 정한 숫자도, 잘라도 된다는 말도 없었습니다. 애매하면 구청이나 시청에 물어보는 것이 가장 빠릅니다.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;오리털 이불도 같은 방법인가요?&lt;/strong&gt;&lt;br&gt;
+정부 누리집에 오리털 이불만 따로 적은 설명은 없었습니다. 그래서 이 글에서는 다른 이불과 같은 방법으로 보았습니다. 애매하면 구청이나 시청에 물어보세요.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;이불 커버만 버리고 싶어요.&lt;/strong&gt;&lt;br&gt;
+관악구는 이불 커버를 의류 수거함이 받는 물건으로 적어 두었습니다. 다른 동네는 수거함에 붙은 안내문을 확인하세요.&lt;/p&gt;
+
+&lt;h2&gt;출처&lt;/h2&gt;
+
+&lt;ul&gt;
+&lt;li&gt;정부 분리배출 누리집(분리배출.kr), 이불과 전기장판 품목 설명, 솜이 든 이불 답변(2026년 10월 12일), 전기요 답변(2025년 11월 18일)&lt;/li&gt;
+&lt;li&gt;기후에너지환경부, 재활용가능자원의 분리수거 등에 관한 지침(훈령 제63호, 2027년 1월 1일 시행) 별표 1&lt;/li&gt;
+&lt;li&gt;서울 강남구와 광진구, 경기 파주시와 용인시의 대형폐기물 안내(2027년 1월 1일에 확인)&lt;/li&gt;
+&lt;li&gt;서울 관악구(2026년 7월 14일)와 서초구(2026년 9월 8일)의 의류 수거함 안내&lt;/li&gt;
+&lt;li&gt;서울시 내 손안에 서울, 의류 수거함 안내(2026년 12월 24일)&lt;/li&gt;
+&lt;li&gt;아름다운가게 기증 물품 안내, 대한민국 정책브리핑 카드뉴스(2019년 2월)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;저도 분리수거함 앞에서 "이건 어디에 버리지?" 하고 멈칫할 때가 많아서, 사진을 찍으면 버리는 법을 알려 주는 찰칵분리수거 앱을 만들었습니다.&lt;/p&gt;
+
+&lt;p&gt;→ &lt;a href="https://play.google.com/store/apps/details?id=com.recycleapp.recycle_app&amp;amp;referrer=utm_source%3Dblog%26utm_medium%3Dblog%26utm_campaign%3Drecycle-blanket"&gt;찰칵분리수거 (Google Play)&lt;/a&gt;&lt;/p&gt;</content></entry><entry><id>https://blog.secondbranch.kr/2027/01/recycle-milkcarton.html</id><title>우유팩 버리는 법, 헹군 뒤 말리지 않아도 됩니다 (물건별 분리배출 9)</title><link rel="alternate" type="text/html" href="https://blog.secondbranch.kr/2027/01/recycle-milkcarton.html" /><published>2027-01-01T17:06:34+09:00</published><updated>2027-01-02T12:26:25+09:00</updated><category term="우유팩버리는법" /><category term="종이팩분리배출" /><category term="멸균팩" /><category term="분리배출" /><category term="재활용" /><summary>우유팩은 비우고, 물로 헹구고, 펼치거나 납작하게 눌러서 종이팩 수거함에 넣습니다. 따로 말리지 않아도 됩니다. 2027년 1월 1일부터 큰 아파트에서는 우유팩을 신문이나 상자와 섞지 않고 따로 내야 합니다. 30만 원은 한 번 잘못 버렸다고 바로 나오는 금액이 아닙…</summary><content type="html">&lt;p&gt;우유팩은 &lt;strong&gt;비우고, 물로 헹구고, 펼치거나 납작하게 눌러서&lt;/strong&gt; 종이팩 수거함에 넣습니다. &lt;strong&gt;따로 말리지 않아도 됩니다.&lt;/strong&gt; 2027년 1월 1일부터 큰 아파트에서는 우유팩을 신문이나 상자와 섞지 않고 따로 내야 합니다. 30만 원은 한 번 잘못 버렸다고 바로 나오는 금액이 아닙니다.&lt;/p&gt;
 
 &lt;h2&gt;우유팩 내놓는 순서&lt;/h2&gt;
 
@@ -31,6 +101,8 @@
 
 &lt;p&gt;우리 단지가 해당되는지는 관리사무소에 물어보는 것이 가장 빠릅니다. 빌라와 단독주택, 작은 아파트는 동네마다 모으는 방법이 다를 수 있으니 구청이나 시청 안내를 확인하세요.&lt;/p&gt;
 
+&lt;p&gt;우리 동네 방법은 정부 누리집 &lt;a href="https://xn--oy2b29bd3a601b.kr/front/region/neighborhood.do"&gt;우리동네 배출방법&lt;/a&gt;에서 시도와 시군구를 고르면 구청이나 시청 안내로 이어집니다. 서울은 02-120에 전화해도 됩니다.&lt;/p&gt;
+
 &lt;h2&gt;헷갈리는 경우&lt;/h2&gt;
 
 &lt;p&gt;&lt;strong&gt;두유팩처럼 안쪽이 은색인 팩도 같이 내나요?&lt;/strong&gt;&lt;br&gt;
@@ -56,7 +128,7 @@
 
 &lt;p&gt;저도 분리수거함 앞에서 "이건 어디에 버리지?" 하고 멈칫할 때가 많아서, 사진을 찍으면 버리는 법을 알려 주는 찰칵분리수거 앱을 만들었습니다.&lt;/p&gt;
 
-&lt;p&gt;→ &lt;a href="https://play.google.com/store/apps/details?id=com.recycleapp.recycle_app&amp;amp;referrer=utm_source%3Dblog%26utm_medium%3Dblog%26utm_campaign%3Drecycle-milkcarton"&gt;찰칵분리수거 (Google Play)&lt;/a&gt;&lt;/p&gt;</content></entry><entry><id>https://blog.secondbranch.kr/2026/12/recycle-glass.html</id><title>깨진 유리와 그릇, 거울 버리는 법, 유리병 수거함에는 넣지 않습니다 (물건별 분리배출 8)</title><link rel="alternate" type="text/html" href="https://blog.secondbranch.kr/2026/12/recycle-glass.html" /><published>2026-12-31T16:06:51+09:00</published><updated>2026-12-31T16:06:51+09:00</updated><category term="유리버리는법" /><category term="그릇버리는법" /><category term="거울버리는법" /><category term="분리배출" /><category term="재활용" /><summary>깨진 유리와 그릇, 거울은 유리병 수거함에 넣지 않습니다. 깨진 유리가 조금이면 신문지에 싸서 종량제 봉투에, 많으면 불에 타지 않는 쓰레기를 담는 전용 마대에 넣습니다. 사기그릇과 유리컵, 거울은 깨지지 않았어도 전용 마대에 담고, 큰 거울이나 유리판은 대형폐기물로…</summary><content type="html">&lt;p&gt;깨진 유리와 그릇, 거울은 &lt;strong&gt;유리병 수거함에 넣지 않습니다.&lt;/strong&gt; 깨진 유리가 조금이면 &lt;strong&gt;신문지에 싸서 종량제 봉투&lt;/strong&gt;에, 많으면 &lt;strong&gt;불에 타지 않는 쓰레기를 담는 전용 마대&lt;/strong&gt;에 넣습니다. 사기그릇과 유리컵, 거울은 &lt;strong&gt;깨지지 않았어도 전용 마대&lt;/strong&gt;에 담고, 큰 거울이나 유리판은 대형폐기물로 냅니다.&lt;/p&gt;
+&lt;p&gt;→ &lt;a href="https://play.google.com/store/apps/details?id=com.recycleapp.recycle_app&amp;amp;referrer=utm_source%3Dblog%26utm_medium%3Dblog%26utm_campaign%3Drecycle-milkcarton"&gt;찰칵분리수거 (Google Play)&lt;/a&gt;&lt;/p&gt;</content></entry><entry><id>https://blog.secondbranch.kr/2026/12/recycle-glass.html</id><title>깨진 유리와 그릇, 거울 버리는 법, 유리병 수거함에는 넣지 않습니다 (물건별 분리배출 8)</title><link rel="alternate" type="text/html" href="https://blog.secondbranch.kr/2026/12/recycle-glass.html" /><published>2026-12-31T16:06:51+09:00</published><updated>2027-01-02T12:26:25+09:00</updated><category term="유리버리는법" /><category term="그릇버리는법" /><category term="거울버리는법" /><category term="분리배출" /><category term="재활용" /><summary>깨진 유리와 그릇, 거울은 유리병 수거함에 넣지 않습니다. 깨진 유리가 조금이면 신문지에 싸서 종량제 봉투에, 많으면 불에 타지 않는 쓰레기를 담는 전용 마대에 넣습니다. 사기그릇과 유리컵, 거울은 깨지지 않았어도 전용 마대에 담고, 큰 거울이나 유리판은 대형폐기물로…</summary><content type="html">&lt;p&gt;깨진 유리와 그릇, 거울은 &lt;strong&gt;유리병 수거함에 넣지 않습니다.&lt;/strong&gt; 깨진 유리가 조금이면 &lt;strong&gt;신문지에 싸서 종량제 봉투&lt;/strong&gt;에, 많으면 &lt;strong&gt;불에 타지 않는 쓰레기를 담는 전용 마대&lt;/strong&gt;에 넣습니다. 사기그릇과 유리컵, 거울은 &lt;strong&gt;깨지지 않았어도 전용 마대&lt;/strong&gt;에 담고, 큰 거울이나 유리판은 대형폐기물로 냅니다.&lt;/p&gt;
 
 &lt;h2&gt;물건별로 내놓는 곳&lt;/h2&gt;
 
@@ -70,6 +142,8 @@
 &lt;/ul&gt;
 
 &lt;p&gt;환경부의 재활용품 분리배출 가이드라인과 서울시 안내를 바탕으로 정리했습니다. 불에 타지 않는 쓰레기는 동네마다 처리 방법이 조금씩 다르니, 구청이나 시청 안내가 다르면 그쪽을 따르세요.&lt;/p&gt;
+
+&lt;p&gt;우리 동네 방법은 정부 누리집 &lt;a href="https://xn--oy2b29bd3a601b.kr/front/region/neighborhood.do"&gt;우리동네 배출방법&lt;/a&gt;에서 시도와 시군구를 고르면 구청이나 시청 안내로 이어집니다. 서울은 02-120에 전화해도 됩니다.&lt;/p&gt;
 
 &lt;h2&gt;깨진 유리를 다치지 않게 싸는 법&lt;/h2&gt;
 
@@ -216,7 +290,7 @@
 
 &lt;p&gt;→ &lt;a href="https://secondbranch.kr/heart-note/?utm_source=blog&amp;amp;utm_medium=blog&amp;amp;utm_campaign=message-newyear"&gt;마음 전하기 문구 도우미&lt;/a&gt;&lt;/p&gt;
 
-&lt;p&gt;생일은 &lt;a href="https://blog.secondbranch.kr/2026/12/message-birthday.html"&gt;생일 축하 메시지 편&lt;/a&gt;, 송별은 &lt;a href="https://blog.secondbranch.kr/2026/12/message-rolling.html"&gt;롤링페이퍼 편&lt;/a&gt;에 따로 적었습니다.&lt;/p&gt;</content></entry><entry><id>https://blog.secondbranch.kr/2026/12/recycle-battery.html</id><title>건전지 버리는 법, 유해폐기물이라 폐건전지 수거함으로 (물건별 분리배출 7)</title><link rel="alternate" type="text/html" href="https://blog.secondbranch.kr/2026/12/recycle-battery.html" /><published>2026-12-27T13:16:04+09:00</published><updated>2026-12-27T13:16:04+09:00</updated><category term="건전지버리는법" /><category term="폐건전지버리는법" /><category term="폐건전지수거함" /><category term="분리배출" /><category term="재활용" /><summary>다 쓴 건전지는 종량제 봉투에 넣지 않습니다. 환경부 분리배출 가이드라인은 폐건전지를 유해폐기물로 나누고, 주민센터나 아파트, 편의점 등에 있는 폐건전지 전용 수거함에 내라고 안내합니다. 시계 등에 들어가는 동전 모양 단추형 전지도 찰칵분리수거 앱은 같은 폐건전지 수…</summary><content type="html">&lt;p&gt;다 쓴 건전지는 &lt;strong&gt;종량제 봉투에 넣지 않습니다.&lt;/strong&gt; 환경부 분리배출 가이드라인은 폐건전지를 &lt;strong&gt;유해폐기물&lt;/strong&gt;로 나누고, 주민센터나 아파트, 편의점 등에 있는 &lt;strong&gt;폐건전지 전용 수거함&lt;/strong&gt;에 내라고 안내합니다. 시계 등에 들어가는 동전 모양 단추형 전지도 찰칵분리수거 앱은 같은 폐건전지 수거함을 안내합니다. 다만 단추형을 따로 다룬 공식 안내는 찾지 못했습니다.&lt;/p&gt;
+&lt;p&gt;생일은 &lt;a href="https://blog.secondbranch.kr/2026/12/message-birthday.html"&gt;생일 축하 메시지 편&lt;/a&gt;, 송별은 &lt;a href="https://blog.secondbranch.kr/2026/12/message-rolling.html"&gt;롤링페이퍼 편&lt;/a&gt;에 따로 적었습니다.&lt;/p&gt;</content></entry><entry><id>https://blog.secondbranch.kr/2026/12/recycle-battery.html</id><title>건전지 버리는 법, 유해폐기물이라 폐건전지 수거함으로 (물건별 분리배출 7)</title><link rel="alternate" type="text/html" href="https://blog.secondbranch.kr/2026/12/recycle-battery.html" /><published>2026-12-27T13:16:04+09:00</published><updated>2027-01-02T12:26:25+09:00</updated><category term="건전지버리는법" /><category term="폐건전지버리는법" /><category term="폐건전지수거함" /><category term="분리배출" /><category term="재활용" /><summary>다 쓴 건전지는 종량제 봉투에 넣지 않습니다. 환경부 분리배출 가이드라인은 폐건전지를 유해폐기물로 나누고, 주민센터나 아파트, 편의점 등에 있는 폐건전지 전용 수거함에 내라고 안내합니다. 시계 등에 들어가는 동전 모양 단추형 전지도 찰칵분리수거 앱은 같은 폐건전지 수…</summary><content type="html">&lt;p&gt;다 쓴 건전지는 &lt;strong&gt;종량제 봉투에 넣지 않습니다.&lt;/strong&gt; 환경부 분리배출 가이드라인은 폐건전지를 &lt;strong&gt;유해폐기물&lt;/strong&gt;로 나누고, 주민센터나 아파트, 편의점 등에 있는 &lt;strong&gt;폐건전지 전용 수거함&lt;/strong&gt;에 내라고 안내합니다. 시계 등에 들어가는 동전 모양 단추형 전지도 찰칵분리수거 앱은 같은 폐건전지 수거함을 안내합니다. 다만 단추형을 따로 다룬 공식 안내는 찾지 못했습니다.&lt;/p&gt;
 
 &lt;h2&gt;종량제 봉투에 넣으면 안 되는 까닭&lt;/h2&gt;
 
@@ -237,6 +311,8 @@
 &lt;li&gt;서울이라면 스마트서울맵에서 폐건전지를 검색하면 수거함 위치가 나옵니다.&lt;/li&gt;
 &lt;li&gt;어떤 지자체는 주민센터에 폐건전지를 가져가면 새 건전지나 종량제 봉투, 휴지로 바꿔 줍니다. 받는 품목과 수량은 지역마다 달라서 구청이나 주민센터 안내를 먼저 확인하세요.&lt;/li&gt;
 &lt;/ul&gt;
+
+&lt;p&gt;우리 동네 방법은 정부 누리집 &lt;a href="https://xn--oy2b29bd3a601b.kr/front/region/neighborhood.do"&gt;우리동네 배출방법&lt;/a&gt;에서 시도와 시군구를 고르면 구청이나 시청 안내로 이어집니다. 서울은 02-120에 전화해도 됩니다.&lt;/p&gt;
 
 &lt;h2&gt;충전해서 쓰는 배터리는&lt;/h2&gt;
 
@@ -264,7 +340,7 @@
 
 &lt;p&gt;저도 종량제 봉투 앞에서 "이건 어디에 버리지?" 하고 멈칫할 때가 많아서, 사진을 찍으면 버리는 법을 알려 주는 찰칵분리수거 앱을 만들었습니다. 건전지를 찍어 보면 유해폐기물로 보고, 일반 쓰레기와 나눠 주민센터나 아파트 단지의 폐건전지 수거함에 내라고 안내합니다. 단추형 전지도 유해폐기물로 보고 주민센터나 마트 등의 폐건전지 수거함을 알려 줍니다. 수거함 위치는 동네마다 다르니 사는 곳 안내도 함께 확인해 주세요.&lt;/p&gt;
 
-&lt;p&gt;→ &lt;a href="https://play.google.com/store/apps/details?id=com.recycleapp.recycle_app&amp;amp;referrer=utm_source%3Dblog%26utm_medium%3Dblog%26utm_campaign%3Drecycle-battery"&gt;찰칵분리수거 (Google Play)&lt;/a&gt;&lt;/p&gt;</content></entry><entry><id>https://blog.secondbranch.kr/2026/12/recycle-pan.html</id><title>프라이팬과 냄비 버리는 법, 코팅이 있어도 고철로 (물건별 분리배출 6)</title><link rel="alternate" type="text/html" href="https://blog.secondbranch.kr/2026/12/recycle-pan.html" /><published>2026-12-26T11:17:54+09:00</published><updated>2026-12-26T11:17:54+09:00</updated><category term="냄비버리는법" /><category term="프라이팬버리는법" /><category term="프라이팬분리수거" /><category term="분리배출" /><category term="재활용" /><summary>다 쓴 프라이팬과 냄비는 고철로 냅니다. 코팅된 프라이팬도 고철입니다. 내놓기 전에 음식물 찌꺼기와 기름만 닦아 냅니다. 다만 유리 뚜껑과 뚝배기는 고철이 아니라 따로 내놓아야 합니다.</summary><content type="html">&lt;p&gt;다 쓴 &lt;strong&gt;프라이팬과 냄비는 고철&lt;/strong&gt;로 냅니다. &lt;strong&gt;코팅된 프라이팬도 고철&lt;/strong&gt;입니다. 내놓기 전에 음식물 찌꺼기와 기름만 닦아 냅니다. 다만 &lt;strong&gt;유리 뚜껑과 뚝배기는 고철이 아니라 따로&lt;/strong&gt; 내놓아야 합니다.&lt;/p&gt;
+&lt;p&gt;→ &lt;a href="https://play.google.com/store/apps/details?id=com.recycleapp.recycle_app&amp;amp;referrer=utm_source%3Dblog%26utm_medium%3Dblog%26utm_campaign%3Drecycle-battery"&gt;찰칵분리수거 (Google Play)&lt;/a&gt;&lt;/p&gt;</content></entry><entry><id>https://blog.secondbranch.kr/2026/12/recycle-pan.html</id><title>프라이팬과 냄비 버리는 법, 코팅이 있어도 고철로 (물건별 분리배출 6)</title><link rel="alternate" type="text/html" href="https://blog.secondbranch.kr/2026/12/recycle-pan.html" /><published>2026-12-26T11:17:54+09:00</published><updated>2027-01-02T12:26:24+09:00</updated><category term="냄비버리는법" /><category term="프라이팬버리는법" /><category term="프라이팬분리수거" /><category term="분리배출" /><category term="재활용" /><summary>다 쓴 프라이팬과 냄비는 고철로 냅니다. 코팅된 프라이팬도 고철입니다. 내놓기 전에 음식물 찌꺼기와 기름만 닦아 냅니다. 다만 유리 뚜껑과 뚝배기는 고철이 아니라 따로 내놓아야 합니다.</summary><content type="html">&lt;p&gt;다 쓴 &lt;strong&gt;프라이팬과 냄비는 고철&lt;/strong&gt;로 냅니다. &lt;strong&gt;코팅된 프라이팬도 고철&lt;/strong&gt;입니다. 내놓기 전에 음식물 찌꺼기와 기름만 닦아 냅니다. 다만 &lt;strong&gt;유리 뚜껑과 뚝배기는 고철이 아니라 따로&lt;/strong&gt; 내놓아야 합니다.&lt;/p&gt;
 
 &lt;h2&gt;코팅 프라이팬도 고철입니다&lt;/h2&gt;
 
@@ -285,6 +361,8 @@
 &lt;p&gt;여기는 안내가 조금 엇갈립니다. 더 먼저 나온 환경부 재활용품 분리배출 가이드라인은 금속이 아닌 재질이 붙은 프라이팬을 고철 대상이 아니라고 적고, 재질별로 나누기 어려우면 종량제 봉투나 특수규격 마대, 대형폐기물 가운데 지자체 조례가 정한 곳으로 보내라고 합니다. 2026년 앱 질문과 답은 손잡이 재질이 조금이면 그대로 고철로 내라고 합니다.&lt;/p&gt;
 
 &lt;p&gt;더 최근 안내는 앱 쪽입니다. 다만 동네 고철 수거함이나 구청 안내가 다르게 적혀 있으면 그쪽을 따르세요.&lt;/p&gt;
+
+&lt;p&gt;우리 동네 방법은 정부 누리집 &lt;a href="https://xn--oy2b29bd3a601b.kr/front/region/neighborhood.do"&gt;우리동네 배출방법&lt;/a&gt;에서 시도와 시군구를 고르면 구청이나 시청 안내로 이어집니다. 서울은 02-120에 전화해도 됩니다.&lt;/p&gt;
 
 &lt;h2&gt;유리 뚜껑과 뚝배기는 따로&lt;/h2&gt;
 
@@ -312,7 +390,7 @@
 
 &lt;p&gt;저도 종량제 봉투 앞에서 "이건 어디에 버리지?" 하고 멈칫할 때가 많아서, 사진을 찍으면 버리는 법을 알려 주는 찰칵분리수거 앱을 만들었습니다. 코팅 프라이팬을 찍어 보면 캔류와 고철로 보고, 찌꺼기를 비우고 씻은 뒤 손잡이가 떨어지면 떼어서 내라고 안내합니다. 스테인리스 냄비는 내용물을 비우고 헹궈 고철로 내라고 합니다. 유리 뚜껑과 뚝배기는 위 안내대로 따로 내놓아 주세요.&lt;/p&gt;
 
-&lt;p&gt;→ &lt;a href="https://play.google.com/store/apps/details?id=com.recycleapp.recycle_app&amp;amp;referrer=utm_source%3Dblog%26utm_medium%3Dblog%26utm_campaign%3Drecycle-pan"&gt;찰칵분리수거 (Google Play)&lt;/a&gt;&lt;/p&gt;</content></entry><entry><id>https://blog.secondbranch.kr/2026/12/recycle-shoes.html</id><title>신발 버리는 법, 신을 수 있으면 의류수거함으로 (물건별 분리배출 5)</title><link rel="alternate" type="text/html" href="https://blog.secondbranch.kr/2026/12/recycle-shoes.html" /><published>2026-12-23T20:05:24+09:00</published><updated>2026-12-23T20:05:24+09:00</updated><category term="신발버리는법" /><category term="운동화버리는법" /><category term="신발분리수거" /><category term="분리배출" /><category term="재활용" /><summary>아직 신을 수 있는 신발은 짝을 맞춰 의류수거함에 넣습니다. 해지거나 오염돼 다시 신기 어려운 신발은 종량제 봉투로 갑니다. 다만 슬리퍼와 실내화는 의류수거함에 받지 않는 동네가 있어 한 번 확인이 필요합니다.</summary><content type="html">&lt;p&gt;아직 신을 수 있는 신발은 &lt;strong&gt;짝을 맞춰 의류수거함&lt;/strong&gt;에 넣습니다. 해지거나 오염돼 다시 신기 어려운 신발은 &lt;strong&gt;종량제 봉투&lt;/strong&gt;로 갑니다. 다만 &lt;strong&gt;슬리퍼와 실내화는 의류수거함에 받지 않는 동네&lt;/strong&gt;가 있어 한 번 확인이 필요합니다.&lt;/p&gt;
+&lt;p&gt;→ &lt;a href="https://play.google.com/store/apps/details?id=com.recycleapp.recycle_app&amp;amp;referrer=utm_source%3Dblog%26utm_medium%3Dblog%26utm_campaign%3Drecycle-pan"&gt;찰칵분리수거 (Google Play)&lt;/a&gt;&lt;/p&gt;</content></entry><entry><id>https://blog.secondbranch.kr/2026/12/recycle-shoes.html</id><title>신발 버리는 법, 신을 수 있으면 의류수거함으로 (물건별 분리배출 5)</title><link rel="alternate" type="text/html" href="https://blog.secondbranch.kr/2026/12/recycle-shoes.html" /><published>2026-12-23T20:05:24+09:00</published><updated>2027-01-02T12:26:24+09:00</updated><category term="신발버리는법" /><category term="운동화버리는법" /><category term="신발분리수거" /><category term="분리배출" /><category term="재활용" /><summary>아직 신을 수 있는 신발은 짝을 맞춰 의류수거함에 넣습니다. 해지거나 오염돼 다시 신기 어려운 신발은 종량제 봉투로 갑니다. 다만 슬리퍼와 실내화는 의류수거함에 받지 않는 동네가 있어 한 번 확인이 필요합니다.</summary><content type="html">&lt;p&gt;아직 신을 수 있는 신발은 &lt;strong&gt;짝을 맞춰 의류수거함&lt;/strong&gt;에 넣습니다. 해지거나 오염돼 다시 신기 어려운 신발은 &lt;strong&gt;종량제 봉투&lt;/strong&gt;로 갑니다. 다만 &lt;strong&gt;슬리퍼와 실내화는 의류수거함에 받지 않는 동네&lt;/strong&gt;가 있어 한 번 확인이 필요합니다.&lt;/p&gt;
 
 &lt;h2&gt;의류수거함에 넣는 신발&lt;/h2&gt;
 
@@ -338,6 +416,8 @@
 
 &lt;p&gt;같은 신발이라도 슬리퍼와 실내화는 동네에 따라 답이 갈립니다. 수거함 안내문이나 구청 누리집에서 먼저 확인하세요.&lt;/p&gt;
 
+&lt;p&gt;우리 동네 방법은 정부 누리집 &lt;a href="https://xn--oy2b29bd3a601b.kr/front/region/neighborhood.do"&gt;우리동네 배출방법&lt;/a&gt;에서 시도와 시군구를 고르면 구청이나 시청 안내로 이어집니다. 서울은 02-120에 전화해도 됩니다.&lt;/p&gt;
+
 &lt;h2&gt;헷갈리는 경우&lt;/h2&gt;
 
 &lt;p&gt;&lt;strong&gt;한 짝만 남은 신발은요?&lt;/strong&gt;&lt;br&gt;
@@ -358,7 +438,7 @@
 
 &lt;p&gt;저도 종량제 봉투 앞에서 "이건 어디에 버리지?" 하고 멈칫할 때가 많아서, 사진을 찍으면 버리는 법을 알려 주는 찰칵분리수거 앱을 만들었습니다. 운동화를 찍어 보면 의류로 보고, 상태가 좋으면 의류수거함, 오염되거나 낡은 신발은 종량제 봉투로 안내합니다. 슬리퍼와 실내화는 사는 곳 구청 안내를 함께 확인해 주세요.&lt;/p&gt;
 
-&lt;p&gt;→ &lt;a href="https://play.google.com/store/apps/details?id=com.recycleapp.recycle_app&amp;amp;referrer=utm_source%3Dblog%26utm_medium%3Dblog%26utm_campaign%3Drecycle-shoes"&gt;찰칵분리수거 (Google Play)&lt;/a&gt;&lt;/p&gt;</content></entry><entry><id>https://blog.secondbranch.kr/2026/12/recycle-knife.html</id><title>칼 버리는 법, 신문지로 감싸 종량제 봉투로 (물건별 분리배출 4)</title><link rel="alternate" type="text/html" href="https://blog.secondbranch.kr/2026/12/recycle-knife.html" /><published>2026-12-21T18:57:08+09:00</published><updated>2026-12-21T18:57:08+09:00</updated><category term="칼버리는법" /><category term="식칼버리는법" /><category term="가위버리는법" /><category term="분리배출" /><category term="재활용" /><summary>못 쓰게 된 칼은 고철 수거함이 아니라 종량제 봉투에 넣습니다. 그냥 넣으면 안 되고, 날을 신문지나 두꺼운 종이로 감싸 테이프로 고정한 뒤 봉투 겉에 칼이 들었다고 적어야 합니다. 봉투를 드는 분이 다치지 않게 하기 위해서입니다.</summary><content type="html">&lt;p&gt;못 쓰게 된 칼은 &lt;strong&gt;고철 수거함이 아니라 종량제 봉투&lt;/strong&gt;에 넣습니다. 그냥 넣으면 안 되고, &lt;strong&gt;날을 신문지나 두꺼운 종이로 감싸 테이프로 고정한 뒤 봉투 겉에 칼이 들었다고 적어야&lt;/strong&gt; 합니다. 봉투를 드는 분이 다치지 않게 하기 위해서입니다.&lt;/p&gt;
+&lt;p&gt;→ &lt;a href="https://play.google.com/store/apps/details?id=com.recycleapp.recycle_app&amp;amp;referrer=utm_source%3Dblog%26utm_medium%3Dblog%26utm_campaign%3Drecycle-shoes"&gt;찰칵분리수거 (Google Play)&lt;/a&gt;&lt;/p&gt;</content></entry><entry><id>https://blog.secondbranch.kr/2026/12/recycle-knife.html</id><title>칼 버리는 법, 신문지로 감싸 종량제 봉투로 (물건별 분리배출 4)</title><link rel="alternate" type="text/html" href="https://blog.secondbranch.kr/2026/12/recycle-knife.html" /><published>2026-12-21T18:57:08+09:00</published><updated>2027-01-02T12:26:24+09:00</updated><category term="칼버리는법" /><category term="식칼버리는법" /><category term="가위버리는법" /><category term="분리배출" /><category term="재활용" /><summary>못 쓰게 된 칼은 고철 수거함이 아니라 종량제 봉투에 넣습니다. 그냥 넣으면 안 되고, 날을 신문지나 두꺼운 종이로 감싸 테이프로 고정한 뒤 봉투 겉에 칼이 들었다고 적어야 합니다. 봉투를 드는 분이 다치지 않게 하기 위해서입니다.</summary><content type="html">&lt;p&gt;못 쓰게 된 칼은 &lt;strong&gt;고철 수거함이 아니라 종량제 봉투&lt;/strong&gt;에 넣습니다. 그냥 넣으면 안 되고, &lt;strong&gt;날을 신문지나 두꺼운 종이로 감싸 테이프로 고정한 뒤 봉투 겉에 칼이 들었다고 적어야&lt;/strong&gt; 합니다. 봉투를 드는 분이 다치지 않게 하기 위해서입니다.&lt;/p&gt;
 
 &lt;h2&gt;칼 싸는 순서&lt;/h2&gt;
 
@@ -390,6 +470,8 @@
 &lt;p&gt;&lt;strong&gt;칼이 여러 자루면요?&lt;/strong&gt;&lt;br&gt;
 서울 종로구청은 양이 많으면 불에 타지 않는 쓰레기를 담는 전용 마대에 넣으라고 안내한 적이 있습니다(SBS, 2019년). 동네마다 다를 수 있으니, 많이 버릴 때는 구청 청소 담당 부서에 먼저 물어보세요.&lt;/p&gt;
 
+&lt;p&gt;우리 동네 방법은 정부 누리집 &lt;a href="https://xn--oy2b29bd3a601b.kr/front/region/neighborhood.do"&gt;우리동네 배출방법&lt;/a&gt;에서 시도와 시군구를 고르면 구청이나 시청 안내로 이어집니다. 서울은 02-120에 전화해도 됩니다.&lt;/p&gt;
+
 &lt;h2&gt;출처&lt;/h2&gt;
 
 &lt;ul&gt;
@@ -402,7 +484,7 @@
 
 &lt;p&gt;저도 종량제 봉투 앞에서 "이건 어디에 버리지?" 하고 멈칫할 때가 많아서, 사진을 찍으면 버리는 법을 알려 주는 찰칵분리수거 앱을 만들었습니다. 주방용 칼을 찍어 보면 일반쓰레기(종량제)로 안내합니다. 날을 감싸고 봉투에 적는 일은 위 순서대로 해 주세요.&lt;/p&gt;
 
-&lt;p&gt;→ &lt;a href="https://play.google.com/store/apps/details?id=com.recycleapp.recycle_app&amp;amp;referrer=utm_source%3Dblog%26utm_medium%3Dblog%26utm_campaign%3Drecycle-knife"&gt;찰칵분리수거 (Google Play)&lt;/a&gt;&lt;/p&gt;</content></entry><entry><id>https://blog.secondbranch.kr/2026/12/recycle-powerbank.html</id><title>보조배터리 버리는 법, 종량제 봉투가 아니라 전지 수거함으로 (물건별 분리배출 3)</title><link rel="alternate" type="text/html" href="https://blog.secondbranch.kr/2026/12/recycle-powerbank.html" /><published>2026-12-17T19:59:48+09:00</published><updated>2026-12-21T18:57:08+09:00</updated><category term="보조배터리버리는법" /><category term="보조배터리폐기" /><category term="보조배터리분리수거" /><category term="분리배출" /><category term="재활용" /><summary>다 쓴 보조배터리는 종량제 봉투나 플라스틱, 비닐 분리수거함에 넣지 않습니다. 주민센터나 아파트에 있는 전지 수거함이나 폐가전 수거함에 넣습니다. 수거와 재활용 과정에서 눌리거나 부서지면 불이 날 수 있어서입니다.</summary><content type="html">&lt;p&gt;다 쓴 보조배터리는 &lt;strong&gt;종량제 봉투나 플라스틱, 비닐 분리수거함에 넣지 않습니다.&lt;/strong&gt; 주민센터나 아파트에 있는 &lt;strong&gt;전지 수거함이나 폐가전 수거함&lt;/strong&gt;에 넣습니다. 수거와 재활용 과정에서 눌리거나 부서지면 불이 날 수 있어서입니다.&lt;/p&gt;
+&lt;p&gt;→ &lt;a href="https://play.google.com/store/apps/details?id=com.recycleapp.recycle_app&amp;amp;referrer=utm_source%3Dblog%26utm_medium%3Dblog%26utm_campaign%3Drecycle-knife"&gt;찰칵분리수거 (Google Play)&lt;/a&gt;&lt;/p&gt;</content></entry><entry><id>https://blog.secondbranch.kr/2026/12/recycle-powerbank.html</id><title>보조배터리 버리는 법, 종량제 봉투가 아니라 전지 수거함으로 (물건별 분리배출 3)</title><link rel="alternate" type="text/html" href="https://blog.secondbranch.kr/2026/12/recycle-powerbank.html" /><published>2026-12-17T19:59:48+09:00</published><updated>2027-01-02T12:26:24+09:00</updated><category term="보조배터리버리는법" /><category term="보조배터리폐기" /><category term="보조배터리분리수거" /><category term="분리배출" /><category term="재활용" /><summary>다 쓴 보조배터리는 종량제 봉투나 플라스틱, 비닐 분리수거함에 넣지 않습니다. 주민센터나 아파트에 있는 전지 수거함이나 폐가전 수거함에 넣습니다. 수거와 재활용 과정에서 눌리거나 부서지면 불이 날 수 있어서입니다.</summary><content type="html">&lt;p&gt;다 쓴 보조배터리는 &lt;strong&gt;종량제 봉투나 플라스틱, 비닐 분리수거함에 넣지 않습니다.&lt;/strong&gt; 주민센터나 아파트에 있는 &lt;strong&gt;전지 수거함이나 폐가전 수거함&lt;/strong&gt;에 넣습니다. 수거와 재활용 과정에서 눌리거나 부서지면 불이 날 수 있어서입니다.&lt;/p&gt;
 
 &lt;h2&gt;종량제 봉투에 넣으면 안 되는 까닭&lt;/h2&gt;
 
@@ -439,6 +521,8 @@
 
 &lt;p&gt;&lt;strong&gt;수거함이 동네마다 다른가요?&lt;/strong&gt;&lt;br&gt;
 수거함 위치와 운영은 지역마다 다릅니다. 분리배출 누리집이나 구청 누리집에서 사는 곳 기준을 한 번 확인해 두면 편합니다.&lt;/p&gt;
+
+&lt;p&gt;우리 동네 방법은 정부 누리집 &lt;a href="https://xn--oy2b29bd3a601b.kr/front/region/neighborhood.do"&gt;우리동네 배출방법&lt;/a&gt;에서 시도와 시군구를 고르면 구청이나 시청 안내로 이어집니다. 서울은 02-120에 전화해도 됩니다.&lt;/p&gt;
 
 &lt;h2&gt;출처&lt;/h2&gt;
 
@@ -576,7 +660,7 @@
 
 &lt;p&gt;→ &lt;a href="https://secondbranch.kr/heart-note/?utm_source=blog&amp;amp;utm_medium=blog&amp;amp;utm_campaign=message-wedding"&gt;마음 전하기 문구 도우미&lt;/a&gt;&lt;/p&gt;
 
-&lt;p&gt;생일 메시지는 &lt;a href="https://blog.secondbranch.kr/2026/12/message-birthday.html"&gt;생일 축하 메시지, 함께한 일 하나만 넣으면 달라집니다&lt;/a&gt;에 따로 적었습니다.&lt;/p&gt;</content></entry><entry><id>https://blog.secondbranch.kr/2026/12/recycle-umbrella.html</id><title>우산 버리는 법 총정리 — 분리해서 낼 때, 종량제 봉투에 넣을 때 (물건별 분리배출 2)</title><link rel="alternate" type="text/html" href="https://blog.secondbranch.kr/2026/12/recycle-umbrella.html" /><published>2026-12-14T20:21:43+09:00</published><updated>2026-12-14T20:21:43+09:00</updated><category term="우산버리는법" /><category term="우산분리수거" /><category term="분리수거" /><category term="분리배출" /><category term="재활용" /><summary>결론부터: 환경부 가이드라인 기준으로 우산은 뼈대와 비닐을 분리할 수 있으면 각각 분리수거함으로, 분리가 어려우면 종량제 봉투로 버립니다. 다만 서울시 표준 기준은 우산을 대형폐기물로 처리하도록 안내합니다. 사는 곳에 따라 답이 다른 물건이라, 내놓기 전에 구청 기준…</summary><content type="html">&lt;p&gt;&lt;strong&gt;결론부터&lt;/strong&gt;: 환경부 가이드라인 기준으로 우산은 &lt;strong&gt;뼈대와 비닐을 분리할 수 있으면 각각 분리수거함으로, 분리가 어려우면 종량제 봉투로&lt;/strong&gt; 버립니다. 다만 서울시 표준 기준은 우산을 &lt;strong&gt;대형폐기물&lt;/strong&gt;로 처리하도록 안내합니다. 사는 곳에 따라 답이 다른 물건이라, 내놓기 전에 구청 기준을 한 번 확인하는 것이 좋습니다.&lt;/p&gt;
+&lt;p&gt;생일 메시지는 &lt;a href="https://blog.secondbranch.kr/2026/12/message-birthday.html"&gt;생일 축하 메시지, 함께한 일 하나만 넣으면 달라집니다&lt;/a&gt;에 따로 적었습니다.&lt;/p&gt;</content></entry><entry><id>https://blog.secondbranch.kr/2026/12/recycle-umbrella.html</id><title>우산 버리는 법 총정리 — 분리해서 낼 때, 종량제 봉투에 넣을 때 (물건별 분리배출 2)</title><link rel="alternate" type="text/html" href="https://blog.secondbranch.kr/2026/12/recycle-umbrella.html" /><published>2026-12-14T20:21:43+09:00</published><updated>2027-01-02T12:26:24+09:00</updated><category term="우산버리는법" /><category term="우산분리수거" /><category term="분리수거" /><category term="분리배출" /><category term="재활용" /><summary>결론부터: 환경부 가이드라인 기준으로 우산은 뼈대와 비닐을 분리할 수 있으면 각각 분리수거함으로, 분리가 어려우면 종량제 봉투로 버립니다. 다만 서울시 표준 기준은 우산을 대형폐기물로 처리하도록 안내합니다. 사는 곳에 따라 답이 다른 물건이라, 내놓기 전에 구청 기준…</summary><content type="html">&lt;p&gt;&lt;strong&gt;결론부터&lt;/strong&gt;: 환경부 가이드라인 기준으로 우산은 &lt;strong&gt;뼈대와 비닐을 분리할 수 있으면 각각 분리수거함으로, 분리가 어려우면 종량제 봉투로&lt;/strong&gt; 버립니다. 다만 서울시 표준 기준은 우산을 &lt;strong&gt;대형폐기물&lt;/strong&gt;로 처리하도록 안내합니다. 사는 곳에 따라 답이 다른 물건이라, 내놓기 전에 구청 기준을 한 번 확인하는 것이 좋습니다.&lt;/p&gt;
 
 &lt;h2&gt;환경부 가이드라인 — 분리할 수 있으면 나눠서&lt;/h2&gt;
 
@@ -607,6 +691,8 @@
 &lt;h2&gt;사는 곳 기준도 꼭 확인하세요&lt;/h2&gt;
 
 &lt;p&gt;환경부 가이드라인에도 "품목별 분리배출 방법은 지자체별 여건에 따라 일부 달라질 수 있음"이라고 적혀 있습니다. 우산은 그 차이가 큰 물건입니다. 같은 우산을 두고 가이드라인은 분리배출이나 종량제 봉투를, 서울시는 대형폐기물을 안내합니다. 사는 곳 구청이나 주민센터 누리집이나 안내문에서 한 번 확인해 두면 편합니다.&lt;/p&gt;
+
+&lt;p&gt;우리 동네 방법은 정부 누리집 &lt;a href="https://xn--oy2b29bd3a601b.kr/front/region/neighborhood.do"&gt;우리동네 배출방법&lt;/a&gt;에서 시도와 시군구를 고르면 구청이나 시청 안내로 이어집니다. 서울은 02-120에 전화해도 됩니다.&lt;/p&gt;
 
 &lt;h2&gt;출처&lt;/h2&gt;
 
@@ -663,7 +749,7 @@
 
 &lt;p&gt;그래도 돈을 낸 손님은 모델에게 전화하지 않습니다. 문을 연 사람에게 전화합니다.&lt;/p&gt;
 
-&lt;p&gt;그러니 계약서에 이름을 적기 전에 그날을 한 번만 떠올려 봤으면 합니다. 문을 열었고, 전화가 울리고, 로그인이 안 된다고 합니다. 그 전화를 누가 받나요. 받은 사람은 어디부터 봐야 하는지 알고 있나요.&lt;/p&gt;</content></entry><entry><id>https://blog.secondbranch.kr/2026/12/recycle-styrofoam.html</id><title>스티로폼 버리는 법 총정리 — 분리수거 되는 것, 종량제 봉투로 가는 것 (물건별 분리배출 1)</title><link rel="alternate" type="text/html" href="https://blog.secondbranch.kr/2026/12/recycle-styrofoam.html" /><published>2026-12-11T19:12:50+09:00</published><updated>2026-12-11T19:12:50+09:00</updated><category term="스티로폼분리수거" /><category term="스티로폼버리는법" /><category term="분리수거" /><category term="분리배출" /><category term="재활용" /><summary>결론부터: 하얀 스티로폼은 내용물을 비우고 헹군 뒤, 테이프, 택배 운송장, 스티커를 떼고 스티로폼(발포합성수지)으로 분리배출합니다. 반대로 음식물 같은 이물질을 떼기 어려운 것, 다른 재질과 코팅되거나 붙어 있는 것, 건축용 단열재 스티로폼은 분리배출 대상이 아닙니…</summary><content type="html">&lt;p&gt;&lt;strong&gt;결론부터&lt;/strong&gt;: 하얀 스티로폼은 &lt;strong&gt;내용물을 비우고 헹군 뒤, 테이프, 택배 운송장, 스티커를 떼고&lt;/strong&gt; 스티로폼(발포합성수지)으로 분리배출합니다. 반대로 &lt;strong&gt;음식물 같은 이물질을 떼기 어려운 것, 다른 재질과 코팅되거나 붙어 있는 것, 건축용 단열재 스티로폼&lt;/strong&gt;은 분리배출 대상이 아닙니다. 아래는 환경부의 재활용품 분리배출 가이드라인을 기준으로 정리한 내용입니다.&lt;/p&gt;
+&lt;p&gt;그러니 계약서에 이름을 적기 전에 그날을 한 번만 떠올려 봤으면 합니다. 문을 열었고, 전화가 울리고, 로그인이 안 된다고 합니다. 그 전화를 누가 받나요. 받은 사람은 어디부터 봐야 하는지 알고 있나요.&lt;/p&gt;</content></entry><entry><id>https://blog.secondbranch.kr/2026/12/recycle-styrofoam.html</id><title>스티로폼 버리는 법 총정리 — 분리수거 되는 것, 종량제 봉투로 가는 것 (물건별 분리배출 1)</title><link rel="alternate" type="text/html" href="https://blog.secondbranch.kr/2026/12/recycle-styrofoam.html" /><published>2026-12-11T19:12:50+09:00</published><updated>2027-01-02T12:26:23+09:00</updated><category term="스티로폼분리수거" /><category term="스티로폼버리는법" /><category term="분리수거" /><category term="분리배출" /><category term="재활용" /><summary>결론부터: 하얀 스티로폼은 내용물을 비우고 헹군 뒤, 테이프, 택배 운송장, 스티커를 떼고 스티로폼(발포합성수지)으로 분리배출합니다. 반대로 음식물 같은 이물질을 떼기 어려운 것, 다른 재질과 코팅되거나 붙어 있는 것, 건축용 단열재 스티로폼은 분리배출 대상이 아닙니…</summary><content type="html">&lt;p&gt;&lt;strong&gt;결론부터&lt;/strong&gt;: 하얀 스티로폼은 &lt;strong&gt;내용물을 비우고 헹군 뒤, 테이프, 택배 운송장, 스티커를 떼고&lt;/strong&gt; 스티로폼(발포합성수지)으로 분리배출합니다. 반대로 &lt;strong&gt;음식물 같은 이물질을 떼기 어려운 것, 다른 재질과 코팅되거나 붙어 있는 것, 건축용 단열재 스티로폼&lt;/strong&gt;은 분리배출 대상이 아닙니다. 아래는 환경부의 재활용품 분리배출 가이드라인을 기준으로 정리한 내용입니다.&lt;/p&gt;
 
 &lt;h2&gt;분리배출하는 법 — 세 가지만 지키면 됩니다&lt;/h2&gt;
 
@@ -707,6 +793,8 @@
 &lt;h2&gt;사는 곳 기준도 꼭 확인하세요&lt;/h2&gt;
 
 &lt;p&gt;환경부 가이드라인에도 "품목별 분리배출 방법은 지자체별 여건에 따라 일부 달라질 수 있음"이라고 적혀 있습니다. 서울시는 자치구마다 달랐던 기준을 60여 개 품목의 표준 배출 기준으로 정리해 안내하고 있고, 군산시는 2024년 9월 23일부터 분리배출 기준을 지키지 않은 스티로폼과 비닐은 수거하지 않는다고 안내했습니다. 사는 곳 구청이나 주민센터 누리집이나 안내문에서 한 번 확인해 두면 편합니다.&lt;/p&gt;
+
+&lt;p&gt;우리 동네 방법은 정부 누리집 &lt;a href="https://xn--oy2b29bd3a601b.kr/front/region/neighborhood.do"&gt;우리동네 배출방법&lt;/a&gt;에서 시도와 시군구를 고르면 구청이나 시청 안내로 이어집니다. 서울은 02-120에 전화해도 됩니다.&lt;/p&gt;
 
 &lt;h2&gt;출처&lt;/h2&gt;
 

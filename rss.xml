@@ -1,5 +1,75 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Second Branch</title><link>https://blog.secondbranch.kr/</link><description>1인 개발자가 직접 만든 앱과 웹 도구, 그리고 막혔던 지점까지 남긴 개발 기록.</description><language>ko</language><lastBuildDate>Fri, 01 Jan 2027 17:06:34 +0900</lastBuildDate><atom:link href="https://blog.secondbranch.kr/rss.xml" rel="self" type="application/rss+xml" /><item><title>우유팩 버리는 법, 헹군 뒤 말리지 않아도 됩니다 (물건별 분리배출 9)</title><link>https://blog.secondbranch.kr/2027/01/recycle-milkcarton.html</link><guid isPermaLink="true">https://blog.secondbranch.kr/2027/01/recycle-milkcarton.html</guid><pubDate>Fri, 01 Jan 2027 17:06:34 +0900</pubDate><category>우유팩버리는법</category><category>종이팩분리배출</category><category>멸균팩</category><category>분리배출</category><category>재활용</category><description>&lt;p&gt;우유팩은 &lt;strong&gt;비우고, 물로 헹구고, 펼치거나 납작하게 눌러서&lt;/strong&gt; 종이팩 수거함에 넣습니다. &lt;strong&gt;따로 말리지 않아도 됩니다.&lt;/strong&gt; 2027년 1월 1일부터 큰 아파트에서는 우유팩을 신문이나 상자와 섞지 않고 따로 내야 합니다. 30만 원은 한 번 잘못 버렸다고 바로 나오는 금액이 아닙니다.&lt;/p&gt;
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Second Branch</title><link>https://blog.secondbranch.kr/</link><description>1인 개발자가 직접 만든 앱과 웹 도구, 그리고 막혔던 지점까지 남긴 개발 기록.</description><language>ko</language><lastBuildDate>Sat, 02 Jan 2027 12:26:25 +0900</lastBuildDate><atom:link href="https://blog.secondbranch.kr/rss.xml" rel="self" type="application/rss+xml" /><item><title>이불 버리는 방법, 종량제 봉투일까 대형폐기물일까? (물건별 분리배출 10)</title><link>https://blog.secondbranch.kr/2027/01/recycle-blanket.html</link><guid isPermaLink="true">https://blog.secondbranch.kr/2027/01/recycle-blanket.html</guid><pubDate>Sat, 02 Jan 2027 12:26:23 +0900</pubDate><category>이불버리는방법</category><category>이불버리는법</category><category>대형폐기물</category><category>분리배출</category><category>재활용</category><description>&lt;figure&gt;&lt;img src="https://blog.secondbranch.kr/images/recycle-blanket/1.png" width="1200" height="1390" alt="베개를 얹은 이불이 난처해하는 그림. 이불, 어디에? 우리 동네 안내를 먼저 보세요. 봉투에 들어가면 종량제 봉투, 커서 안 들어가면 대형폐기물. 크기와 상관없이 대형폐기물인 동네도 있어요."&gt;&lt;/figure&gt;&lt;p&gt;헌 이불은 &lt;strong&gt;종량제 봉투에 넣고, 커서 넣기 어려우면 대형폐기물로 신고해서&lt;/strong&gt; 버립니다. 정부 분리배출 누리집에 적힌 방법입니다. 다만 &lt;strong&gt;크기와 상관없이 대형폐기물로 내야 하는 동네&lt;/strong&gt;도 있으니 우리 구청이나 시청 안내를 먼저 보세요. &lt;strong&gt;솜이불은 의류 수거함에 넣지 않습니다.&lt;/strong&gt;&lt;/p&gt;
+
+&lt;h2&gt;이불 버리는 순서&lt;/h2&gt;
+
+&lt;figure&gt;&lt;img src="https://blog.secondbranch.kr/images/recycle-blanket/2.png" width="1200" height="1190" alt="우리 동네는 봉투에 넣어도 되나요? 아니요, 대형폐기물 신고. 네, 그러면 이불이 봉투에 들어가나요? 네, 종량제 봉투. 아니요, 대형폐기물 신고." loading="lazy"&gt;&lt;/figure&gt;&lt;ol&gt;
+&lt;li&gt;우리 동네 방법을 먼저 봅니다. 구청이나 시청 누리집에서 대형폐기물 안내를 찾거나 전화로 물어봅니다.&lt;/li&gt;
+&lt;li&gt;봉투에 넣어도 되는 동네이고 이불이 봉투에 들어가면, 종량제 봉투에 넣어 버립니다.&lt;/li&gt;
+&lt;li&gt;커서 들어가지 않거나 대형폐기물로 내라는 동네라면, 대형폐기물로 신고하고 수수료를 낸 뒤 내놓습니다.&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;p&gt;우리 동네 방법은 정부 누리집 &lt;a href="https://xn--oy2b29bd3a601b.kr/front/region/neighborhood.do"&gt;우리동네 배출방법&lt;/a&gt;에서 시도와 시군구를 고르면 구청이나 시청 안내로 이어집니다. 서울은 02-120에 전화해도 됩니다.&lt;/p&gt;
+
+&lt;h2&gt;동네마다 답이 다릅니다&lt;/h2&gt;
+
+&lt;p&gt;같은 이불이라도 사는 곳에 따라 답이 갈립니다. 2027년 1월 1일에 확인한 안내입니다.&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;서울 강남구&lt;/strong&gt;: 이불은 크기와 관계없이 종량제 봉투에 담을 수 없는 물건이고, 수수료는 크기 구분 없이 2,000원입니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;서울 광진구&lt;/strong&gt;: 이불과 베개는 대형폐기물로 신청해서 내놓으라고 합니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;경기 파주시&lt;/strong&gt;: 대형폐기물 수수료가 홑이불 1,000원, 차렵이불과 솜이불 2,000원입니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;경기 용인시&lt;/strong&gt;: 대형폐기물 수수료가 여름 이불 2,000원, 겨울 이불 3,000원입니다.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;파주시와 용인시의 수수료표에는 작은 이불을 봉투에 넣어도 되는지까지는 적혀 있지 않습니다. 수수료는 바뀔 수 있으니 신고할 때 다시 확인하세요.&lt;/p&gt;
+
+&lt;h2&gt;의류 수거함에 넣어도 되나요&lt;/h2&gt;
+
+&lt;figure&gt;&lt;img src="https://blog.secondbranch.kr/images/recycle-blanket/3.png" width="1200" height="2030" alt="남자: 솜이불, 의류 수거함에 넣을까요? 솜이불: 안 돼요! 솜이 들면 재활용이 어려워요. 안심한 남자: 휴, 우리 동네 방법대로 버릴게요." loading="lazy"&gt;&lt;/figure&gt;&lt;p&gt;&lt;strong&gt;솜이불과 베개, 방석은 넣지 않습니다.&lt;/strong&gt; 정부 누리집은 솜이 들어간 이불은 재활용이 어렵다고 설명합니다.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;얇은 이불은 안내마다 조금 다릅니다.&lt;/strong&gt; 서울 관악구와 서초구는 담요와 누비이불을 의류 수거함이 받는 물건으로 적어 두었습니다. 서초구는 작은 담요와 얇은 누비이불이라고 더 좁혀 적었습니다. 서울시가 2026년 12월 24일에 낸 안내는 이불, 베개, 방석처럼 &lt;strong&gt;부피가 크거나 충전재가 들어 있는 침구류&lt;/strong&gt;를 넣지 말라고 합니다. 얇은 누비이불에도 솜이 조금 들어 있을 수 있어서, 이 안내만으로는 넣어도 되는지 애매합니다. 서울시는 받는 물건이 지역과 운영하는 곳에 따라 다르니 수거함에 붙은 안내문을 보라고도 했습니다.&lt;/p&gt;
+
+&lt;p&gt;그러니 얇은 이불은 &lt;strong&gt;수거함에 붙은 안내문을 먼저 보고&lt;/strong&gt;, 받는 물건에 없으면 넣지 않는 것이 안전합니다.&lt;/p&gt;
+
+&lt;h2&gt;전기요와 전기장판은 다르게 버립니다&lt;/h2&gt;
+
+&lt;p&gt;전기가 들어가는 것은 이불이 아니라 전자제품으로 냅니다. 정부 누리집은 전기장판을 &lt;strong&gt;폐가전 무상방문수거&lt;/strong&gt;(1599-0903)로 내고, 이용하기 어려우면 대형폐기물로 내라고 안내합니다. 전기요는 소형가전 수거함이 있으면 거기에 넣고, 커서 들어가지 않으면 대형폐기물로 내라고 답했습니다. 옥장판은 무상방문수거가 가져가지 않습니다.&lt;/p&gt;
+
+&lt;p&gt;한 개만 있어도 가져가는지는 안내가 엇갈립니다. 같은 누리집의 전기장판 설명에는 한 개부터 된다고 적혀 있고, 2025년 답변에는 소형 전자제품 다섯 개를 모아야 한다고 적혀 있습니다. &lt;strong&gt;접수할 때 한 개도 가져가는지 물어보세요.&lt;/strong&gt;&lt;/p&gt;
+
+&lt;h2&gt;아직 쓸 만한 이불이라면&lt;/h2&gt;
+
+&lt;ul&gt;
+&lt;li&gt;아름다운가게는 &lt;strong&gt;쓰지 않은 새 이불&lt;/strong&gt;만 기증 물품으로 받습니다.&lt;/li&gt;
+&lt;li&gt;정부는 2019년 안내에서 쓰지 않는 이불을 유기견 보호센터에 기부하는 방법을 소개했습니다. 오래된 안내이고 받는 물건도 곳마다 다를 수 있으니, 보내기 전에 전화로 확인하세요.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;헷갈리는 경우&lt;/h2&gt;
+
+&lt;p&gt;&lt;strong&gt;봉투에 넣을 수 있는 크기가 정해져 있나요? 잘라서 넣어도 되나요?&lt;/strong&gt;&lt;br&gt;
+이번에 찾아본 정부와 구청, 시청 안내에는 크기를 정한 숫자도, 잘라도 된다는 말도 없었습니다. 애매하면 구청이나 시청에 물어보는 것이 가장 빠릅니다.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;오리털 이불도 같은 방법인가요?&lt;/strong&gt;&lt;br&gt;
+정부 누리집에 오리털 이불만 따로 적은 설명은 없었습니다. 그래서 이 글에서는 다른 이불과 같은 방법으로 보았습니다. 애매하면 구청이나 시청에 물어보세요.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;이불 커버만 버리고 싶어요.&lt;/strong&gt;&lt;br&gt;
+관악구는 이불 커버를 의류 수거함이 받는 물건으로 적어 두었습니다. 다른 동네는 수거함에 붙은 안내문을 확인하세요.&lt;/p&gt;
+
+&lt;h2&gt;출처&lt;/h2&gt;
+
+&lt;ul&gt;
+&lt;li&gt;정부 분리배출 누리집(분리배출.kr), 이불과 전기장판 품목 설명, 솜이 든 이불 답변(2026년 10월 12일), 전기요 답변(2025년 11월 18일)&lt;/li&gt;
+&lt;li&gt;기후에너지환경부, 재활용가능자원의 분리수거 등에 관한 지침(훈령 제63호, 2027년 1월 1일 시행) 별표 1&lt;/li&gt;
+&lt;li&gt;서울 강남구와 광진구, 경기 파주시와 용인시의 대형폐기물 안내(2027년 1월 1일에 확인)&lt;/li&gt;
+&lt;li&gt;서울 관악구(2026년 7월 14일)와 서초구(2026년 9월 8일)의 의류 수거함 안내&lt;/li&gt;
+&lt;li&gt;서울시 내 손안에 서울, 의류 수거함 안내(2026년 12월 24일)&lt;/li&gt;
+&lt;li&gt;아름다운가게 기증 물품 안내, 대한민국 정책브리핑 카드뉴스(2019년 2월)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;저도 분리수거함 앞에서 "이건 어디에 버리지?" 하고 멈칫할 때가 많아서, 사진을 찍으면 버리는 법을 알려 주는 찰칵분리수거 앱을 만들었습니다.&lt;/p&gt;
+
+&lt;p&gt;→ &lt;a href="https://play.google.com/store/apps/details?id=com.recycleapp.recycle_app&amp;amp;referrer=utm_source%3Dblog%26utm_medium%3Dblog%26utm_campaign%3Drecycle-blanket"&gt;찰칵분리수거 (Google Play)&lt;/a&gt;&lt;/p&gt;</description></item><item><title>우유팩 버리는 법, 헹군 뒤 말리지 않아도 됩니다 (물건별 분리배출 9)</title><link>https://blog.secondbranch.kr/2027/01/recycle-milkcarton.html</link><guid isPermaLink="true">https://blog.secondbranch.kr/2027/01/recycle-milkcarton.html</guid><pubDate>Fri, 01 Jan 2027 17:06:34 +0900</pubDate><category>우유팩버리는법</category><category>종이팩분리배출</category><category>멸균팩</category><category>분리배출</category><category>재활용</category><description>&lt;p&gt;우유팩은 &lt;strong&gt;비우고, 물로 헹구고, 펼치거나 납작하게 눌러서&lt;/strong&gt; 종이팩 수거함에 넣습니다. &lt;strong&gt;따로 말리지 않아도 됩니다.&lt;/strong&gt; 2027년 1월 1일부터 큰 아파트에서는 우유팩을 신문이나 상자와 섞지 않고 따로 내야 합니다. 30만 원은 한 번 잘못 버렸다고 바로 나오는 금액이 아닙니다.&lt;/p&gt;
 
 &lt;h2&gt;우유팩 내놓는 순서&lt;/h2&gt;
 
@@ -30,6 +100,8 @@
 &lt;/ul&gt;
 
 &lt;p&gt;우리 단지가 해당되는지는 관리사무소에 물어보는 것이 가장 빠릅니다. 빌라와 단독주택, 작은 아파트는 동네마다 모으는 방법이 다를 수 있으니 구청이나 시청 안내를 확인하세요.&lt;/p&gt;
+
+&lt;p&gt;우리 동네 방법은 정부 누리집 &lt;a href="https://xn--oy2b29bd3a601b.kr/front/region/neighborhood.do"&gt;우리동네 배출방법&lt;/a&gt;에서 시도와 시군구를 고르면 구청이나 시청 안내로 이어집니다. 서울은 02-120에 전화해도 됩니다.&lt;/p&gt;
 
 &lt;h2&gt;헷갈리는 경우&lt;/h2&gt;
 
@@ -70,6 +142,8 @@
 &lt;/ul&gt;
 
 &lt;p&gt;환경부의 재활용품 분리배출 가이드라인과 서울시 안내를 바탕으로 정리했습니다. 불에 타지 않는 쓰레기는 동네마다 처리 방법이 조금씩 다르니, 구청이나 시청 안내가 다르면 그쪽을 따르세요.&lt;/p&gt;
+
+&lt;p&gt;우리 동네 방법은 정부 누리집 &lt;a href="https://xn--oy2b29bd3a601b.kr/front/region/neighborhood.do"&gt;우리동네 배출방법&lt;/a&gt;에서 시도와 시군구를 고르면 구청이나 시청 안내로 이어집니다. 서울은 02-120에 전화해도 됩니다.&lt;/p&gt;
 
 &lt;h2&gt;깨진 유리를 다치지 않게 싸는 법&lt;/h2&gt;
 
@@ -238,6 +312,8 @@
 &lt;li&gt;어떤 지자체는 주민센터에 폐건전지를 가져가면 새 건전지나 종량제 봉투, 휴지로 바꿔 줍니다. 받는 품목과 수량은 지역마다 달라서 구청이나 주민센터 안내를 먼저 확인하세요.&lt;/li&gt;
 &lt;/ul&gt;
 
+&lt;p&gt;우리 동네 방법은 정부 누리집 &lt;a href="https://xn--oy2b29bd3a601b.kr/front/region/neighborhood.do"&gt;우리동네 배출방법&lt;/a&gt;에서 시도와 시군구를 고르면 구청이나 시청 안내로 이어집니다. 서울은 02-120에 전화해도 됩니다.&lt;/p&gt;
+
 &lt;h2&gt;충전해서 쓰는 배터리는&lt;/h2&gt;
 
 &lt;p&gt;보조배터리나 휴대폰처럼 충전해서 쓰는 전지는 건전지와 안내가 조금 다릅니다. 제품을 통째로 내고, 단자가 드러나 있으면 절연테이프로 감싸라는 서울시 안내가 있습니다. 자세한 방법은 보조배터리 편에 정리해 두었습니다.&lt;/p&gt;
@@ -285,6 +361,8 @@
 &lt;p&gt;여기는 안내가 조금 엇갈립니다. 더 먼저 나온 환경부 재활용품 분리배출 가이드라인은 금속이 아닌 재질이 붙은 프라이팬을 고철 대상이 아니라고 적고, 재질별로 나누기 어려우면 종량제 봉투나 특수규격 마대, 대형폐기물 가운데 지자체 조례가 정한 곳으로 보내라고 합니다. 2026년 앱 질문과 답은 손잡이 재질이 조금이면 그대로 고철로 내라고 합니다.&lt;/p&gt;
 
 &lt;p&gt;더 최근 안내는 앱 쪽입니다. 다만 동네 고철 수거함이나 구청 안내가 다르게 적혀 있으면 그쪽을 따르세요.&lt;/p&gt;
+
+&lt;p&gt;우리 동네 방법은 정부 누리집 &lt;a href="https://xn--oy2b29bd3a601b.kr/front/region/neighborhood.do"&gt;우리동네 배출방법&lt;/a&gt;에서 시도와 시군구를 고르면 구청이나 시청 안내로 이어집니다. 서울은 02-120에 전화해도 됩니다.&lt;/p&gt;
 
 &lt;h2&gt;유리 뚜껑과 뚝배기는 따로&lt;/h2&gt;
 
@@ -338,6 +416,8 @@
 
 &lt;p&gt;같은 신발이라도 슬리퍼와 실내화는 동네에 따라 답이 갈립니다. 수거함 안내문이나 구청 누리집에서 먼저 확인하세요.&lt;/p&gt;
 
+&lt;p&gt;우리 동네 방법은 정부 누리집 &lt;a href="https://xn--oy2b29bd3a601b.kr/front/region/neighborhood.do"&gt;우리동네 배출방법&lt;/a&gt;에서 시도와 시군구를 고르면 구청이나 시청 안내로 이어집니다. 서울은 02-120에 전화해도 됩니다.&lt;/p&gt;
+
 &lt;h2&gt;헷갈리는 경우&lt;/h2&gt;
 
 &lt;p&gt;&lt;strong&gt;한 짝만 남은 신발은요?&lt;/strong&gt;&lt;br&gt;
@@ -390,6 +470,8 @@
 &lt;p&gt;&lt;strong&gt;칼이 여러 자루면요?&lt;/strong&gt;&lt;br&gt;
 서울 종로구청은 양이 많으면 불에 타지 않는 쓰레기를 담는 전용 마대에 넣으라고 안내한 적이 있습니다(SBS, 2019년). 동네마다 다를 수 있으니, 많이 버릴 때는 구청 청소 담당 부서에 먼저 물어보세요.&lt;/p&gt;
 
+&lt;p&gt;우리 동네 방법은 정부 누리집 &lt;a href="https://xn--oy2b29bd3a601b.kr/front/region/neighborhood.do"&gt;우리동네 배출방법&lt;/a&gt;에서 시도와 시군구를 고르면 구청이나 시청 안내로 이어집니다. 서울은 02-120에 전화해도 됩니다.&lt;/p&gt;
+
 &lt;h2&gt;출처&lt;/h2&gt;
 
 &lt;ul&gt;
@@ -439,6 +521,8 @@
 
 &lt;p&gt;&lt;strong&gt;수거함이 동네마다 다른가요?&lt;/strong&gt;&lt;br&gt;
 수거함 위치와 운영은 지역마다 다릅니다. 분리배출 누리집이나 구청 누리집에서 사는 곳 기준을 한 번 확인해 두면 편합니다.&lt;/p&gt;
+
+&lt;p&gt;우리 동네 방법은 정부 누리집 &lt;a href="https://xn--oy2b29bd3a601b.kr/front/region/neighborhood.do"&gt;우리동네 배출방법&lt;/a&gt;에서 시도와 시군구를 고르면 구청이나 시청 안내로 이어집니다. 서울은 02-120에 전화해도 됩니다.&lt;/p&gt;
 
 &lt;h2&gt;출처&lt;/h2&gt;
 
@@ -608,6 +692,8 @@
 
 &lt;p&gt;환경부 가이드라인에도 "품목별 분리배출 방법은 지자체별 여건에 따라 일부 달라질 수 있음"이라고 적혀 있습니다. 우산은 그 차이가 큰 물건입니다. 같은 우산을 두고 가이드라인은 분리배출이나 종량제 봉투를, 서울시는 대형폐기물을 안내합니다. 사는 곳 구청이나 주민센터 누리집이나 안내문에서 한 번 확인해 두면 편합니다.&lt;/p&gt;
 
+&lt;p&gt;우리 동네 방법은 정부 누리집 &lt;a href="https://xn--oy2b29bd3a601b.kr/front/region/neighborhood.do"&gt;우리동네 배출방법&lt;/a&gt;에서 시도와 시군구를 고르면 구청이나 시청 안내로 이어집니다. 서울은 02-120에 전화해도 됩니다.&lt;/p&gt;
+
 &lt;h2&gt;출처&lt;/h2&gt;
 
 &lt;ul&gt;
@@ -707,6 +793,8 @@
 &lt;h2&gt;사는 곳 기준도 꼭 확인하세요&lt;/h2&gt;
 
 &lt;p&gt;환경부 가이드라인에도 "품목별 분리배출 방법은 지자체별 여건에 따라 일부 달라질 수 있음"이라고 적혀 있습니다. 서울시는 자치구마다 달랐던 기준을 60여 개 품목의 표준 배출 기준으로 정리해 안내하고 있고, 군산시는 2024년 9월 23일부터 분리배출 기준을 지키지 않은 스티로폼과 비닐은 수거하지 않는다고 안내했습니다. 사는 곳 구청이나 주민센터 누리집이나 안내문에서 한 번 확인해 두면 편합니다.&lt;/p&gt;
+
+&lt;p&gt;우리 동네 방법은 정부 누리집 &lt;a href="https://xn--oy2b29bd3a601b.kr/front/region/neighborhood.do"&gt;우리동네 배출방법&lt;/a&gt;에서 시도와 시군구를 고르면 구청이나 시청 안내로 이어집니다. 서울은 02-120에 전화해도 됩니다.&lt;/p&gt;
 
 &lt;h2&gt;출처&lt;/h2&gt;
 
@@ -1163,84 +1251,4 @@
 &lt;li&gt;&lt;strong&gt;본인 급여는 경비 아님&lt;/strong&gt;(개인사업자), 자택 월세는 원칙 불인정&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;100만원 이하는 즉시 비용, 초과는 감가상각&lt;/strong&gt;&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;세금은 개별 상황과 최신 개정에 따라 달라지니, 애매한 항목이나 경정청구는 &lt;strong&gt;홈택스나 세무대리인 확인&lt;/strong&gt;을 받으시는 게 안전합니다. 이 글은 1인 개발자가 처음 겪으며(실수까지 하며) 정리한 기록이에요.&lt;/p&gt;</description></item><item><title>AI로 만들어본 것들 (5편) — 이틀 만에 만들었는데, 방문자가 0이었습니다</title><link>https://blog.secondbranch.kr/2026/08/ai-build-5.html</link><guid isPermaLink="false">tag:blogger.com,1999:blog-3975351869409912032.post-4524327848754411216</guid><pubDate>Thu, 13 Aug 2026 19:57:07 +0900</pubDate><category>1인개발</category><category>AI 활용</category><category>SEO</category><category>사이드 프로젝트</category><category>시장 검증</category><description>&lt;p&gt;&lt;strong&gt;결론부터&lt;/strong&gt;: 4편에서 만든 간이과세 확인 도구를 배포했습니다. 이틀 만에 기획부터 배포까지 갔어요. 그런데 &lt;strong&gt;아무 일도 일어나지 않았습니다.&lt;/strong&gt; 방문자 0이요. 뒤늦게 검색량을 재봤더니 더 뼈아픈 사실이 나왔습니다 — &lt;strong&gt;제가 "경쟁이 세니 접자"고 판단했던 쪽의 수요가 8배였습니다.&lt;/strong&gt; 만드는 것과 도달하는 것은 완전히 다른 일이더군요.&lt;/p&gt;
-
-&lt;blockquote&gt;지난 편 → &lt;a href="https://blog.secondbranch.kr/2026/08/ai-build-4.html"&gt;4편 — 간이과세 확인 도구, 판정의 69%를 포기했습니다&lt;/a&gt;&lt;/blockquote&gt;
-
-&lt;h2&gt;배포하고 나서 아무 일도 없었습니다&lt;/h2&gt;
-
-&lt;p&gt;도구를 GitHub Pages에 올렸습니다. 주소가 생겼고, 열면 잘 돌아갔어요. 거기까지였습니다.&lt;/p&gt;
-
-&lt;p&gt;당연한 결과였는데 그땐 몰랐습니다. 생각해보면 이렇습니다.&lt;/p&gt;
-
-&lt;ul&gt;
-&lt;li&gt;방금 만든 페이지라 &lt;strong&gt;검색 엔진에 색인조차 안 됐습니다&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;meta description&lt;/code&gt;도, &lt;code&gt;og:&lt;/code&gt; 태그도, sitemap도 &lt;strong&gt;없었어요&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;도메인 신뢰도는 당연히 0. "간이과세"로 검색하면 국세청·세무사 블로그·뉴스가 상위를 다 잡고 있습니다&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;p&gt;&lt;strong&gt;만드는 데 이틀을 썼는데, 알리는 데는 0분을 썼습니다.&lt;/strong&gt; 그래놓고 "왜 아무도 안 오지" 하고 있었던 거죠.&lt;/p&gt;
-
-&lt;h2&gt;뒤늦게 검색량을 재봤습니다&lt;/h2&gt;
-
-&lt;p&gt;네이버 검색광고 키워드도구로 관련 검색어의 월간 검색량을 조회했습니다. 진작 했어야 할 일인데, &lt;strong&gt;만들고 나서야 했어요.&lt;/strong&gt;&lt;/p&gt;
-
-&lt;table&gt;
-&lt;tr&gt;&lt;th&gt;키워드&lt;/th&gt;&lt;th&gt;PC&lt;/th&gt;&lt;th&gt;모바일&lt;/th&gt;&lt;th&gt;합계&lt;/th&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;간이과세&lt;/td&gt;&lt;td&gt;300&lt;/td&gt;&lt;td&gt;510&lt;/td&gt;&lt;td&gt;810&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;간이과세 기준&lt;/td&gt;&lt;td&gt;300&lt;/td&gt;&lt;td&gt;390&lt;/td&gt;&lt;td&gt;690&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;간이과세 배제지역&lt;/td&gt;&lt;td&gt;260&lt;/td&gt;&lt;td&gt;170&lt;/td&gt;&lt;td&gt;430&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;&lt;strong&gt;업종코드 조회&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;&lt;strong&gt;4,730&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;1,900&lt;/td&gt;&lt;td&gt;&lt;strong&gt;6,630&lt;/strong&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;/table&gt;
-
-&lt;p&gt;제 도구가 겨냥한 "간이과세 배제지역"은 &lt;strong&gt;월 430&lt;/strong&gt;이었습니다. 세 키워드를 다 합쳐도 1,900이고, 서로 겹치는 검색을 감안하면 실질 1,000~1,500 수준이에요. &lt;strong&gt;작은 시장인 게 맞았습니다.&lt;/strong&gt;&lt;/p&gt;
-
-&lt;h2&gt;진짜 뼈아픈 건 마지막 줄이었습니다&lt;/h2&gt;
-
-&lt;p&gt;&lt;strong&gt;업종코드 조회가 6,630입니다.&lt;/strong&gt; 간이과세 계열의 4~8배예요. 특히 PC가 4,730인 게 눈에 띕니다 — 사무실에서 서류 작성하다 막혀 검색하는 패턴으로 보입니다.&lt;/p&gt;
-
-&lt;p&gt;그런데 저는 &lt;strong&gt;이 키워드를 착수 전에 이미 검토했고, 접었습니다.&lt;/strong&gt; 이유는 "레드오션"이었어요. 업종코드 조회 전용 사이트가 이미 여럿 있고, 홈택스도 기본 제공하거든요. "차별점이 없으니 하지 말자"고 판단했습니다.&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;그 판단 자체는 틀리지 않았습니다.&lt;/strong&gt; 경쟁 서비스는 실제로 존재하니까요. 문제는 제가 &lt;strong&gt;"경쟁이 있는가"만 보고 "얼마나 큰가"는 재지 않았다&lt;/strong&gt;는 겁니다.&lt;/p&gt;
-
-&lt;p&gt;8배 큰 시장은 &lt;strong&gt;일부만 가져와도&lt;/strong&gt; 작은 시장을 통째로 먹는 것보다 많습니다. 레드오션이라도 규모가 크면 각도를 바꿔 진입할 가치가 있고, 반대로 경쟁이 없어도 규모가 0이면 의미가 없어요. 저는 그 저울의 한쪽만 보고 있었습니다.&lt;/p&gt;
-
-&lt;h2&gt;그래서 아이템 고르는 기준을 고쳤습니다&lt;/h2&gt;
-
-&lt;p&gt;원래 제가 쓰던 필터는 이랬습니다.&lt;/p&gt;
-
-&lt;ul&gt;
-&lt;li&gt;나는 뚫었는데 남들은 못 하는 일인가&lt;/li&gt;
-&lt;li&gt;한 번 만들면 여러 명이 쓰는가 (매번 맞춤이면 탈락)&lt;/li&gt;
-&lt;li&gt;빠르게 만들 수 있는 좁고 확실한 수요인가&lt;/li&gt;
-&lt;li&gt;AI API 없이 되는가 (운영비·장애 포인트 감소)&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;p&gt;전부 &lt;strong&gt;"만들 가치가 있나"&lt;/strong&gt;를 묻는 질문입니다. &lt;strong&gt;"찾는 사람이 얼마나 있나"를 묻는 항목이 하나도 없었어요.&lt;/strong&gt; 그래서 축을 하나 추가했습니다.&lt;/p&gt;
-
-&lt;blockquote&gt;&lt;strong&gt;수요 크기&lt;/strong&gt; — 이 검색어를 한 달에 몇 명이 치는가. 착수 전에 실제로 재본다.&lt;/blockquote&gt;
-
-&lt;p&gt;키워드 도구로 10분이면 됩니다. 이틀 만들기 전에 10분을 썼다면 방향이 달라졌을 겁니다.&lt;/p&gt;
-
-&lt;h2&gt;그럼 이 도구는 실패인가&lt;/h2&gt;
-
-&lt;p&gt;아니라고 봅니다. 두 가지 이유에서요.&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;첫째, 목적이 달랐습니다.&lt;/strong&gt; 이 도구는 "작게 만들어 빠르게 내보내는 사이클을 한 바퀴 돌아보자"는 연습이었어요. 기획 → 데이터 확보 → 구현 → 검증 → 배포 → 사용성 개선까지 이틀 반에 완주했으니 그 목적은 달성했습니다. &lt;strong&gt;트래픽이 0인 것과 사이클을 못 돈 것은 다릅니다.&lt;/strong&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;둘째, 배움이 도구보다 큽니다.&lt;/strong&gt; 4편의 "애매하면 판정하지 말자"와 이번의 "수요 크기를 재자"는, 다음에 만들 것에 그대로 적용됩니다. 도구 하나는 작지만 판단 기준은 계속 남아요.&lt;/p&gt;
-
-&lt;p&gt;다만 &lt;strong&gt;정직하게 말하면 이건 사후 정당화의 위험이 있습니다.&lt;/strong&gt; "배웠으니 됐다"는 말은 실패를 덮는 데도 쓰이거든요. 그래서 숫자를 그대로 적어 뒀습니다 — 도달한 사람 0명, 겨냥한 시장 월 430, 놓친 시장 월 6,630.&lt;/p&gt;
-
-&lt;h2&gt;정리 — 만들기와 도달하기는 별개의 일입니다&lt;/h2&gt;
-
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;배포는 끝이 아니라 시작입니다.&lt;/strong&gt; 색인·SEO·유입 경로가 없으면 만든 것과 없는 것이 같습니다&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;착수 전에 수요 크기를 재세요.&lt;/strong&gt; 키워드 도구로 10분이면 됩니다. 저는 이틀을 쓰고 나서 쟀습니다&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;"경쟁이 있다"와 "시장이 작다"는 다른 말입니다.&lt;/strong&gt; 레드오션이어도 8배 크면 각도를 바꿔볼 값이 있습니다&lt;/li&gt;
-&lt;li&gt;만든 것을 알리는 데도 시간을 배정하세요. 저는 만드는 데 이틀, 알리는 데 0분을 썼습니다&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;p&gt;다음 편에서는 방향을 조금 틀어, 요즘처럼 &lt;strong&gt;AI를 여러 개 쓸 때&lt;/strong&gt; 생기는 이야기를 써봤습니다 → &lt;a href="https://blog.secondbranch.kr/2026/08/ai-build-6.html"&gt;6편 — 챗GPT랑 클로드, 왜 서로 대화는 못 시킬까&lt;/a&gt;&lt;/p&gt;
-
-&lt;p&gt;만든 도구는 여기 있습니다 → &lt;strong&gt;&lt;a href="https://secondbranch.kr/simple-vat-check/?utm_source=blog&amp;amp;utm_medium=blog&amp;amp;utm_campaign=ai-build-5"&gt;간이과세 될까?&lt;/a&gt;&lt;/strong&gt; (무료, 로그인 없음)&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;세금은 개별 상황과 최신 개정에 따라 달라지니, 애매한 항목이나 경정청구는 &lt;strong&gt;홈택스나 세무대리인 확인&lt;/strong&gt;을 받으시는 게 안전합니다. 이 글은 1인 개발자가 처음 겪으며(실수까지 하며) 정리한 기록이에요.&lt;/p&gt;</description></item></channel></rss>
