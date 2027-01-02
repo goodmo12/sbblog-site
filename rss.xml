@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Second Branch</title><link>https://blog.secondbranch.kr/</link><description>1인 개발자가 직접 만든 앱과 웹 도구, 그리고 막혔던 지점까지 남긴 개발 기록.</description><language>ko</language><lastBuildDate>Sat, 02 Jan 2027 14:56:08 +0900</lastBuildDate><atom:link href="https://blog.secondbranch.kr/rss.xml" rel="self" type="application/rss+xml" /><item><title>이불 버리는 방법, 종량제 봉투일까 대형폐기물일까? (물건별 분리배출 10)</title><link>https://blog.secondbranch.kr/2027/01/recycle-blanket.html</link><guid isPermaLink="true">https://blog.secondbranch.kr/2027/01/recycle-blanket.html</guid><pubDate>Sat, 02 Jan 2027 12:26:23 +0900</pubDate><category>이불버리는방법</category><category>이불버리는법</category><category>대형폐기물</category><category>분리배출</category><category>재활용</category><description>&lt;figure&gt;&lt;img src="https://blog.secondbranch.kr/images/recycle-blanket/1.png" width="1200" height="1390" alt="베개를 얹은 이불이 난처해하는 그림. 이불, 어디에? 우리 동네 안내를 먼저 보세요. 봉투에 들어가면 종량제 봉투, 커서 안 들어가면 대형폐기물. 크기와 상관없이 대형폐기물인 동네도 있어요."&gt;&lt;/figure&gt;&lt;p&gt;헌 이불은 &lt;strong&gt;종량제 봉투에 넣고, 커서 넣기 어려우면 대형폐기물로 신고해서&lt;/strong&gt; 버립니다. 정부 분리배출 누리집에 적힌 방법입니다. 다만 &lt;strong&gt;크기와 상관없이 대형폐기물로 내야 하는 동네&lt;/strong&gt;도 있으니 우리 구청이나 시청 안내를 먼저 보세요. &lt;strong&gt;솜이불은 의류 수거함에 넣지 않습니다.&lt;/strong&gt;&lt;/p&gt;
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Second Branch</title><link>https://blog.secondbranch.kr/</link><description>1인 개발자가 직접 만든 앱과 웹 도구, 그리고 막혔던 지점까지 남긴 개발 기록.</description><language>ko</language><lastBuildDate>Sat, 02 Jan 2027 18:32:14 +0900</lastBuildDate><atom:link href="https://blog.secondbranch.kr/rss.xml" rel="self" type="application/rss+xml" /><item><title>이불 버리는 방법, 종량제 봉투일까 대형폐기물일까? (물건별 분리배출 10)</title><link>https://blog.secondbranch.kr/2027/01/recycle-blanket.html</link><guid isPermaLink="true">https://blog.secondbranch.kr/2027/01/recycle-blanket.html</guid><pubDate>Sat, 02 Jan 2027 12:26:23 +0900</pubDate><category>이불버리는방법</category><category>이불버리는법</category><category>대형폐기물</category><category>분리배출</category><category>재활용</category><description>&lt;figure&gt;&lt;img src="https://blog.secondbranch.kr/images/recycle-blanket/1.png" width="1200" height="1390" alt="베개를 얹은 이불이 난처해하는 그림. 이불, 어디에? 우리 동네 안내를 먼저 보세요. 봉투에 들어가면 종량제 봉투, 커서 안 들어가면 대형폐기물. 크기와 상관없이 대형폐기물인 동네도 있어요."&gt;&lt;/figure&gt;&lt;p&gt;헌 이불은 &lt;strong&gt;종량제 봉투에 넣고, 커서 넣기 어려우면 대형폐기물로 신고해서&lt;/strong&gt; 버립니다. 정부 분리배출 누리집에 적힌 방법입니다. 다만 &lt;strong&gt;크기와 상관없이 대형폐기물로 내야 하는 동네&lt;/strong&gt;도 있으니 우리 구청이나 시청 안내를 먼저 보세요. &lt;strong&gt;솜이불은 의류 수거함에 넣지 않습니다.&lt;/strong&gt;&lt;/p&gt;
 
 &lt;h2&gt;이불 버리는 순서&lt;/h2&gt;
 
@@ -923,7 +923,7 @@
 &lt;tr&gt;&lt;td&gt;일반과세자&lt;/td&gt;&lt;td&gt;확정신고·납부 (2027년 1-6월분)&lt;/td&gt;&lt;td&gt;7월 25일&lt;/td&gt;&lt;td&gt;&lt;strong&gt;7월 26일(월)&lt;/strong&gt;&lt;/td&gt;&lt;/tr&gt;
 &lt;tr&gt;&lt;td&gt;일반과세자&lt;/td&gt;&lt;td&gt;예정고지 납부 (고지서 온 경우만)&lt;/td&gt;&lt;td&gt;10월 25일&lt;/td&gt;&lt;td&gt;&lt;strong&gt;10월 25일(월)&lt;/strong&gt;&lt;/td&gt;&lt;/tr&gt;
 &lt;tr&gt;&lt;td&gt;간이과세자&lt;/td&gt;&lt;td&gt;신고·납부 (2026년 1-12월분)&lt;/td&gt;&lt;td&gt;1월 25일&lt;/td&gt;&lt;td&gt;&lt;strong&gt;1월 25일(월)&lt;/strong&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;간이과세자&lt;/td&gt;&lt;td&gt;1-6월에 세금계산서를 발급했다면 신고, 아니면 고지서 온 경우만 납부&lt;/td&gt;&lt;td&gt;7월 25일&lt;/td&gt;&lt;td&gt;&lt;strong&gt;7월 26일(월)&lt;/strong&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;간이과세자&lt;/td&gt;&lt;td&gt;1-6월에 세금계산서를 발급했거나 7월 1일에 과세유형이 바뀌었다면 신고, 아니면 고지서 온 경우만 납부&lt;/td&gt;&lt;td&gt;7월 25일&lt;/td&gt;&lt;td&gt;&lt;strong&gt;7월 26일(월)&lt;/strong&gt;&lt;/td&gt;&lt;/tr&gt;
 &lt;tr&gt;&lt;td&gt;면세사업자&lt;/td&gt;&lt;td&gt;사업장현황신고 (2026년 수입금액)&lt;/td&gt;&lt;td&gt;2월 10일&lt;/td&gt;&lt;td&gt;&lt;strong&gt;2월 10일(수)&lt;/strong&gt;&lt;/td&gt;&lt;/tr&gt;
 &lt;/tbody&gt;
 &lt;/table&gt;
@@ -936,7 +936,7 @@
 
 &lt;p&gt;2027년 7월 25일은 &lt;strong&gt;일요일&lt;/strong&gt;입니다. 그래서 7월 확정신고 기한은 &lt;strong&gt;7월 26일(월)&lt;/strong&gt;이 됩니다. 4월 25일도 일요일이라 예정고지 납부는 &lt;strong&gt;4월 26일(월)&lt;/strong&gt;이고요.&lt;/p&gt;
 
-&lt;p&gt;거꾸로 말하면, "부가세는 25일"이라고만 외워 두면 해마다 하루 이틀씩 어긋납니다. 다음 날도 쉬는 날이면 또 넘어가는데, 이렇게 &lt;strong&gt;연달아 넘기는 계산은 법에 명시된 게 아니라 통상 그렇게 보는 해석&lt;/strong&gt;이라, 촉박하게 걸리는 건은 세무서에 한 번 확인하시는 게 안전합니다.&lt;/p&gt;
+&lt;p&gt;거꾸로 말하면, "부가세는 25일"이라고만 외워 두면 해에 따라 하루 이틀씩 어긋납니다. 다음 날도 쉬는 날이면 또 넘어가는데, 이렇게 &lt;strong&gt;연달아 넘기는 계산은 법에 명시된 게 아니라 통상 그렇게 보는 해석&lt;/strong&gt;이라, 촉박하게 걸리는 건은 세무서에 한 번 확인하시는 게 안전합니다.&lt;/p&gt;
 
 &lt;h2&gt;일반과세자 — 1년에 확정신고 두 번, 4월·10월은 고지서&lt;/h2&gt;
 
@@ -953,18 +953,56 @@
 
 &lt;h2&gt;간이과세자 — 기본은 1월 한 번&lt;/h2&gt;
 
-&lt;p&gt;간이과세자는 &lt;strong&gt;1년에 한 번, 1월 25일&lt;/strong&gt;에 지난해 1-12월분을 신고합니다.&lt;/p&gt;
+&lt;p&gt;간이과세자는 &lt;strong&gt;1년에 한 번, 1월 25일&lt;/strong&gt;에 지난해 1-12월분을 신고합니다. 2026년 7월에 일반과세자에서 간이과세자로 바뀌었다면, 이번 1월에는 7-12월분만 신고합니다.&lt;/p&gt;
 
 &lt;ul&gt;
-&lt;li&gt;공급대가(매출) 합계가 &lt;strong&gt;4,800만 원 미만이면 낼 세금은 면제&lt;/strong&gt;되지만, &lt;strong&gt;신고 의무는 면제되지 않습니다.&lt;/strong&gt; 낼 게 없어도 신고는 해야 해요.&lt;/li&gt;
-&lt;li&gt;7월은 갈림길입니다. &lt;strong&gt;1-6월에 세금계산서를 발급했다면&lt;/strong&gt; 1-6월분을 &lt;strong&gt;7월 26일(2027년)까지 신고&lt;/strong&gt;해야 합니다. 발급하지 않았다면 신고가 아니라, 직전 납부세액의 50%가 고지된 경우에만 내면 됩니다(역시 50만 원 미만이면 고지서가 오지 않습니다).&lt;/li&gt;
+&lt;li&gt;한 해 공급대가(매출) 합계가 &lt;strong&gt;4,800만 원 미만이면 낼 세금은 면제&lt;/strong&gt;되지만, &lt;strong&gt;신고 의무는 면제되지 않습니다.&lt;/strong&gt; 낼 게 없어도 신고는 해야 해요.&lt;/li&gt;
+&lt;li&gt;한 해를 다 채우지 못했다면(새로 시작, 휴업, 7월에 과세유형이 바뀜) &lt;strong&gt;12개월로 늘린 금액&lt;/strong&gt;으로 봅니다. 2026년 10월 1일에 시작해 석 달 동안 1,500만 원을 팔았다면, 6,000만 원으로 보아 면제되지 않습니다. 한 달이 안 되는 날수는 한 달로 셉니다.&lt;/li&gt;
 &lt;/ul&gt;
 
-&lt;p&gt;세금계산서를 발급했는지 확실하지 않다면 &lt;strong&gt;신고 쪽(7월 26일)으로 챙겨 두는 게 안전&lt;/strong&gt;합니다. 고지 납부라고 믿고 지나쳤는데 사실은 신고 대상이었다면 신고를 빠뜨리게 되니까요.&lt;/p&gt;
+&lt;p&gt;7월은 갈림길입니다. 아래 둘 가운데 하나라도 해당하면, 1-6월분을 &lt;strong&gt;7월 26일(2027년)까지 신고&lt;/strong&gt;해야 합니다.&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;1-6월에 &lt;strong&gt;세금계산서를 발급했다&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;7월 1일에 &lt;strong&gt;과세유형이 바뀌었다&lt;/strong&gt;(간이에서 일반으로, 또는 일반에서 간이로). 이때는 바뀌기 전 유형으로 신고합니다&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;둘 다 아니라면 신고는 하지 않고, 고지서가 온 경우에만 내면 됩니다. 금액은 직전 납부세액의 50%입니다(2026년 7월에 일반과세자에서 간이과세자로 바뀐 분은 전액). 고지할 금액이 50만 원 미만이면 고지서가 오지 않습니다.&lt;/p&gt;
+
+&lt;p&gt;간이과세를 스스로 포기했다면 날짜가 다릅니다. 포기를 신고한 달까지의 분을 그다음 달 25일까지 신고하고, 그 뒤로는 일반과세자 기한을 따릅니다.&lt;/p&gt;
+
+&lt;p&gt;세금계산서를 발급했는지, 과세유형이 바뀌었는지 확실하지 않다면 &lt;strong&gt;신고 쪽(7월 26일)으로 챙겨 두는 게 안전&lt;/strong&gt;합니다. 고지 납부라고 믿고 지나쳤는데 사실은 신고 대상이었다면 신고를 빠뜨리게 되니까요.&lt;/p&gt;
 
 &lt;h2&gt;면세사업자 — 부가세 대신 2월 10일&lt;/h2&gt;
 
 &lt;p&gt;면세사업자는 부가세 신고 의무가 없고, 대신 &lt;strong&gt;2월 10일까지 사업장현황신고&lt;/strong&gt;를 합니다(지난해 수입금액). 과세·면세를 겸하면 부가세 신고로 갈음되는 경우가 있습니다.&lt;/p&gt;
+
+&lt;h2&gt;신고 기한을 놓쳤다면 하루라도 빨리&lt;/h2&gt;
+
+&lt;p&gt;기한이 지났어도 세무서가 세금을 정해 통지하기 전까지는 신고할 수 있습니다. 늦으면 보통 아래 둘이 &lt;strong&gt;따로&lt;/strong&gt; 붙습니다.&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;무신고 가산세&lt;/strong&gt;: 낼 세금의 20%(속임수 같은 부정행위는 40%)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;납부지연 가산세&lt;/strong&gt;: 내지 않은 세금에 하루 0.022%&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;2027년부터는 1주일 안에 신고하면 &lt;strong&gt;무신고 가산세&lt;/strong&gt;를 75%까지 깎아 줍니다. 세금을 깎아 주는 것은 아닙니다.&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;1주일 안에 신고: 75%를 깎아 줌. 1월 25일 기한이라면 &lt;strong&gt;2월 1일(월)까지&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;1개월 안에 신고: 50%를 깎아 줌. 같은 기한이라면 &lt;strong&gt;2월 25일(목)까지&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;3개월 안은 30%, 6개월 안은 20%&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;예를 들어 낼 세금이 100만 원이면 무신고 가산세는 20만 원입니다. 1주일 안에 신고하면 5만 원으로 줄어듭니다. 세금 100만 원과 납부지연 가산세(하루 220원)는 그대로 냅니다.&lt;/p&gt;
+
+&lt;p&gt;세무조사가 시작된 것을 알고 낸 신고는 깎아 주지 않습니다.&lt;/p&gt;
+
+&lt;p&gt;낼 세금이 없어도 신고는 해야 합니다. 수출처럼 영세율이 적용되는 매출이 있는데 신고하지 않으면, 낼 세금이 0원이어도 그 매출의 0.5%가 가산세로 붙습니다(납부가 면제되는 간이과세자는 빼고요).&lt;/p&gt;
+
+&lt;p&gt;신고 대상이 아닌데 &lt;strong&gt;고지서 납부일&lt;/strong&gt;을 놓쳤다면, 바로 내면 됩니다. 이때는 내지 않은 금액의 3%가 먼저 붙습니다.&lt;/p&gt;
+
+&lt;p&gt;내 경우가 헷갈리면 관할 세무서나 국세상담센터(국번 없이 126)에 물어보세요.&lt;/p&gt;
 
 &lt;h2&gt;부가세만 있는 게 아닙니다&lt;/h2&gt;
 
@@ -972,8 +1010,8 @@
 
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;종합소득세&lt;/strong&gt;: 5월 31일(월). 성실신고확인대상자는 6월 30일. 개인지방소득세는 같은 기간에 위택스 등에서 따로 신고합니다.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;종합소득세 중간예납&lt;/strong&gt;: 11월 30일 — 고지서가 온 경우에만 납부합니다.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;직원(아르바이트 포함)이 있다면&lt;/strong&gt;: 원천세를 매월 10일까지(휴일이면 다음 날), 근로소득 지급명세서는 3월 10일까지 냅니다. 그리고 &lt;strong&gt;2027년 1월 지급분부터 근로소득 간이지급명세서가 매월 제출로 바뀝니다&lt;/strong&gt;(지급한 달의 다음 달 말일까지, 한시적으로 종전 반기 기한까지 내면 가산세를 면제하는 특례가 있습니다).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;종합소득세 중간예납&lt;/strong&gt;: 11월 30일. 대부분 고지서가 온 경우에만 납부합니다. 복식부기의무자는 직접 신고해야 할 때도 있으니 세무서에 확인하세요.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;직원(아르바이트 포함)이 있다면&lt;/strong&gt;: 원천세를 매월 10일까지(휴일이면 다음 날), 근로소득 지급명세서는 3월 10일까지 냅니다. 2026년 7-12월에 준 급여의 근로소득 간이지급명세서는 &lt;strong&gt;2027년 2월 1일(월)까지&lt;/strong&gt; 냅니다. 그리고 &lt;strong&gt;2027년 1월 지급분부터 근로소득 간이지급명세서가 매월 제출로 바뀝니다&lt;/strong&gt;(지급한 달의 다음 달 말일까지, 한시적으로 종전 반기 기한까지 내면 가산세를 면제하는 특례가 있습니다).&lt;/li&gt;
 &lt;/ul&gt;
 
 &lt;p&gt;같은 "개인사업자"라도 일반이냐 간이냐, 직원이 있느냐에 따라 1년 일정이 꽤 달라집니다. 일정표는 검색하면 나오지만, &lt;strong&gt;그중 어느 게 내 것인지는 내가 골라야&lt;/strong&gt; 하죠.&lt;/p&gt;
@@ -998,7 +1036,7 @@
 &lt;li&gt;&lt;strong&gt;참고용입니다.&lt;/strong&gt; 국세청 안내와 법 조문을 대조해 만들었지만, 개별 사정(휴업·사업부진에 따른 예정신고 등)까지 다 반영하지는 못합니다.&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;2027년 기한만&lt;/strong&gt; 있습니다. &lt;strong&gt;법인사업자, 일용직 관련 기한, 프리랜서에게 3.3%를 떼고 지급하는 경우의 기한, 폐업 관련 기한은 없습니다.&lt;/strong&gt;&lt;/li&gt;
 &lt;li&gt;공휴일이 새로 지정되거나 바뀌면 실제 기한도 달라질 수 있습니다.&lt;/li&gt;
-&lt;li&gt;중요한 건은 &lt;strong&gt;홈택스·국세청 안내나 세무대리인에게 최종 확인&lt;/strong&gt;하세요.&lt;/li&gt;
+&lt;li&gt;중요한 건은 &lt;strong&gt;관할 세무서나 국세상담센터(국번 없이 126), 세무대리인에게 최종 확인&lt;/strong&gt;하세요.&lt;/li&gt;
 &lt;/ul&gt;
 
 &lt;h2&gt;정리&lt;/h2&gt;
@@ -1006,13 +1044,29 @@
 &lt;ul&gt;
 &lt;li&gt;일반과세자 2027년 확정신고: &lt;strong&gt;1월 25일(월)&lt;/strong&gt;, &lt;strong&gt;7월 26일(월)&lt;/strong&gt; — 7월 25일이 일요일이라 하루 밀림&lt;/li&gt;
 &lt;li&gt;4월·10월은 신고가 아니라 &lt;strong&gt;고지서 온 경우만 납부&lt;/strong&gt;(2027년엔 4월 26일, 10월 25일)&lt;/li&gt;
-&lt;li&gt;간이과세자: &lt;strong&gt;1월 25일&lt;/strong&gt; 한 번이 기본, 1-6월에 세금계산서를 발급했다면 7월 26일 신고도&lt;/li&gt;
+&lt;li&gt;간이과세자: &lt;strong&gt;1월 25일&lt;/strong&gt; 한 번이 기본. 1-6월에 세금계산서를 발급했거나 7월 1일에 과세유형이 바뀌었다면 7월 26일 신고도&lt;/li&gt;
 &lt;li&gt;면세사업자: &lt;strong&gt;2월 10일 사업장현황신고&lt;/strong&gt;&lt;/li&gt;
 &lt;li&gt;기한이 휴일이면 &lt;strong&gt;다음 날&lt;/strong&gt;. "25일"만 외우면 어긋난다&lt;/li&gt;
+&lt;li&gt;신고 기한을 놓쳤다면 &lt;strong&gt;1주일 안에&lt;/strong&gt; 신고(1월 25일 기한은 2월 1일까지). 무신고 가산세가 가장 많이 줄어든다&lt;/li&gt;
 &lt;li&gt;내 유형만 골라 캘린더에 넣으려면 → &lt;a href="https://secondbranch.kr/tax-calendar/?utm_source=blog&amp;amp;utm_medium=blog&amp;amp;utm_campaign=solo-biz-8"&gt;세무 신고 달력&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
 
-&lt;blockquote&gt;※ 간이과세가 될지부터 궁금하다면 → &lt;a href="https://blog.secondbranch.kr/2026/08/solo-biz-5.html"&gt;간이과세가 안 됐는데, 오히려 이득이었습니다&lt;/a&gt; (배제기준 확인 도구 포함)&lt;/blockquote&gt;</description></item><item><title>Claude Code 플러그인, 통째로 깔지 않고 알맹이만 빼왔다</title><link>https://blog.secondbranch.kr/2026/08/ai-build-7.html</link><guid isPermaLink="false">tag:blogger.com,1999:blog-3975351869409912032.post-8507011575569356742</guid><pubDate>Wed, 19 Aug 2026 20:11:30 +0900</pubDate><category>1인개발</category><category>AI 활용</category><category>Claude Code</category><category>개발도구</category><category>스킬</category><category>플러그인</category><description>&lt;blockquote&gt;지난 편 → &lt;a href="https://blog.secondbranch.kr/2026/08/ai-build-6.html"&gt;6편 — 챗GPT랑 클로드, 왜 서로 대화는 못 시킬까&lt;/a&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;※ 간이과세가 될지부터 궁금하다면 → &lt;a href="https://blog.secondbranch.kr/2026/08/solo-biz-5.html"&gt;간이과세가 안 됐는데, 오히려 이득이었습니다&lt;/a&gt; (배제기준 확인 도구 포함)&lt;/blockquote&gt;
+
+&lt;h2&gt;출처&lt;/h2&gt;
+
+&lt;ul&gt;
+&lt;li&gt;부가가치세법 제5조, 제48조, 제49조, 제62조, 제66조, 제67조, 제69조, 제70조(2027년 1월 1일 시행)&lt;/li&gt;
+&lt;li&gt;국세기본법 제4조, 제5조, 제45조의3, 제47조의2, 제47조의4, 제48조(2027년 1월 1일 시행)&lt;/li&gt;
+&lt;li&gt;국세기본법 시행령 제27조의4, 제29조(2026년 7월 1일 시행)&lt;/li&gt;
+&lt;li&gt;국세징수법 제2조(2027년 1월 1일 시행)&lt;/li&gt;
+&lt;li&gt;민법 제157조, 제160조(기간을 세는 법)&lt;/li&gt;
+&lt;li&gt;소득세법 제65조, 제70조, 제70조의2, 제78조, 제81조의11, 제128조, 제164조, 제164조의3(2027년 1월 1일 시행)&lt;/li&gt;
+&lt;li&gt;소득세법 부칙 제6조 5항(법률 제19196호), 개정 전 제164조의3(2026년까지 준 급여의 간이지급명세서)&lt;/li&gt;
+&lt;li&gt;지방세법 제95조(2027년 1월 1일 시행)&lt;/li&gt;
+&lt;li&gt;국세청, 부가가치세 신고납부기한 안내&lt;/li&gt;
+&lt;li&gt;국세청, 2026년 7월 부가가치세 확정신고 보도자료&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>Claude Code 플러그인, 통째로 깔지 않고 알맹이만 빼왔다</title><link>https://blog.secondbranch.kr/2026/08/ai-build-7.html</link><guid isPermaLink="false">tag:blogger.com,1999:blog-3975351869409912032.post-8507011575569356742</guid><pubDate>Wed, 19 Aug 2026 20:11:30 +0900</pubDate><category>1인개발</category><category>AI 활용</category><category>Claude Code</category><category>개발도구</category><category>스킬</category><category>플러그인</category><description>&lt;blockquote&gt;지난 편 → &lt;a href="https://blog.secondbranch.kr/2026/08/ai-build-6.html"&gt;6편 — 챗GPT랑 클로드, 왜 서로 대화는 못 시킬까&lt;/a&gt;&lt;/blockquote&gt;
 
 &lt;p&gt;Claude Code로 한동안 일하다 보면, 남이 만들어 둔 도구를 가져다 쓰고 싶어지는 순간이 옵니다. 마켓플레이스에 올라온 플러그인 중 하나가 눈에 들어왔습니다. 코드를 필요 이상으로 부풀리지 않게, "게으른 시니어 개발자"처럼 최소로만 짜도록 붙잡아 주는 도구였습니다. 마음에 들었습니다.&lt;/p&gt;
 
