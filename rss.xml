@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Second Branch</title><link>https://blog.secondbranch.kr/</link><description>1인 개발자가 직접 만든 앱과 웹 도구, 그리고 막혔던 지점까지 남긴 개발 기록.</description><language>ko</language><lastBuildDate>Sat, 02 Jan 2027 18:32:14 +0900</lastBuildDate><atom:link href="https://blog.secondbranch.kr/rss.xml" rel="self" type="application/rss+xml" /><item><title>이불 버리는 방법, 종량제 봉투일까 대형폐기물일까? (물건별 분리배출 10)</title><link>https://blog.secondbranch.kr/2027/01/recycle-blanket.html</link><guid isPermaLink="true">https://blog.secondbranch.kr/2027/01/recycle-blanket.html</guid><pubDate>Sat, 02 Jan 2027 12:26:23 +0900</pubDate><category>이불버리는방법</category><category>이불버리는법</category><category>대형폐기물</category><category>분리배출</category><category>재활용</category><description>&lt;figure&gt;&lt;img src="https://blog.secondbranch.kr/images/recycle-blanket/1.png" width="1200" height="1390" alt="베개를 얹은 이불이 난처해하는 그림. 이불, 어디에? 우리 동네 안내를 먼저 보세요. 봉투에 들어가면 종량제 봉투, 커서 안 들어가면 대형폐기물. 크기와 상관없이 대형폐기물인 동네도 있어요."&gt;&lt;/figure&gt;&lt;p&gt;헌 이불은 &lt;strong&gt;종량제 봉투에 넣고, 커서 넣기 어려우면 대형폐기물로 신고해서&lt;/strong&gt; 버립니다. 정부 분리배출 누리집에 적힌 방법입니다. 다만 &lt;strong&gt;크기와 상관없이 대형폐기물로 내야 하는 동네&lt;/strong&gt;도 있으니 우리 구청이나 시청 안내를 먼저 보세요. &lt;strong&gt;솜이불은 의류 수거함에 넣지 않습니다.&lt;/strong&gt;&lt;/p&gt;
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Second Branch</title><link>https://blog.secondbranch.kr/</link><description>1인 개발자가 직접 만든 앱과 웹 도구, 그리고 막혔던 지점까지 남긴 개발 기록.</description><language>ko</language><lastBuildDate>Sat, 02 Jan 2027 19:01:30 +0900</lastBuildDate><atom:link href="https://blog.secondbranch.kr/rss.xml" rel="self" type="application/rss+xml" /><item><title>이불 버리는 방법, 종량제 봉투일까 대형폐기물일까? (물건별 분리배출 10)</title><link>https://blog.secondbranch.kr/2027/01/recycle-blanket.html</link><guid isPermaLink="true">https://blog.secondbranch.kr/2027/01/recycle-blanket.html</guid><pubDate>Sat, 02 Jan 2027 12:26:23 +0900</pubDate><category>이불버리는방법</category><category>이불버리는법</category><category>대형폐기물</category><category>분리배출</category><category>재활용</category><description>&lt;figure&gt;&lt;img src="https://blog.secondbranch.kr/images/recycle-blanket/1.png" width="1200" height="1390" alt="베개를 얹은 이불이 난처해하는 그림. 이불, 어디에? 우리 동네 안내를 먼저 보세요. 봉투에 들어가면 종량제 봉투, 커서 안 들어가면 대형폐기물. 크기와 상관없이 대형폐기물인 동네도 있어요."&gt;&lt;/figure&gt;&lt;p&gt;헌 이불은 &lt;strong&gt;종량제 봉투에 넣고, 커서 넣기 어려우면 대형폐기물로 신고해서&lt;/strong&gt; 버립니다. 정부 분리배출 누리집에 적힌 방법입니다. 다만 &lt;strong&gt;크기와 상관없이 대형폐기물로 내야 하는 동네&lt;/strong&gt;도 있으니 우리 구청이나 시청 안내를 먼저 보세요. &lt;strong&gt;솜이불은 의류 수거함에 넣지 않습니다.&lt;/strong&gt;&lt;/p&gt;
 
 &lt;h2&gt;이불 버리는 순서&lt;/h2&gt;
 
@@ -958,6 +958,8 @@
 &lt;ul&gt;
 &lt;li&gt;한 해 공급대가(매출) 합계가 &lt;strong&gt;4,800만 원 미만이면 낼 세금은 면제&lt;/strong&gt;되지만, &lt;strong&gt;신고 의무는 면제되지 않습니다.&lt;/strong&gt; 낼 게 없어도 신고는 해야 해요.&lt;/li&gt;
 &lt;li&gt;한 해를 다 채우지 못했다면(새로 시작, 휴업, 7월에 과세유형이 바뀜) &lt;strong&gt;12개월로 늘린 금액&lt;/strong&gt;으로 봅니다. 2026년 10월 1일에 시작해 석 달 동안 1,500만 원을 팔았다면, 6,000만 원으로 보아 면제되지 않습니다. 한 달이 안 되는 날수는 한 달로 셉니다.&lt;/li&gt;
+&lt;li&gt;2026년 7월 1일에 간이과세자로 바뀌었다면, 4,800만 원인지 볼 때 7-12월 매출만 12개월로 늘려 봅니다(보통 두 배).&lt;/li&gt;
+&lt;li&gt;그때 있던 재고, 장비, 시설, 건물 가운데 부가세를 공제받은 것이 있다면, 그 몫의 세금(재고납부세액)은 4,800만 원 미만이어도 면제되지 않고 이번 1월에 함께 냅니다. 7월에 이것들을 신고하지 않았다면 세무서에 먼저 물어보세요.&lt;/li&gt;
 &lt;/ul&gt;
 
 &lt;p&gt;7월은 갈림길입니다. 아래 둘 가운데 하나라도 해당하면, 1-6월분을 &lt;strong&gt;7월 26일(2027년)까지 신고&lt;/strong&gt;해야 합니다.&lt;/p&gt;
@@ -1056,7 +1058,8 @@
 &lt;h2&gt;출처&lt;/h2&gt;
 
 &lt;ul&gt;
-&lt;li&gt;부가가치세법 제5조, 제48조, 제49조, 제62조, 제66조, 제67조, 제69조, 제70조(2027년 1월 1일 시행)&lt;/li&gt;
+&lt;li&gt;부가가치세법 제5조, 제48조, 제49조, 제62조, 제64조, 제66조, 제67조, 제69조, 제70조(2027년 1월 1일 시행)&lt;/li&gt;
+&lt;li&gt;부가가치세법 시행령 제112조(2027년 1월 1일 시행)&lt;/li&gt;
 &lt;li&gt;국세기본법 제4조, 제5조, 제45조의3, 제47조의2, 제47조의4, 제48조(2027년 1월 1일 시행)&lt;/li&gt;
 &lt;li&gt;국세기본법 시행령 제27조의4, 제29조(2026년 7월 1일 시행)&lt;/li&gt;
 &lt;li&gt;국세징수법 제2조(2027년 1월 1일 시행)&lt;/li&gt;
